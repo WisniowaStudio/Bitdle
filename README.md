@@ -56,7 +56,7 @@ Tryb Okładka bierze listę wydań z `data/covers.json` (skrypt `scripts/build-c
 
 Najprościej: formularz **/dodaj/** na stronie gry (https://wisniowastudio.github.io/Bitdle/dodaj/) składa gotowy `data/teksty.json` z krótkich fragmentów wpisanych ręcznie.
 
-Alternatywa (płatna, 12.2026 bez darmowej rejestracji): API Musixmatch. Gdy jest klucz, oba tryby biorą krótkie fragmenty z API [Musixmatch](https://developer.musixmatch.com). Bez klucza i bez wpisów pokazują „Teksty wkrótce”.
+Alternatywa (płatna, 12.2026 bez darmowej rejestracji): API Musixmatch. Gdy jest klucz, oba tryby biorą krótkie fragmenty z API [Musixmatch](https://developer.musixmatch.com). Bez klucza i bez wpisów pokazują „Już wkrótce”.
 
 1. Załóż konto na developer.musixmatch.com i skopiuj klucz API. Sprawdź warunki planu: darmowy jest do użytku niekomercyjnego.
 2. W repo: **Settings → Secrets and variables → Actions → New repository secret**, nazwa `MUSIXMATCH_KEY`.

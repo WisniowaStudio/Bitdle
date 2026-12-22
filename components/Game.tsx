@@ -539,14 +539,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   })();
   const pickText = !filter ? 'Wszyscy' : pickThumbs.map((t) => t.name).join(', ') || 'Nikt';
 
+  // tryb bez żadnych tekstów: tylko „Już wkrótce”, bez wykonawców i poziomów
+  const soon = !LYRICS_ON && ((kind === 'tekst' && !TEKST.length) || (kind === 'wers' && !WERSY.length));
+
   const emptyText =
     load === 'loading'
       ? { h: 'Ładuję tekst…', p: '' }
       : load === 'error'
         ? { h: 'Nie udało się pobrać tekstu', p: 'Sprawdź internet i spróbuj ponownie.' }
-        : kind === 'audio' || kind === 'okladka' || LYRICS_ON
-      ? { h: 'Pusto', p: 'W tym wyborze nic nie ma. Zmień wykonawców albo albumy.' }
-      : { h: 'Teksty wkrótce', p: 'Ten tryb ruszy, gdy dodamy teksty z prawami do wykorzystania. Na razie zagraj w Audio.' };
+        : { h: 'Pusto', p: 'W tym wyborze nic nie ma. Zmień wykonawców albo albumy.' };
 
   const revealNext =
     mode === 'endless'
@@ -574,7 +575,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       <ModeSwitch mode={mode} onChange={setMode} />
       <KindTabs kind={kind} onChange={setKind} />
 
-      {mode === 'endless' && (
+      {mode === 'endless' && !soon && (
         <>
           <PickButton
             thumbs={pickThumbs.slice(0, 4)}
@@ -590,7 +591,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       )}
 
       <main className={s.main}>
-        {mode === 'daily' && (
+        {mode === 'daily' && !soon && (
           <DailyBar
             label={kind === 'wers' ? 'Wersy dnia' : kind === 'okladka' ? 'Okładka dnia' : 'Utwór dnia'}
             dayNo={day.no}
@@ -601,7 +602,9 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           />
         )}
 
-        {!item ? (
+        {soon ? (
+          <p className={`disp ${s.soon}`}>Już wkrótce</p>
+        ) : !item ? (
           <div className={s.stage}>
             <p className={s.empty}>{emptyText.h}</p>
             {emptyText.p && <p className={s.emptySub}>{emptyText.p}</p>}

@@ -80,3 +80,11 @@
   background: var(--ink);
   color: var(--bg);
 }
+
+/* tryb, który jeszcze nie działa */
+.soon {
+  margin: clamp(48px, 14vh, 120px) 0;
+  text-align: center;
+  font-size: min(25vw, 136px);
+  line-height: 1.08;
+}
