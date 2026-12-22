@@ -2,16 +2,16 @@
 // Zapisujemy tylko id i dane wydań. Same okładki gra ładuje z Deezera w przeglądarce.
 // Trudność = liczba fanów wydania na Deezerze (od najpopularniejszych).
 import { writeFileSync } from 'node:fs';
-import { all, banned, baseArtists, cleanTitle, credits, get, has, norm, skipAlbums, titleKey } from './deezer.mjs';
+import { albumTitle, all, banned, baseArtists, cleanTitle, credits, get, has, norm, ours, titleKey, yearOf } from './deezer.mjs';
 
-const clean = (t) => cleanTitle(t.replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/gi, '').replace(/\s*:\s*CD\s*\d+$/i, ''));
+const clean = (t) => cleanTitle(albumTitle(t));
 const SKIP = /instrumental|acapella|sped up|slowed|karaoke|skit|[([]live\b/i;
 
 const base = await baseArtists();
 const ids = new Set();
 for (const a of base)
   for (const id of a.ids)
-    for (const al of await all(`/artist/${id}/albums`)) if (al.record_type !== 'compile' && !skipAlbums.has(al.id)) ids.add(al.id);
+    for (const al of await all(`/artist/${id}/albums`)) if (al.record_type !== 'compile' && ours(a, al.id)) ids.add(al.id);
 
 const out = new Map();
 for (const id of ids) {
@@ -44,8 +44,13 @@ for (const id of ids) {
   const title = clean(al.title);
   const key = norm(main) + '|' + titleKey(title);
   const type = al.record_type === 'single' ? 'single' : 'album';
-  const year = Number((al.release_date || '').slice(0, 4));
-  const c = { cover: al.id, title, artist: main, ...(mains.length > 1 ? { mains } : {}), ...(al.record_type === 'single' && feat.length ? { feat } : {}), artists, type, year: year > 1900 ? year : undefined, fans: al.fans || 0 };
+  const c = { cover: al.id, title, artist: main, ...(mains.length > 1 ? { mains } : {}), ...(al.record_type === 'single' && feat.length ? { feat } : {}), artists, type, year: yearOf(al), fans: al.fans || 0 };
+  // wspólny album wydany osobno na profilu każdego z autorów (amfisbena) to jedna okładka
+  const twin = [...out].find(([k, o]) => k !== key && titleKey(o.title) === titleKey(title) && o.type === type && mains.length > 1 && o.mains && has(o.mains, main) && has(mains, o.artist));
+  if (twin) {
+    if (twin[1].fans >= c.fans) continue;
+    out.delete(twin[0]);
+  }
   const prev = out.get(key);
   // ten sam tytuł: album przed singlem, potem popularniejsze wydanie
   if (!prev || (type === 'album' && prev.type === 'single') || (type === prev.type && c.fans > prev.fans)) out.set(key, c);

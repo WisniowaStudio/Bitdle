@@ -73,7 +73,7 @@ export async function baseArtists() {
       if (!hit) throw new Error('Nie znaleziono wykonawcy: ' + c.name);
       ids = [hit.id];
     }
-    out.push({ name: c.name, ids });
+    out.push({ name: c.name, ids, only: c.albums ? new Set(c.albums) : null });
   }
   return out;
 }
@@ -90,11 +90,30 @@ const hide = new Set((cfg.hide || []).map(norm));
 
 /** Wszyscy z utworu albo wydania: główni (pierwszy = ten, pod którym jest na Deezerze) i goście. */
 export function credits(x) {
-  const first = canon(x.artist?.name || '');
+  // „Pezet, Flirtini” to na Deezerze osobny profil duetu: rozbijamy go na osoby
+  const people = (n) => (n.includes(', ') && n.split(', ').some((p) => names.has(norm(p))) ? n.split(', ') : [n]).map(canon);
+  const first = people(x.artist?.name || '');
   const uniq = (l) => l.filter((n, i) => !hide.has(norm(n)) && l.findIndex((m) => norm(m) === norm(n)) === i);
   const list = x.contributors || [];
-  const mains = uniq([first, ...list.filter((c) => c.role === 'Main').map((c) => canon(c.name))]);
-  const feat = uniq(list.map((c) => canon(c.name))).filter((n) => !mains.some((m) => norm(m) === norm(n)));
+  const mains = uniq([...first, ...list.filter((c) => c.role === 'Main').flatMap((c) => people(c.name))]);
+  const feat = uniq(list.flatMap((c) => people(c.name))).filter((n) => !mains.some((m) => norm(m) === norm(n)));
   return { mains, feat };
 }
+/** Rok wydania: z configu, gdy na Deezerze jest data wznowienia. */
+const years = new Map(Object.entries(cfg.years || {}).map(([t, y]) => [norm(t), y]));
+export function yearOf(al) {
+  const y = years.get(norm(al.title)) || Number((al.release_date || '').slice(0, 4));
+  return y > 1900 ? y : undefined;
+}
 export const has = (list, name) => list.some((n) => norm(n) === norm(name));
+
+/** Czy wydanie z profilu naprawdę należy do tego wykonawcy. */
+export const ours = (a, id) => !skipAlbums.has(id) && (!a.only || a.only.has(id));
+
+/** Tytuł albumu bez dopisków: deluxe, edycja rozszerzona i reedycja to ten sam album. */
+export const albumTitle = (t) =>
+  t
+    .replace(/\s*[([][^)\]]*(deluxe|bonus|extended|expanded|reedycja|remaster)[^)\]]*[)\]]/gi, '')
+    .replace(/\s*:\s*CD\s*\d+$/i, '')
+    .replace(/\s+deluxe$/i, '')
+    .trim();

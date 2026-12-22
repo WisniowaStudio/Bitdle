@@ -1,5 +1,5 @@
 {
-  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu.",
+  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). albums = bierzemy tylko te wydania (id Deezera), gdy na jednym profilu jest kilka osób o tej samej nazwie. banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie, oraz nazwy projektów wytwórni. years = prawdziwy rok płyty, gdy Deezer podaje datę wznowienia. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu oraz wersje koncertowe.",
   "artists": [
     "Otsochodzi",
     "OKI",
@@ -7,11 +7,30 @@
     { "name": "Bedoes 2115", "ids": [187799287, 10733148], "aliases": ["Bedoes"] },
     { "name": "Malik Montana", "ids": [11270412] },
     { "name": "Sobel", "ids": [4965552] },
-    { "name": "White 2115", "ids": [14000817] }
+    { "name": "White 2115", "ids": [14000817] },
+    { "name": "Pezet", "ids": [536146] },
+    { "name": "Żabson", "ids": [6262786], "aliases": ["Zabson"] },
+    { "name": "Young Igi", "ids": [12409282] },
+    {
+      "name": "wane",
+      "ids": [1378361],
+      "aliases": ["Wane"],
+      "albums": [1143529361, 839371232, 793752771, 1128989121, 1030778982, 963890051, 897683522, 837118092, 811435571, 1006151481, 880020652, 880020682]
+    }
   ],
   "banned": [
     "Taco Hemingway"
   ],
-  "hide": ["OIO"],
-  "skipAlbums": [747419131, 922887831]
+  "hide": ["OIO", "ENKLAWA", "Def Jam World Tour"],
+  "years": {
+    "Muzyka Klasyczna": 2002,
+    "Muzyka Poważna": 2004,
+    "Historie z sąsiedztwa": 2005,
+    "Muzyka Rozrywkowa": 2007,
+    "Muzyka emocjonalna": 2009,
+    "Dziś w moim mieście": 2010,
+    "Muzyka współczesna": 2019,
+    "Szkoła 81": 2020
+  },
+  "skipAlbums": [747419131, 922887831, 787928741, 85683692]
 }

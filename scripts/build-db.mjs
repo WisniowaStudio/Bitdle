@@ -4,7 +4,7 @@
 // Zapisujemy tylko dane o utworach. Okładek i podglądów nie przechowujemy – gra pobiera je
 // z Deezera w przeglądarce, bo linki do podglądów wygasają.
 import { writeFileSync } from 'node:fs';
-import { all, banned, baseArtists, cleanTitle, credits, get, has, norm, skipAlbums, stats, titleKey } from './deezer.mjs';
+import { albumTitle, all, banned, baseArtists, cleanTitle, credits, get, has, norm, ours, stats, titleKey, yearOf } from './deezer.mjs';
 
 /** pos < easy → łatwy, pos < mid → średni, reszta → trudny (pos liczony osobno dla każdego wykonawcy). */
 const TOP = { easy: 15, mid: 40 };
@@ -16,6 +16,7 @@ const tracks = new Map(); // klucz: główny wykonawca|tytuł
 const artists = [];
 const artistIds = {};
 const albumIds = {};
+const albumOwners = {};
 
 async function addTrack(t, ctx, base, fromTop = false) {
   if (t.readable === false || !t.preview) return;
@@ -59,28 +60,40 @@ async function addTrack(t, ctx, base, fromTop = false) {
   });
 }
 
-for (const a of await baseArtists()) {
+const base = await baseArtists();
+
+// Czyj jest album: jego głównego wykonawcy i tych z bazy, którzy są co najmniej w połowie utworów
+// (jak OIO). Kto wpadł na jeden numer, ma go w „Feat”, a nie cały album. Liczymy z pełnej listy utworów.
+async function owners(al) {
+  const songs = [];
+  for (const t of await all(`/album/${al.id}/tracks`)) {
+    const full = await get(`/track/${t.id}`);
+    if (full) songs.push(credits(full));
+  }
+  return base.map((b) => b.name).filter((n) => songs.filter((x) => has(x.mains, n) || has(x.feat, n)).length * 2 >= Math.max(1, songs.length));
+}
+
+for (const a of base) {
   artists.push(a.name);
   artistIds[a.name] = a.ids[0];
   // albumy od najstarszych, żeby utwór przypisać do oryginalnego wydania, a nie do deluxe
   const albums = (await Promise.all(a.ids.map((id) => all(`/artist/${id}/albums`))))
     .flat()
-    .filter((al) => al.record_type !== 'compile' && !skipAlbums.has(al.id))
-    .sort((x, y) => (x.release_date || '').localeCompare(y.release_date || ''));
+    .filter((al) => al.record_type !== 'compile' && ours(a, al.id))
+    .sort((x, y) => (yearOf(x) || 9999) - (yearOf(y) || 9999) || (x.release_date || '').localeCompare(y.release_date || ''));
   for (const al of albums) {
-    const y = Number((al.release_date || '').slice(0, 4));
-    const year = y > 1900 ? y : undefined;
-    const title = al.title
-      .replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/i, '')
-      .replace(/\s*:\s*CD\s*\d+$/i, '')
-      .trim();
+    const year = yearOf(al);
+    const title = albumTitle(al.title);
     const ctx = al.record_type === 'single' ? {} : { album: title, year };
     for (const t of await all(`/album/${al.id}/tracks`)) await addTrack(t, ctx, a.name);
-    if (ctx.album && !albumIds[title]) albumIds[title] = al.id;
+    if (ctx.album && !albumIds[title]) {
+      albumIds[title] = al.id;
+      albumOwners[title] = await owners(al);
+    }
   }
   // topka: tu są featy u innych wykonawców (bez albumu – trafiają do „Featy”)
   for (const id of a.ids)
-    for (const t of await all(`/artist/${id}/top`)) if (!skipAlbums.has(t.album?.id)) await addTrack(t, {}, a.name, true);
+    for (const t of await all(`/artist/${id}/top`)) if (ours(a, t.album?.id)) await addTrack(t, {}, a.name, true);
   console.log(`${a.name}: ${albums.length} wydań, razem ${tracks.size} utworów`);
 }
 
@@ -100,18 +113,6 @@ const list = [...tracks.values()]
 
 const albumYears = {};
 for (const t of list) if (t.album && t.albumYear) albumYears[t.album] = t.albumYear;
-
-// Czyj jest album: jego głównego wykonawcy i tych z bazy, którzy są co najmniej w połowie utworów
-// (jak OIO). Kto wpadł na jeden numer, ma go w „Feat”, a nie cały album.
-const albumOwners = {};
-for (const album of Object.keys(albumYears)) {
-  const on = list.filter((t) => t.album === album);
-  const names = artists.filter((a) => {
-    const n = on.filter((t) => has([...(t.mains || [t.artist]), ...(t.feat || [])], a)).length;
-    return n * 2 >= on.length;
-  });
-  if (names.length) albumOwners[album] = names;
-}
 
 const out = {
   _info: 'Generowane przez scripts/build-db.mjs z Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.',

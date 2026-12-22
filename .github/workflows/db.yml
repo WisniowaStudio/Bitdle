@@ -6,7 +6,7 @@ name: Baza utworów
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, wykonawcy] # wykonawcy = gałąź do sprawdzenia bazy przed wrzuceniem
     paths:
       - scripts/build-db.mjs
       - scripts/deezer.mjs
@@ -17,7 +17,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: db
+  group: db-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:

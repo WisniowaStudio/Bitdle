@@ -2,6 +2,26 @@
  "_info": "Generowane przez scripts/build-covers.mjs. Kolejność = popularność.",
  "covers": [
   {
+   "cover": 5748291,
+   "title": "Radio Pezet Produkcja Sidney Polak",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2012
+  },
+  {
+   "cover": 602031,
+   "title": "Muzyka Rozrywkowa",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2007
+  },
+  {
    "cover": 192611312,
    "title": "Kryptophon",
    "artist": "LX",
@@ -16,6 +36,16 @@
    "year": 2020
   },
   {
+   "cover": 12400482,
+   "title": "NieKumam",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2015
+  },
+  {
    "cover": 226776462,
    "title": "OIO",
    "artist": "OKI",
@@ -26,7 +56,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "album",
    "year": 2021
@@ -108,6 +139,41 @@
    "year": 2021
   },
   {
+   "cover": 6371448,
+   "title": "Miejski Sound Prod. Auer (J&B City Remix)",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2013
+  },
+  {
+   "cover": 68054522,
+   "title": "Superman",
+   "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "Żabson",
+    "Young Multi"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 1216506,
+   "title": "Co Mam Powiedziec",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2011
+  },
+  {
    "cover": 10140236,
    "title": "7",
    "artist": "Otsochodzi",
@@ -116,6 +182,16 @@
    ],
    "type": "album",
    "year": 2015
+  },
+  {
+   "cover": 115643622,
+   "title": "Skan Myśli",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2019
   },
   {
    "cover": 155985192,
@@ -167,6 +243,41 @@
    "year": 2022
   },
   {
+   "cover": 6319226,
+   "title": "Na Pewno",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2013
+  },
+  {
+   "cover": 69130772,
+   "title": "Cały Świat",
+   "artist": "MIYO",
+   "mains": [
+    "MIYO",
+    "Young Igi",
+    "Jonatan"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 6012747,
+   "title": "Supergirl (Auer Remix)",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2012
+  },
+  {
    "cover": 261673862,
    "title": "Click Clack Bang",
    "artist": "Malik Montana",
@@ -211,6 +322,39 @@
    "year": 2023
   },
   {
+   "cover": 358156597,
+   "title": "Muzyka Komercyjna",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2022
+  },
+  {
+   "cover": 75674942,
+   "title": "DADDYSHOES",
+   "artist": "Żabson",
+   "feat": [
+    "Young Multi"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 55380002,
+   "title": "Księżniczki",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 292122312,
    "title": "Jetlag",
    "artist": "Malik Montana",
@@ -227,6 +371,19 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 12906818,
+   "title": "Czarne okulary",
+   "artist": "Żabson",
+   "feat": [
+    "Quebonafide"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
   },
   {
    "cover": 302141337,
@@ -256,6 +413,31 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 227947592,
+   "title": "Ziomalski Mixtape",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
+   "cover": 298434212,
+   "title": "amfisbena",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson",
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2022
   },
   {
    "cover": 304117597,
@@ -302,6 +484,16 @@
    "year": 2018
   },
   {
+   "cover": 837420562,
+   "title": "Muzyka Popularna",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
    "cover": 155539542,
    "title": "Impreza",
    "artist": "Sobel",
@@ -324,6 +516,16 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 53840892,
+   "title": "Incepcja",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2017
   },
   {
    "cover": 131007812,
@@ -383,6 +585,29 @@
    "year": 2020
   },
   {
+   "cover": 112406452,
+   "title": "Floyd Mayweather",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 56923782,
+   "title": "Los",
+   "artist": "Żabson",
+   "feat": [
+    "Young Slash"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 145189672,
    "title": "Każdego Dnia",
    "artist": "Sobel",
@@ -395,6 +620,30 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 249143522,
+   "title": "Jungle Girl",
+   "artist": "Young Leosia",
+   "mains": [
+    "Young Leosia",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 1394562,
+   "title": "Noc Jest Dla Mnie",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2011
   },
   {
    "cover": 637198051,
@@ -456,6 +705,16 @@
    "year": 2025
   },
   {
+   "cover": 250971422,
+   "title": "Konfetti",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
    "cover": 149144232,
    "title": "Rundki",
    "artist": "Malik Montana",
@@ -483,6 +742,24 @@
    ],
    "type": "album",
    "year": 2019
+  },
+  {
+   "cover": 232592522,
+   "title": "Puerto Bounce",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kizo",
+    "Vladimir Cauchemar"
+   ],
+   "feat": [
+    "ZetHa"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 637197861,
@@ -523,6 +800,16 @@
    "year": 2025
   },
   {
+   "cover": 74331892,
+   "title": "Ukryty w mieście krzyk [Projekt Tymczasem]",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 299155642,
    "title": "Naaajak",
    "artist": "Malik Montana",
@@ -545,9 +832,20 @@
     "Żabson"
    ],
    "artists": [
-    "Malik Montana"
+    "Malik Montana",
+    "Żabson"
    ],
    "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 374507367,
+   "title": "Notatki z Marginesu",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
    "year": 2022
   },
   {
@@ -569,6 +867,16 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 421256237,
+   "title": "Ostatni Ziomal",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2023
   },
   {
    "cover": 268832182,
@@ -605,6 +913,20 @@
    "year": 2021
   },
   {
+   "cover": 809175671,
+   "title": "Muzyka Klasyczna",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "NOON"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2002
+  },
+  {
    "cover": 206246232,
    "title": "Alien",
    "artist": "Sobel",
@@ -617,6 +939,16 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 252374942,
+   "title": "!G! TAPE#1",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2019
   },
   {
    "cover": 637645791,
@@ -654,6 +986,20 @@
    "year": 2024
   },
   {
+   "cover": 147107752,
+   "title": "#Hot16Challenge2",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Kubi Producent"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 175739012,
    "title": "Kokain & Barbiepüppchen",
    "artist": "Eight O",
@@ -678,10 +1024,21 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 106130242,
+   "title": "Promienie Słońca",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 194805372,
@@ -708,6 +1065,19 @@
    "year": 2020
   },
   {
+   "cover": 106369412,
+   "title": "Twister",
+   "artist": "Żabson",
+   "feat": [
+    "Young Multi"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 275295582,
    "title": "Sukcesu Cena",
    "artist": "Malik Montana",
@@ -732,6 +1102,16 @@
    "year": 2020
   },
   {
+   "cover": 808444931,
+   "title": "Muzyka współczesna",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
    "cover": 1078533702,
    "title": "RIOTT",
    "artist": "Otsochodzi",
@@ -744,6 +1124,16 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 77483892,
+   "title": "Droga",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 195281202,
@@ -783,6 +1173,16 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 131018482,
+   "title": "Każdy Nowy Dzień",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 402062317,
@@ -867,6 +1267,20 @@
    "year": 2019
   },
   {
+   "cover": 379223087,
+   "title": "Dom Nad Wodą",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 244001642,
    "title": "Glosy w Glowie",
    "artist": "Malik Montana",
@@ -879,6 +1293,16 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 55568542,
+   "title": "Ja zarabiam Ty się bawisz",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 177854162,
@@ -914,6 +1338,33 @@
    "year": 2025
   },
   {
+   "cover": 58394792,
+   "title": "Mantra",
+   "artist": "Żabson",
+   "feat": [
+    "Quebonafide"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 115319862,
+   "title": "Elegancko",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Yzomandias"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 226342342,
    "title": "Amerykańskie Teledyski",
    "artist": "OKI",
@@ -927,7 +1378,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
@@ -941,6 +1393,20 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 966420911,
+   "title": "PRZEJŚCIE [25EP]",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Ajron"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 353689357,
@@ -1028,6 +1494,31 @@
    "year": 2021
   },
   {
+   "cover": 296921162,
+   "title": "Polski Karnawał",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson",
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 727223311,
+   "title": "HOLLYWOOD SMILE",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
    "cover": 354438177,
    "title": "Bryła (Club Edit)",
    "artist": "Kronkel Dom",
@@ -1068,6 +1559,26 @@
    "year": 2025
   },
   {
+   "cover": 67451212,
+   "title": "INTERNET.WAV",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 396046957,
+   "title": "Passion Fruits",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2016
+  },
+  {
    "cover": 344707047,
    "title": "Wjazd",
    "artist": "Malik Montana",
@@ -1104,6 +1615,16 @@
    ],
    "type": "album",
    "year": 2025
+  },
+  {
+   "cover": 78661882,
+   "title": "Kartel",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 339323907,
@@ -1151,6 +1672,21 @@
    "year": 2020
   },
   {
+   "cover": 587749952,
+   "title": "EKSKLUZYWNY GŁÓD",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
    "cover": 637197881,
    "title": "Rockstar",
    "artist": "White 2115",
@@ -1196,10 +1732,31 @@
    ],
    "artists": [
     "OKI",
-    "Sobel"
+    "Sobel",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 108644502,
+   "title": "Droptop",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 109970532,
+   "title": "Pamiętnik EX",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 490578495,
@@ -1214,6 +1771,21 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 230218382,
+   "title": "Wasabi",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Reto",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 418085647,
@@ -1232,6 +1804,20 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 809175721,
+   "title": "Muzyka Poważna",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "NOON"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2004
   },
   {
    "cover": 942895611,
@@ -1262,6 +1848,24 @@
    "year": 2021
   },
   {
+   "cover": 330078507,
+   "title": "Nie Mam Czasu Na Wakacje",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Waima",
+    "Pedro"
+   ],
+   "feat": [
+    "francis"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 339323097,
    "title": "WIĘCEJ DYMU",
    "artist": "2115",
@@ -1280,6 +1884,16 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 394593467,
+   "title": "Bonus EP",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2023
   },
   {
    "cover": 396289297,
@@ -1316,6 +1930,16 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 171917452,
+   "title": "Neandertalczyk",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 322258777,
@@ -1423,7 +2047,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2022
@@ -1454,6 +2079,36 @@
    "year": 2025
   },
   {
+   "cover": 577196951,
+   "title": "Abstrakt EP",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 227947602,
+   "title": "Sexoholik",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 715672991,
+   "title": "00 EP",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
    "cover": 835825762,
    "title": "Plan B",
    "artist": "Pezet",
@@ -1467,7 +2122,8 @@
     "Frenkie G"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "Pezet"
    ],
    "type": "single",
    "year": 2025
@@ -1485,7 +2141,8 @@
     "Deemz"
    ],
    "artists": [
-    "White 2115"
+    "White 2115",
+    "Żabson"
    ],
    "type": "single",
    "year": 2019
@@ -1603,6 +2260,21 @@
    "year": 2023
   },
   {
+   "cover": 138656072,
+   "title": "Powiedz Na Osiedlu",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "LOAA",
+    "Płomień 81"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 150705922,
    "title": "Dopiski",
    "artist": "Sobel",
@@ -1615,6 +2287,39 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 251406602,
+   "title": "Buzi",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 839371232,
+   "title": "Ten Sam Stan",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 115460872,
+   "title": "Inny Gatunek",
+   "artist": "Young Igi",
+   "feat": [
+    "Kizo"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 164422582,
@@ -1640,10 +2345,26 @@
     "Sobel"
    ],
    "artists": [
-    "Sobel"
+    "Sobel",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 493587601,
+   "title": "Stary Pezet (klasyczny)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Waco",
+    "Eklektik"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 649068521,
@@ -1664,6 +2385,19 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 112782712,
+   "title": "Idealne Połączenie",
+   "artist": "Young Igi",
+   "feat": [
+    "Jan-rapowanie"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 155539362,
@@ -1711,6 +2445,21 @@
    "year": 2020
   },
   {
+   "cover": 305583097,
+   "title": "NA FORACH",
+   "artist": "Rusina",
+   "mains": [
+    "Rusina",
+    "Young Igi",
+    "PSR"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 403721417,
    "title": "CYPHER2022",
    "artist": "club2020",
@@ -1738,7 +2487,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2023
@@ -1758,16 +2508,6 @@
    "year": 2025
   },
   {
-   "cover": 781860811,
-   "title": "ROCKST4R DELUXE",
-   "artist": "White 2115",
-   "artists": [
-    "White 2115"
-   ],
-   "type": "album",
-   "year": 2025
-  },
-  {
    "cover": 1065217791,
    "title": "2040: SŁAWA",
    "artist": "Mata",
@@ -1776,6 +2516,20 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 170422482,
+   "title": "Nigdy więcej",
+   "artist": "Marina",
+   "mains": [
+    "Marina",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 218712192,
@@ -1791,7 +2545,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
@@ -1837,6 +2592,36 @@
    "year": 2025
   },
   {
+   "cover": 251394752,
+   "title": "Deszcz Banknotów",
+   "artist": "Young Igi",
+   "feat": [
+    "Malik Montana"
+   ],
+   "artists": [
+    "Malik Montana",
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 923139391,
+   "title": "Def Jam World Tour: LOS ANGELES",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Żabson",
+    "Zalia",
+    "Asster"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
    "cover": 114977162,
    "title": "Koła",
    "artist": "OKI",
@@ -1870,6 +2655,35 @@
    "year": 2025
   },
   {
+   "cover": 104069282,
+   "title": "Piatek",
+   "artist": "Young Slash",
+   "mains": [
+    "Young Slash",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 318601187,
+   "title": "Jan Paweł",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer",
+    "Piotrek Lewandowski"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 322246567,
    "title": "Pieniądze, Dziewczyny, Zwrotki",
    "artist": "OKI",
@@ -1898,6 +2712,31 @@
    "year": 2023
   },
   {
+   "cover": 807752681,
+   "title": "Muzyka emocjonalna",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2009
+  },
+  {
+   "cover": 808507131,
+   "title": "Szkoła 81",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Onar",
+    "Płomień 81"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
    "cover": 881219742,
    "title": "BĘDĘ PREZYDENTEM :)",
    "artist": "Mata",
@@ -1917,6 +2756,21 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 350433817,
+   "title": "Jeden Świat",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Natalia Szroeder",
+    "Urbanski"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2022
@@ -1947,6 +2801,51 @@
    "year": 2023
   },
   {
+   "cover": 707978381,
+   "title": "KSZTAŁT MIŁOŚCI MIXTAPE",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 337344747,
+   "title": "MŁODY MA TO",
+   "artist": "BUHAJ KLAN",
+   "mains": [
+    "BUHAJ KLAN",
+    "Żabson",
+    "Waima"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 494309821,
+   "title": "Macrodosing",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kronkel Dom",
+    "Sir Mich"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
    "cover": 498691641,
    "title": "GiEwOnT",
    "artist": "Mata",
@@ -1955,6 +2854,31 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 851219382,
+   "title": "Obejmuję noce",
+   "artist": "Jonatan",
+   "mains": [
+    "Jonatan",
+    "Pezet",
+    "LIVKA"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 870665742,
+   "title": "HOLLYWOOD SMILE: Xtreme",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 892661772,
@@ -1986,7 +2910,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
@@ -2044,7 +2969,8 @@
     "Young Igi"
    ],
    "artists": [
-    "Otsochodzi"
+    "Otsochodzi",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2020
@@ -2059,6 +2985,20 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 343176857,
+   "title": "Gangi w LA",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Opiat"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2022
@@ -2117,6 +3057,24 @@
    "year": 2025
   },
   {
+   "cover": 227947632,
+   "title": "ULALA",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Young Leosia",
+    "Beteo"
+   ],
+   "feat": [
+    "Borucci"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 253534682,
    "title": "Oni Nie Zamkną Mnie",
    "artist": "OKI",
@@ -2127,7 +3085,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
@@ -2171,6 +3130,20 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 88300862,
+   "title": "Co jest ze mną nie tak",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Czarny HIFI"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2016
   },
   {
    "cover": 412035327,
@@ -2225,7 +3198,8 @@
    ],
    "artists": [
     "Otsochodzi",
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2021
@@ -2267,7 +3241,8 @@
     "PSR"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2023
@@ -2302,6 +3277,30 @@
    "year": 2024
   },
   {
+   "cover": 777714041,
+   "title": "Internaziomal",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 808551241,
+   "title": "Dziś w moim mieście",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Małolat"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2010
+  },
+  {
    "cover": 1046644482,
    "title": "10/10",
    "artist": "Malik Montana",
@@ -2316,6 +3315,16 @@
    "year": 2026
   },
   {
+   "cover": 349787817,
+   "title": "Małe Krople",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 358056437,
    "title": "Pleasure",
    "artist": "Young Igi",
@@ -2325,7 +3334,8 @@
     "@atutowy"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2022
@@ -2398,6 +3408,34 @@
    "year": 2025
   },
   {
+   "cover": 1143529361,
+   "title": "BLUEPRINT",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 161921652,
+   "title": "Zeszyt",
+   "artist": "Frosti Rege",
+   "mains": [
+    "Frosti Rege",
+    "Young Igi"
+   ],
+   "feat": [
+    "Voskovy",
+    "Pedro"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 402029467,
    "title": "Cheese",
    "artist": "Malik Montana",
@@ -2438,6 +3476,21 @@
    "year": 2021
   },
   {
+   "cover": 812256511,
+   "title": "Wołanie",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Ajron",
+    "Eldo"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 937461061,
    "title": "CALIFORNIA LOVE",
    "artist": "White 2115",
@@ -2471,6 +3524,106 @@
    "year": 2026
   },
   {
+   "cover": 69334392,
+   "title": "Mojżesz",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 180462122,
+   "title": "YACHT",
+   "artist": "Siles",
+   "mains": [
+    "Siles",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 187027572,
+   "title": "Ambicje",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 214819482,
+   "title": "Dym",
+   "artist": "alyona alyona",
+   "mains": [
+    "alyona alyona",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 221363952,
+   "title": "Nie muszę wracać",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "JIMEK"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 226741902,
+   "title": "Młody Boss",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 227947622,
+   "title": "OBOK",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Vladimir Cauchemar"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 251408642,
+   "title": "Bestia",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Worek"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 334049027,
    "title": "Luty",
    "artist": "Otsochodzi",
@@ -2489,7 +3642,8 @@
     "Young Igi"
    ],
    "artists": [
-    "Otsochodzi"
+    "Otsochodzi",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2022
@@ -2615,6 +3769,30 @@
    "year": 2025
   },
   {
+   "cover": 777635481,
+   "title": "To ziomal",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 878563152,
+   "title": "KLASYK",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Wiz Khalifa"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 967548341,
    "title": "Saudi",
    "artist": "Tax Free",
@@ -2656,6 +3834,21 @@
    "year": 2025
   },
   {
+   "cover": 329059177,
+   "title": "Mewa",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer",
+    "Piotrek Lewandowski"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 407913537,
    "title": "Sidehoe",
    "artist": "Żabson",
@@ -2664,7 +3857,8 @@
     "Bedoes 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -2696,6 +3890,21 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 918367411,
+   "title": "Historie z sąsiedztwa 2025",
+   "artist": "Płomień 81",
+   "mains": [
+    "Płomień 81",
+    "Pezet",
+    "Onar"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 971502221,
@@ -2735,6 +3944,52 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 109944532,
+   "title": "Ucieknij ze mną",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "DZIARMA",
+    "Deemz"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 188859142,
+   "title": "Układanki",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Err Bits"
+   ],
+   "feat": [
+    "Margaret"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 379223107,
+   "title": "Pierwszy Człowiek Na Księżycu",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 591322912,
@@ -2791,6 +4046,20 @@
    "year": 2021
   },
   {
+   "cover": 676868901,
+   "title": "PRZEKAZ MYŚLI",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Sir Mich"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 723975281,
    "title": "Z TYŁU GŁOWY",
    "artist": "Sobel",
@@ -2837,6 +4106,45 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 197583222,
+   "title": "Apteka",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 250772322,
+   "title": "Fenomenalny",
+   "artist": "Szczyl",
+   "mains": [
+    "Szczyl",
+    "Nolyrics Beats",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 252035072,
+   "title": "Audemars",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 401307507,
@@ -2915,6 +4223,40 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 869807632,
+   "title": "NTM",
+   "artist": "Płomień 81",
+   "mains": [
+    "Płomień 81",
+    "Pezet",
+    "Onar",
+    "Szwed SWD"
+   ],
+   "feat": [
+    "Sir Mich"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1150184731,
+   "title": "PESO",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Sokół",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 406348187,
@@ -3036,6 +4378,52 @@
    "year": 2026
   },
   {
+   "cover": 132952382,
+   "title": "A Pamiętasz Jak?",
+   "artist": "Numer Raz",
+   "mains": [
+    "Numer Raz",
+    "Pezet",
+    "Małolat"
+   ],
+   "feat": [
+    "Pyskaty",
+    "Onar",
+    "Ten Typ Mes",
+    "Stasiak",
+    "DJ Platoon",
+    "Hades",
+    "Diox",
+    "Sokół",
+    "ERO",
+    "Kosi",
+    "Pelson",
+    "Włodi",
+    "Juchas",
+    "Chada"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 226742042,
+   "title": "HOOD ANGEL",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "BENITO TUZZA",
+    "Beteo"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 227947612,
    "title": "Aromatyczne Przyprawy",
    "artist": "Żabson",
@@ -3044,7 +4432,8 @@
     "Mata"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "Żabson"
    ],
    "type": "single",
    "year": 2021
@@ -3063,6 +4452,31 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 403257037,
+   "title": "Przynajmniej nie kłamię",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 466835325,
+   "title": "Afrodyzjak",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kronkel Dom",
+    "Sir Mich"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 474857525,
@@ -3097,6 +4511,21 @@
    "year": 2020
   },
   {
+   "cover": 507769971,
+   "title": "Tokyo (współczesny)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Szamz",
+    "Bruno"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 635995801,
    "title": "</3 + :(",
    "artist": "Mata",
@@ -3105,6 +4534,20 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 787927691,
+   "title": "Odległość",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Favst"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 789835561,
@@ -3258,6 +4701,21 @@
    "year": 2025
   },
   {
+   "cover": 762793491,
+   "title": "Zizu",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Louis Villain",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 880432772,
    "title": "Rura musi yeah",
    "artist": "Tax Free",
@@ -3333,6 +4791,31 @@
    "year": 2020
   },
   {
+   "cover": 305503497,
+   "title": "RAIN",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 356463777,
+   "title": "VANILLA (Remix)",
+   "artist": "Friz",
+   "mains": [
+    "Friz",
+    "Przemek.pro",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 413498527,
    "title": "EK",
    "artist": "Milonair",
@@ -3342,6 +4825,16 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 418744477,
+   "title": "nie z tego świata",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -3374,10 +4867,26 @@
     "2K"
    ],
    "artists": [
-    "Otsochodzi"
+    "Otsochodzi",
+    "Young Igi"
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 562319001,
+   "title": "15 MINUT",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 566152841,
@@ -3457,6 +4966,33 @@
    "year": 2024
   },
   {
+   "cover": 678910321,
+   "title": "Sto żyć",
+   "artist": "Kasia Lins",
+   "mains": [
+    "Kasia Lins",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 716601831,
+   "title": "I00",
+   "artist": "Żabson",
+   "feat": [
+    "HXG"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 754452741,
    "title": "Opener",
    "artist": "Tax Free",
@@ -3473,6 +5009,16 @@
    "year": 2025
   },
   {
+   "cover": 777635661,
+   "title": "Trapollo",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
    "cover": 861223822,
    "title": "FAKTY",
    "artist": "Żabson",
@@ -3486,10 +5032,31 @@
     "god.wifi"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Pezet",
+    "Żabson"
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 918466521,
+   "title": "Wirują światła",
+   "artist": "Polska Wersja",
+   "mains": [
+    "Polska Wersja",
+    "Hinol Polska Wersja",
+    "Jano Polska Wersja",
+    "Pezet"
+   ],
+   "feat": [
+    "PSR",
+    "Dj lem"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single"
   },
   {
    "cover": 958045181,
@@ -3522,6 +5089,35 @@
    ],
    "type": "single",
    "year": 2026
+  },
+  {
+   "cover": 238820262,
+   "title": "Miraż",
+   "artist": "Coals",
+   "mains": [
+    "Coals",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 471997315,
+   "title": "TRZEBA MIEĆ",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 507216681,
@@ -3608,6 +5204,21 @@
    "year": 2023
   },
   {
+   "cover": 672518581,
+   "title": "Wszyscy to My",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Małgorzata Walewska",
+    "Luxon"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 678971261,
    "title": "WSZYSTKO MIJA",
    "artist": "Otsochodzi",
@@ -3649,6 +5260,36 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 793153931,
+   "title": "SUV BOOMER",
+   "artist": "Kizo",
+   "mains": [
+    "Kizo",
+    "Kaz Bałagane",
+    "Young Igi",
+    "BeMelo"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 826856161,
+   "title": "Nitro",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2025
@@ -3853,6 +5494,40 @@
    "year": 2024
   },
   {
+   "cover": 670350531,
+   "title": "KSZTAŁT MIŁOŚCI",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "bambi",
+    "Sergiusz"
+   ],
+   "feat": [
+    "2K",
+    "francis"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 697339001,
+   "title": "FAKE LOVER KILLA",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 737510121,
    "title": "BALASANA",
    "artist": "Sobel",
@@ -3867,6 +5542,45 @@
    "year": 2025
   },
   {
+   "cover": 787927571,
+   "title": "Lepiej gonić niż złapać",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 804903651,
+   "title": "100 W SERII",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Kizo",
+    "Worek"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 806714881,
+   "title": "Trappist",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "album",
+   "year": 2017
+  },
+  {
    "cover": 830525721,
    "title": "TOKSYNA",
    "artist": "Aron x Krux",
@@ -3877,6 +5591,20 @@
    ],
    "artists": [
     "Mata"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 893245892,
+   "title": "Bez i sen",
+   "artist": "PSR",
+   "mains": [
+    "PSR",
+    "Opał",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single"
   },
@@ -3904,6 +5632,21 @@
    ],
    "artists": [
     "Sobel"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1051689412,
+   "title": "ODDO",
+   "artist": "Louis Villain",
+   "mains": [
+    "Louis Villain",
+    "Pezet",
+    "JNKSH"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2026
@@ -3940,6 +5683,21 @@
    "year": 2026
   },
   {
+   "cover": 128408352,
+   "title": "New Year Freestyle",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kizo",
+    "Chris Abolade"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 133857582,
    "title": "Warsaw Local Boy",
    "artist": "Otsochodzi",
@@ -3962,6 +5720,75 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 251394832,
+   "title": "Pies",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 256905112,
+   "title": "Balon",
+   "artist": "PlanBe",
+   "mains": [
+    "PlanBe",
+    "Sir Mich",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 294295572,
+   "title": "List do mamy",
+   "artist": "urboishawty",
+   "mains": [
+    "urboishawty",
+    "Young Igi",
+    "KaCeZet"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 357173637,
+   "title": "Tonący",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 375410977,
+   "title": "Święty Bass",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Miły ATZ",
+    "TVB"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 441002847,
@@ -4006,6 +5833,21 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 501574281,
+   "title": "BIBA",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kronkel Dom",
+    "Kizo"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 518039532,
@@ -4135,6 +5977,30 @@
    "year": 2020
   },
   {
+   "cover": 656676751,
+   "title": "Mamy farta",
+   "artist": "Margaret",
+   "mains": [
+    "Margaret",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 657252681,
+   "title": "Techno (Remix)",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
    "cover": 663253141,
    "title": "40",
    "artist": "Malik Montana",
@@ -4218,6 +6084,19 @@
    "year": 2026
   },
   {
+   "cover": 251372132,
+   "title": "Giń Za Mnie",
+   "artist": "Young Igi",
+   "feat": [
+    "Szpaku"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 340745537,
    "title": "Paczkomat",
    "artist": "Otsochodzi",
@@ -4256,6 +6135,50 @@
    "year": 2023
   },
   {
+   "cover": 409670637,
+   "title": "PILL CRUSHER",
+   "artist": "PAKO",
+   "mains": [
+    "PAKO",
+    "Young Igi",
+    "BAHsick"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 474976275,
+   "title": "Sport",
+   "artist": "Zeamsone",
+   "mains": [
+    "Zeamsone",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475406545,
+   "title": "Ryzykowny Biznes",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kronkel Dom",
+    "Sir Mich"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 494262521,
    "title": "1000 lat",
    "artist": "Waima",
@@ -4280,6 +6203,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 520730642,
+   "title": "Tamtego Lata (radiowy)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Deemz"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2023
@@ -4350,6 +6287,20 @@
    "year": 2024
   },
   {
+   "cover": 655392141,
+   "title": "INTERNATIONAL",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Waima"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 729415551,
    "title": "NIE MA CB (PRZY MNIE TU)",
    "artist": "Kinny Zimmer",
@@ -4360,6 +6311,38 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 807270711,
+   "title": "Historie z sąsiedztwa",
+   "artist": "Płomień 81",
+   "mains": [
+    "Płomień 81",
+    "Pezet",
+    "Onar"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2005
+  },
+  {
+   "cover": 813250971,
+   "title": "Nisko jest niebo",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "feat": [
+    "Kayah"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2025
@@ -4380,6 +6363,16 @@
    "year": 2025
   },
   {
+   "cover": 850768102,
+   "title": "NIEISTOTNE",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 877847692,
    "title": "Happy New Year Freestyle 2",
    "artist": "White 2115",
@@ -4393,6 +6386,22 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 913305231,
+   "title": "TATU",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Zalia",
+    "Żabson"
+   ],
+   "artists": [
+    "Pezet",
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 993320531,
@@ -4466,6 +6475,16 @@
    "year": 2026
   },
   {
+   "cover": 252027952,
+   "title": "Kokaina",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 340722137,
    "title": "Bon Voyage - Lech Music 2020",
    "artist": "Albo Inaczej",
@@ -4476,6 +6495,26 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 341155657,
+   "title": "NO SECRET",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 372529127,
+   "title": "Icy Baby",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
    ],
    "type": "single",
    "year": 2022
@@ -4496,6 +6535,38 @@
    "artist": "OKI",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 411889217,
+   "title": "Nostalgia",
+   "artist": "Kacper HTA",
+   "mains": [
+    "Kacper HTA",
+    "Pezet",
+    "Avi"
+   ],
+   "feat": [
+    "Gibbs"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 416938907,
+   "title": "Kocham Cię",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "god.wifi"
+   ],
+   "artists": [
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -4602,6 +6673,21 @@
    "year": 2018
   },
   {
+   "cover": 569284541,
+   "title": "100K",
+   "artist": "Beteo",
+   "mains": [
+    "Beteo",
+    "Żabson",
+    "Deemz"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 600678792,
    "title": "Nawiedzony dom",
    "artist": "White 2115",
@@ -4665,6 +6751,30 @@
    "year": 2021
   },
   {
+   "cover": 638783281,
+   "title": "Park (Red Bull 64 Bars) Edit",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 655053021,
+   "title": "MAGIC CITY",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 669630021,
    "title": "LONDON EYE",
    "artist": "slowez",
@@ -4711,6 +6821,65 @@
    "year": 2025
   },
   {
+   "cover": 811537701,
+   "title": "TU I TERAZZ",
+   "artist": "Drabusheyka",
+   "mains": [
+    "Drabusheyka",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 819981661,
+   "title": "Prywaciarz",
+   "artist": "Małolat",
+   "mains": [
+    "Małolat",
+    "Pezet",
+    "Dtvnll"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 821568261,
+   "title": "FREESTYLE NIE JEST FREE",
+   "artist": "Asster",
+   "mains": [
+    "Asster",
+    "Young Igi",
+    "Prodbytwelve"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 918534721,
+   "title": "Od nowa",
+   "artist": "Kali",
+   "mains": [
+    "Kali",
+    "Pezet",
+    "Adz"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 938499451,
    "title": "NIE WSZYSTKO ZABOLI RAZ",
    "artist": "White 2115",
@@ -4736,6 +6905,50 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1036098492,
+   "title": "Bez nas nie zaczną",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "BeMelo"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1064275631,
+   "title": "RED BULL 64 BARS",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Mercury"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1071025412,
+   "title": "PORCELANA",
+   "artist": "Rene",
+   "mains": [
+    "Rene",
+    "Pezet",
+    "Gunz",
+    "Gedz"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2026
@@ -4775,6 +6988,62 @@
    "year": 2026
   },
   {
+   "cover": 1171327852,
+   "title": "Trzeci dzień",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Sokół",
+    "LIVKA",
+    "Mercury"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 252045192,
+   "title": "Nemo",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 252277242,
+   "title": "Oznaka Mężczyzn",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 276434452,
+   "title": "LIFESTYLE",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 293820192,
+   "title": "RUNNING MAN",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 397974777,
    "title": "Kochać bloki",
    "artist": "OKI",
@@ -4798,6 +7067,38 @@
    ],
    "artists": [
     "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 407609997,
+   "title": "francuskie filmy",
+   "artist": "Krzysztof Zalewski",
+   "mains": [
+    "Krzysztof Zalewski",
+    "Pezet",
+    "Favst"
+   ],
+   "feat": [
+    "Gibbs"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 458129675,
+   "title": "Driftem",
+   "artist": "Kizo",
+   "mains": [
+    "Kizo",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
    ],
    "type": "single",
    "year": 2023
@@ -4854,6 +7155,31 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 626827191,
+   "title": "JOHNNY DANG",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636002571,
+   "title": "Safari",
+   "artist": "Lanek",
+   "mains": [
+    "Lanek",
+    "Żabson",
+    "Smolasty"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 636425531,
@@ -4949,6 +7275,47 @@
    "year": 2025
   },
   {
+   "cover": 889298192,
+   "title": "GUARDIAN ANGEL ULTRA MAX",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Pezet",
+    "god.wifi",
+    "Asster"
+   ],
+   "artists": [
+    "Pezet",
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 897683522,
+   "title": "Odegaard",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 963890051,
+   "title": "fashionably late",
+   "artist": "5EB",
+   "mains": [
+    "5EB",
+    "wane"
+   ],
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1001716311,
    "title": "BIAŁY PIASEK",
    "artist": "Malik Montana",
@@ -4960,6 +7327,16 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1030778982,
+   "title": "Grand Soir",
+   "artist": "wane",
+   "artists": [
+    "wane"
    ],
    "type": "single",
    "year": 2026
@@ -5017,6 +7394,40 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 200270072,
+   "title": "PALM TREES",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 226741962,
+   "title": "Patrz Na Mnie",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Duszyn"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 260201892,
+   "title": "TIME",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 373969667,
@@ -5082,6 +7493,29 @@
    "year": 2020
   },
   {
+   "cover": 399985317,
+   "title": "Au freedersehen",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 418515927,
+   "title": "Tato",
+   "artist": "Żabson",
+   "feat": [
+    "Marcin"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 444363415,
    "title": "Kotlina Fellaz",
    "artist": "HAŁASTRA",
@@ -5108,6 +7542,36 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 493874841,
+   "title": "MMS",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Kronkel Dom",
+    "Sir Mich"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 580290871,
+   "title": "NA WIEKI",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 635934041,
@@ -5327,6 +7791,39 @@
    "year": 2024
   },
   {
+   "cover": 711332851,
+   "title": "Zrobiłem to po swojemu",
+   "artist": "Miszel",
+   "mains": [
+    "Miszel",
+    "Pezet",
+    "PREMIXM"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 723410861,
+   "title": "Mural",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "vkie",
+    "Pedro"
+   ],
+   "feat": [
+    "BAHsick"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 748853901,
    "title": "Motivation",
    "artist": "Russ Millions",
@@ -5336,6 +7833,82 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 762743681,
+   "title": "KARATY",
+   "artist": "Asster",
+   "mains": [
+    "Asster",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 807270731,
+   "title": "Piroman",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "STEEZ83"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 811435571,
+   "title": "Alexis Sanchez",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812747251,
+   "title": "Obrazy Pollocka (Radio Edit)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812747291,
+   "title": "Intro (cuty: DJ Panda)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 837118092,
+   "title": "Wszystkim Czym Chcesz",
+   "artist": "wane",
+   "artists": [
+    "wane"
    ],
    "type": "single",
    "year": 2025
@@ -5390,6 +7963,36 @@
    "year": 2025
   },
   {
+   "cover": 1007246041,
+   "title": "Gołębie",
+   "artist": "Faustyna Maciejczuk",
+   "mains": [
+    "Faustyna Maciejczuk",
+    "Kuba Więcek",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1024833031,
+   "title": "Sopot",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Hellfield",
+    "Sentino"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1059511612,
    "title": "GIŃ ZA MNIE",
    "artist": "Otsochodzi",
@@ -5399,6 +8002,21 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1061456432,
+   "title": "Overboost",
+   "artist": "Kaz Bałagane",
+   "mains": [
+    "Kaz Bałagane",
+    "Pezet",
+    "HAŁASTRA"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2026
@@ -5448,6 +8066,65 @@
    "year": 2026
   },
   {
+   "cover": 1139838491,
+   "title": "MEGAN FOX",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Mercury",
+    "Worek"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 226742072,
+   "title": "Bez Emocji",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 251372112,
+   "title": "Richard Millie",
+   "artist": "Young Igi",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "artists": [
+    "Otsochodzi",
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 252045202,
+   "title": "Złoty Środek",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 335153987,
+   "title": "IS IT WORTH IT",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 374005247,
    "title": "Fre4sty7e",
    "artist": "OKI",
@@ -5456,6 +8133,36 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 395913237,
+   "title": "Rich Art",
+   "artist": "Żabson",
+   "feat": [
+    "Borixon"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 397875037,
+   "title": "Mało",
+   "artist": "Catchup",
+   "mains": [
+    "Catchup",
+    "Young Igi"
+   ],
+   "feat": [
+    "Frank Leen"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 397927637,
@@ -5467,7 +8174,8 @@
     "zxbrv"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -5486,6 +8194,16 @@
    "year": 2023
   },
   {
+   "cover": 402470847,
+   "title": "BubbleGum Free",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
    "cover": 418711597,
    "title": "Hop",
    "artist": "Żabson",
@@ -5495,7 +8213,8 @@
     "LDO"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -5519,6 +8238,21 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 475913765,
+   "title": "Ferrari",
+   "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Young Igi",
+    "Abel de Jong"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 487539985,
@@ -5564,6 +8298,82 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 525239662,
+   "title": "Polskie Ciężkie Trapisko",
+   "artist": "ZetHa",
+   "mains": [
+    "ZetHa",
+    "Żabson",
+    "Olszakumpel"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 526417112,
+   "title": "Rap Robię (2017)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "NOON"
+   ],
+   "feat": [
+    "Grammatik",
+    "Małolat"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 555732262,
+   "title": "BOSSMOVES",
+   "artist": "Wroobel",
+   "mains": [
+    "Wroobel",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 571372571,
+   "title": "Tonic Espresso (Remix)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Dj.Frodo",
+    "Shimz"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 578645191,
+   "title": "Czego chcę?",
+   "artist": "Gree",
+   "mains": [
+    "Gree",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 584328612,
@@ -5865,6 +8675,24 @@
    "year": 2025
   },
   {
+   "cover": 734581501,
+   "title": "Ewa Farna",
+   "artist": "Frosti",
+   "mains": [
+    "Frosti",
+    "Ernesto Uno",
+    "Żabson"
+   ],
+   "feat": [
+    "Yzomandias"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 755565071,
    "title": "Lovestory",
    "artist": "White 2115",
@@ -5873,6 +8701,159 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 807922521,
+   "title": "#1 (Clouds Fest Rework)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Jimek"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 808507201,
+   "title": "Nie zobaczysz łez",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812747341,
+   "title": "Maradona",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Onar",
+    "Płomień 81"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812747421,
+   "title": "Gorzka woda",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812835721,
+   "title": "Popiół",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Onar",
+    "Płomień 81"
+   ],
+   "feat": [
+    "Kabe"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 814211251,
+   "title": "VV",
+   "artist": "3Brat",
+   "mains": [
+    "3Brat",
+    "Bruno",
+    "Pezet",
+    "3BB"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 835379472,
+   "title": "BOUNCE BACK",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 941789741,
+   "title": "Chiński Nowy Rok",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 958753221,
+   "title": "Śmigus Dyngus",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "gustaw muszla",
+    "ak47liltwan"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 1000524401,
+   "title": "Etiuda nr2 PEZET",
+   "artist": "JIMEK",
+   "mains": [
+    "JIMEK",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1006008201,
+   "title": "DESIGNER",
+   "artist": "Eryk Moczko",
+   "mains": [
+    "Eryk Moczko",
+    "Żabson",
+    "MIU"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 1058849232,
@@ -5917,6 +8898,29 @@
    ],
    "type": "single",
    "year": 2026
+  },
+  {
+   "cover": 251361682,
+   "title": "Flava",
+   "artist": "Young Igi",
+   "feat": [
+    "Kaz Bałagane"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 365776087,
+   "title": "Szmal",
+   "artist": "Young Igi",
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 373987937,
@@ -6028,6 +9032,51 @@
    "year": 2023
   },
   {
+   "cover": 522877172,
+   "title": "Taling Ngam",
+   "artist": "Borixon",
+   "mains": [
+    "Borixon",
+    "Żabson",
+    "PLN.BEATZ"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 574439621,
+   "title": "CHESS CLUB",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 597230452,
+   "title": "Pełen Obraz",
+   "artist": "KęKę",
+   "mains": [
+    "KęKę",
+    "Żabson",
+    "PSR"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 635999511,
    "title": "Traproom",
    "artist": "White 2115",
@@ -6066,6 +9115,21 @@
    "year": 2019
   },
   {
+   "cover": 636061061,
+   "title": "Amsterdam",
+   "artist": "Janusz Walczuk",
+   "mains": [
+    "Janusz Walczuk",
+    "Young Igi",
+    "Pedro"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 636425371,
    "title": "Cry Baby",
    "artist": "White 2115",
@@ -6074,6 +9138,21 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 636425391,
+   "title": "SQNHEAD",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Białas",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 636425441,
@@ -6152,6 +9231,38 @@
    "year": 2018
   },
   {
+   "cover": 636426861,
+   "title": "Pustka",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Sokół",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636427001,
+   "title": "Klasyczny trap",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Żabson",
+    "Beteo"
+   ],
+   "artists": [
+    "Mata",
+    "White 2115",
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 636427021,
    "title": "Porsche",
    "artist": "White 2115",
@@ -6177,6 +9288,21 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636453781,
+   "title": "Rusztom",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Białas",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
    ],
    "type": "single",
    "year": 2023
@@ -6276,6 +9402,34 @@
    "year": 2024
   },
   {
+   "cover": 705649441,
+   "title": "FUTURE TRUNKS",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 723410831,
+   "title": "Top5",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "BSK",
+    "MIROFF"
+   ],
+   "feat": [
+    "asl33p"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 785308571,
    "title": "MONOPOLY",
    "artist": "Berson",
@@ -6292,6 +9446,177 @@
    "year": 2025
   },
   {
+   "cover": 807270751,
+   "title": "Magenta (ŚWIĘTY BASS Remix)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "ŚWIĘTY BASS",
+    "@atutowy"
+   ],
+   "feat": [
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 807270771,
+   "title": "Rap Game",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer",
+    "DJ Panda"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 807922511,
+   "title": "Ostatni track",
+   "artist": "Pezet",
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 812835711,
+   "title": "98 (cuty DJ Panda)",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812835761,
+   "title": "Woda Taka Głęboka",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Onar",
+    "Płomień 81"
+   ],
+   "feat": [
+    "Louis Villain"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812835831,
+   "title": "Powiedz na osiedlu 2020",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Onar",
+    "Płomień 81"
+   ],
+   "feat": [
+    "Kali",
+    "Paluch"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812843111,
+   "title": "Mem",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 873867922,
+   "title": "CZARNY KOT",
+   "artist": "TUZZA Globale",
+   "mains": [
+    "TUZZA Globale",
+    "Young Igi",
+    "Hut"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 873870022,
+   "title": "LO'REAL",
+   "artist": "TUZZA Globale",
+   "mains": [
+    "TUZZA Globale",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 880020652,
+   "title": "TERAZ WIEM FREESTYLE",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 880020682,
+   "title": "KOE-L SKYE",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 894257392,
+   "title": "LET THE BAND PLAY",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Asster"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 968704671,
    "title": "RIO / NA ŻYWO",
    "artist": "White 2115",
@@ -6302,6 +9627,22 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1006151481,
+   "title": "Tenten",
+   "artist": "Wenext",
+   "mains": [
+    "Wenext",
+    "Młody West",
+    "wane",
+    "Okekel"
+   ],
+   "artists": [
+    "wane"
    ],
    "type": "single",
    "year": 2026
@@ -6414,6 +9755,22 @@
    "year": 2026
   },
   {
+   "cover": 1145994791,
+   "title": "KLASWIX",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Borro",
+    "MIKOUAJ REJW",
+    "WIXAPOL"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1162437102,
    "title": "WSZYSTKO GUCCI",
    "artist": "White 2115",
@@ -6428,6 +9785,37 @@
    "year": 2026
   },
   {
+   "cover": 399969947,
+   "title": "Pokaż (Remix)",
+   "artist": "Siles",
+   "mains": [
+    "Siles",
+    "Qry",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 418876347,
+   "title": "Petrolheadz",
+   "artist": "Siwers",
+   "mains": [
+    "Siwers",
+    "Pezet",
+    "Kukon",
+    "AMEN HEWRA"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 418991167,
    "title": "Mam chill",
    "artist": "Sitek",
@@ -6440,6 +9828,111 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 458129715,
+   "title": "Gra o tron",
+   "artist": "Kizo",
+   "mains": [
+    "Kizo",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 471156045,
+   "title": "Dzieciaki z ulicy",
+   "artist": "Rest Dixon37",
+   "mains": [
+    "Rest Dixon37",
+    "Kacper HTA",
+    "Pezet"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487057715,
+   "title": "Nie bądź zdziwiony",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Kaz Bałagane",
+    "Peja"
+   ],
+   "feat": [
+    "Slums Attack"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 487988245,
+   "title": "Smak życia",
+   "artist": "Peja",
+   "mains": [
+    "Peja",
+    "Magiera",
+    "Pezet"
+   ],
+   "feat": [
+    "Slums Attack"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 584790022,
+   "title": "S. D. A.",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 587464982,
+   "title": "BOTTLE POP",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 606353652,
+   "title": "KLASA BIZNES",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 635995961,
@@ -6663,6 +10156,51 @@
    "year": 2017
   },
   {
+   "cover": 690569111,
+   "title": "UMOWA",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Sergiusz",
+    "2K"
+   ],
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 723410841,
+   "title": "Błogosławieństwa",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "3Brat",
+    "Bruno"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 723410881,
+   "title": "Argument",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "bango balenci",
+    "Pedro"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 735707061,
    "title": "Replay",
    "artist": "Olek",
@@ -6677,6 +10215,59 @@
    ],
    "type": "single",
    "year": 2017
+  },
+  {
+   "cover": 813248291,
+   "title": "Zonda",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Auer"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 986823061,
+   "title": "EMIRATES",
+   "artist": "Ernesto Uno",
+   "mains": [
+    "Ernesto Uno",
+    "Żabson"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1006268672,
+   "title": "Wiem że jesteś moją fanką",
+   "artist": "VHS",
+   "mains": [
+    "VHS",
+    "Żabson",
+    "Wroobel"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1075476732,
+   "title": "Kawaii",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 1102797392,
@@ -6694,6 +10285,58 @@
    "year": 2026
   },
   {
+   "cover": 1125349302,
+   "title": "blurry",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "god.wifi"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1128989121,
+   "title": "Powiedz To",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1140687511,
+   "title": "Muzyczne towarzystwo",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Spider"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 1140687601,
+   "title": "Paganini",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Spider"
+   ],
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
    "cover": 1145200281,
    "title": "JEST OKEJ!",
    "artist": "Frosti",
@@ -6704,6 +10347,20 @@
    ],
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1166832252,
+   "title": "Chanel",
+   "artist": "slowez",
+   "mains": [
+    "slowez",
+    "Young Igi"
+   ],
+   "artists": [
+    "Young Igi"
    ],
    "type": "single",
    "year": 2026
