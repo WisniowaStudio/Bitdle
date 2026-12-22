@@ -1,0 +1,1148 @@
+{
+ "_info": "Generowane przez scripts/build-covers.mjs. Kolejność = popularność.",
+ "covers": [
+  {
+   "cover": 226776462,
+   "title": "OIO",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
+   "cover": 56614572,
+   "title": "Uzależniony",
+   "artist": "Smolasty",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 10140236,
+   "title": "7",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2015
+  },
+  {
+   "cover": 324315667,
+   "title": "PRODUKT47",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2022
+  },
+  {
+   "cover": 595102332,
+   "title": "ERA47",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 566303541,
+   "title": "TTHE GRIND",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 345208037,
+   "title": "Tarcho Terror",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2022
+  },
+  {
+   "cover": 308491247,
+   "title": "Jeżyk!",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 224219142,
+   "title": "Worki W Tłum",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 135715312,
+   "title": "2011",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 1078533702,
+   "title": "RIOTT",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 402062317,
+   "title": "77747mixtape",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 317849007,
+   "title": "Jakie To Uczucie?",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 373956657,
+   "title": "47universe",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 226342342,
+   "title": "Amerykańskie Teledyski",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 255659942,
+   "title": "Rutyna",
+   "artist": "Deemz",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 812870281,
+   "title": "3347",
+   "artist": "Mata",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 324386277,
+   "title": "Dzielny Pacjent",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 490578495,
+   "title": "JEREMY SOCHAN",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 418085647,
+   "title": "SPRZEDAŁEM SIĘ",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 396289297,
+   "title": "Malibu Barbie",
+   "artist": "club2020",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 382538477,
+   "title": "club2020",
+   "artist": "club2020",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 402056137,
+   "title": "47playground",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 737985941,
+   "title": "I MISS YOU ON TOUR",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 951424051,
+   "title": "REKLAMACJA'47",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 492707921,
+   "title": "SEXTAPE / MTW",
+   "artist": "Sobel",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 164422582,
+   "title": "Reksiu",
+   "artist": "Margaret",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 649068521,
+   "title": "Nowy Kolor",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2017
+  },
+  {
+   "cover": 403721417,
+   "title": "CYPHER2022",
+   "artist": "club2020",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 218712192,
+   "title": "Przypadkiem",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 114977162,
+   "title": "Koła",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 322246567,
+   "title": "Pieniądze, Dziewczyny, Zwrotki",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 327724877,
+   "title": "KFC",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 210398642,
+   "title": "Moonwalk",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 704532761,
+   "title": "szary blok",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 127033732,
+   "title": "Oopsy Daisy",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 321124437,
+   "title": "WWA Melanż",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 253534682,
+   "title": "Oni Nie Zamkną Mnie",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 649072761,
+   "title": "Miłość",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 213852252,
+   "title": "WMTB",
+   "artist": "OKI",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 406598167,
+   "title": "No weź",
+   "artist": "club2020",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 358056437,
+   "title": "Pleasure",
+   "artist": "Young Igi",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 571435981,
+   "title": "KAUCJA",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 334049027,
+   "title": "Luty",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 337450907,
+   "title": "Poj*bane Stany",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 375422867,
+   "title": "Oki & Nearr",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
+   "cover": 577712471,
+   "title": "ILE LAT?",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 649072591,
+   "title": "Slam",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2016
+  },
+  {
+   "cover": 768203391,
+   "title": "1DAY IN LA",
+   "artist": "francis",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 591322912,
+   "title": "AGENT47",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 700890081,
+   "title": "300 BANIEK",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1040047342,
+   "title": "WIĘCEJ NIEBA",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 410889617,
+   "title": "Deszcz",
+   "artist": "club2020",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 186166602,
+   "title": "Teraz Albo Nigdy",
+   "artist": "Eis",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 503573671,
+   "title": "WSZYSTKO GUCCI",
+   "artist": "Young Igi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 568856071,
+   "title": "WODA SODOWA",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 861223822,
+   "title": "FAKTY",
+   "artist": "Żabson",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 553874542,
+   "title": "Piegi",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 678971261,
+   "title": "WSZYSTKO MIJA",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 1024088051,
+   "title": "NIC NIE MIJA / za tten rap",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 131876852,
+   "title": "Pada",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 240540972,
+   "title": "Całe życie uczą mnie kontroli",
+   "artist": "Magiera",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 397900737,
+   "title": "SIRI",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 133857582,
+   "title": "Warsaw Local Boy",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 192204672,
+   "title": "Lobby",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 535478612,
+   "title": "RAP",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 570273111,
+   "title": "WRAK",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 583860412,
+   "title": "NA ZAWSZE MAŁOLAT",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 622879401,
+   "title": "najlepszy dzień",
+   "artist": "Kuban",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 1137803791,
+   "title": "GATSBY",
+   "artist": "SVM!R",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 340745537,
+   "title": "Paczkomat",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 374005257,
+   "title": "Whoop?",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 397900787,
+   "title": "Justin Bieber",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 544850422,
+   "title": "New York Freestyle",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 562279061,
+   "title": "BLOK!",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 829346731,
+   "title": "NAWETT JAK",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 340722137,
+   "title": "Bon Voyage - Lech Music 2020",
+   "artist": "Albo Inaczej",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 373987927,
+   "title": "Baddest",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 399517347,
+   "title": "47REMIX PACK",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 397974777,
+   "title": "Kochać bloki",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 458600585,
+   "title": "Pogo",
+   "artist": "Kizo",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 135903712,
+   "title": "$ Class",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 373969667,
+   "title": "Drug",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 397899487,
+   "title": "NIE MARTW SIĘ MAMO",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 397900767,
+   "title": "Ktoś czeka",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 397927557,
+   "title": "TAK BARDZO",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 444363415,
+   "title": "Kotlina Fellaz",
+   "artist": "HAŁASTRA",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 649076171,
+   "title": "Worldwide",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 1059511612,
+   "title": "GIŃ ZA MNIE",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1127033751,
+   "title": "bravo!",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 374005247,
+   "title": "Fre4sty7e",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 397927637,
+   "title": "DLA ZIOMALI",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 397929487,
+   "title": "Na kodach",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 418711597,
+   "title": "Hop",
+   "artist": "Żabson",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 648935481,
+   "title": "Mów",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 649074391,
+   "title": "Dla mnie",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 649076851,
+   "title": "Yessirski",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 373987937,
+   "title": "Zimna Wódka",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 399554837,
+   "title": "GOAT",
+   "artist": "ZetHa",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 648935291,
+   "title": "Kevin",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 649063341,
+   "title": "Euforia",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 649063401,
+   "title": "Nigdy już nie będzie jak kiedyś",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 649070101,
+   "title": "Wszystko co mam",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi",
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 676668391,
+   "title": "Kiedyś Cię Znajdę",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 785308571,
+   "title": "MONOPOLY",
+   "artist": "Berson",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 418991167,
+   "title": "Mam chill",
+   "artist": "Sitek",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 649069951,
+   "title": "A & K",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 649070341,
+   "title": "Sumienie",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 649075971,
+   "title": "Nagrania (00:37)",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 649076471,
+   "title": "Kręcę*",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 650537211,
+   "title": "Tel3f0ny",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2017
+  },
+  {
+   "cover": 1102797392,
+   "title": "Dziwak",
+   "artist": "Kaz Bałagane",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1145200281,
+   "title": "JEST OKEJ!",
+   "artist": "Frosti",
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  }
+ ]
+}
