@@ -1,6 +1,5 @@
 import tracksJson from '@/data/tracks.json';
 import tekstyJson from '@/data/teksty.json';
-import demoTekstyJson from '@/data/demo-teksty.json';
 import artistsConfig from '@/config/artists.json';
 import { norm } from './text';
 import type { Level, Library, TekstEntry, Track, WersEntry } from './types';
@@ -15,11 +14,9 @@ export const LIB: Library = {
 export const BANNED = banned;
 
 const own = tekstyJson as { tekst: TekstEntry[]; wersy: WersEntry[] };
-const demo = demoTekstyJson as { tekst: TekstEntry[]; wersy: WersEntry[] };
-/** Dopóki teksty.json jest pusty, Tekst i Dokończ wers działają na danych demo. */
-const useOwn = own.tekst.length > 0 || own.wersy.length > 0;
-export const TEKST: TekstEntry[] = (useOwn ? own.tekst : demo.tekst).filter((t) => !banned.has(norm(t.artist)));
-export const WERSY: WersEntry[] = (useOwn ? own.wersy : demo.wersy).filter((t) => !banned.has(norm(t.artist)));
+/** Teksty tylko z data/teksty.json (prawdziwe, z prawami). Pusta lista = tryb pokazuje „wkrótce”. */
+export const TEKST: TekstEntry[] = own.tekst.filter((t) => !banned.has(norm(t.artist)));
+export const WERSY: WersEntry[] = own.wersy.filter((t) => !banned.has(norm(t.artist)));
 
 const byTitle = new Map<string, Track>();
 for (const t of LIB.tracks) if (!byTitle.has(norm(t.title))) byTitle.set(norm(t.title), t);

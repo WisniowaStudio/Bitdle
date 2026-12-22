@@ -50,7 +50,7 @@ async function all(path) {
 /** „Tytuł (feat. X)” → „Tytuł”. */
 const cleanTitle = (t) => t.replace(/\s*[([](feat|ft)\.?\s[^)\]]*[)\]]/gi, '').replace(/\s+/g, ' ').trim();
 /** Wersje, których nie chcemy w grze. */
-const SKIP = /\b(instrumental|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b/i;
+const SKIP = /\b(instrumental|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b|skit/i;
 
 async function findArtist(name) {
   const r = await get(`/search/artist?q=${encodeURIComponent(name)}&limit=10`);
@@ -81,6 +81,8 @@ async function addTrack(t, ctx, base) {
   const prev = tracks.get(key);
   if (prev) {
     prev.rank = Math.max(prev.rank, rank);
+    // ten sam utwór wydany wcześniej jako singiel, a potem na albumie → liczy się album
+    if (!prev.album && ctx.album) Object.assign(prev, { album: ctx.album, albumYear: ctx.year });
     prev.sources.add(base);
     return;
   }
@@ -107,7 +109,10 @@ for (const name of cfg.artists) {
     .sort((x, y) => (x.release_date || '').localeCompare(y.release_date || ''));
   for (const al of albums) {
     const year = Number((al.release_date || '').slice(0, 4)) || undefined;
-    const title = al.title.replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/i, '').trim();
+    const title = al.title
+      .replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/i, '')
+      .replace(/\s*:\s*CD\s*\d+$/i, '')
+      .trim();
     const ctx = al.record_type === 'single' ? {} : { album: title, year };
     if (ctx.album && !albumIds[title]) albumIds[title] = al.id;
     for (const t of await all(`/album/${al.id}/tracks`)) await addTrack(t, ctx, a.name);

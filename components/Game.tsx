@@ -1,12 +1,14 @@
 'use client';
 
-import { useState, type CSSProperties } from 'react';
-import { LEVEL_COLOR, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
-import { LIB, TEKST, WERSY } from '@/lib/data';
-import type { DailyPicks } from '@/lib/pick';
-import { store, EMPTY_STATS, type Stats } from '@/lib/storage';
-import { num } from '@/lib/text';
-import type { DayInfo, EndlessLevel, Kind, Level, Mode, Try } from '@/lib/types';
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
+import { albumOf, featOf, LIB, TEKST, trackFor, WERSY } from '@/lib/data';
+import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
+import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
+import { poolFor, type DailyPicks } from '@/lib/pick';
+import { store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
+import { closeEnough, hash, norm, num, plural } from '@/lib/text';
+import type { DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
 import { DailyBar, EndlessBar, type LevelMark } from './Levels';
@@ -14,36 +16,370 @@ import PickButton from './PickButton';
 import AudioClue from './game/AudioClue';
 import TekstClue from './game/TekstClue';
 import WersClue from './game/WersClue';
-import GuessBar from './game/GuessBar';
+import GuessBar, { type Candidate } from './game/GuessBar';
 import History from './game/History';
-import { RulesModal, StatsModal, type KindStats } from './modals/InfoModals';
+import RevealCard, { type RevealInfo } from './game/RevealCard';
+import { useClipPlayer } from './game/useClipPlayer';
+import { ConfirmModal, RulesModal, StatsModal, type KindStats } from './modals/InfoModals';
+import ResultModal, { type GridCell, type ResultView } from './modals/ResultModal';
+import PickerModal from './modals/PickerModal';
 import s from './Game.module.css';
 
-type ModalName = null | 'rules' | 'stats';
+type Item = (Track | TekstEntry | WersEntry) & { title: string; artist: string };
+type ModalName = null | 'rules' | 'stats' | 'confirm' | 'result' | 'pick';
 
-const NO_MARKS: Record<Level, LevelMark> = { easy: '', mid: '', hard: '' };
+interface Round {
+  item: Item | null;
+  tries: Try[];
+  done: boolean;
+  win: boolean;
+}
+
+const EMPTY_ROUND: Round = { item: null, tries: [], done: false, win: false };
+const EMO: Record<GridCell, string> = { ok: '🟩', wrong: '🟥', half: '🟨', skip: '⬛', '': '⬜' };
+
+const loadFilter = (): Set<string> | null => {
+  const f = store.get<string[] | null>('filter', null);
+  return f && f.length ? new Set(f) : null;
+};
 
 export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }) {
   const [mode, setMode] = useState<Mode>('daily');
   const [kind, setKind] = useState<Kind>('audio');
   const [dlvl, setDlvl] = useState<Level>('easy');
   const [lvl, setLvl] = useState<EndlessLevel>('easy');
+  const [filter, setFilter] = useState<Set<string> | null>(null);
   const [modal, setModal] = useState<ModalName>(null);
+  const [round, setRound] = useState<Round>(EMPTY_ROUND);
+  const [res, setRes] = useState<WersDayRow[]>([]); // Dokończ wers: wyniki dnia
+  const [streak, setStreak] = useState(0);
+  const [over, setOver] = useState(false);
+  const [msg, setMsg] = useState('');
+  const [toast, setToast] = useState('');
+  const [shakeKey, setShakeKey] = useState(0);
+  const [dz, setDz] = useState<{ id: number; data: DeezerTrack | null; err?: boolean } | null>(null);
+  const used = useRef(new Set<string>());
+  const resultTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
-  // Etap 1: pusta runda (bez prób) – mechanika w etapie 2.
-  const tries: Try[] = [];
-  const done = false;
-  const step = Math.min(tries.length, STEPS.length - 1);
+  useEffect(() => setFilter(loadFilter()), []);
 
-  const curLevel: EndlessLevel = mode === 'daily' ? (kind === 'wers' ? 'easy' : dlvl) : lvl;
+  const today = day.date;
+  const filt = mode === 'endless' ? filter : null;
+  const sig = filterSig(filt);
+  const allowed = useMemo(() => allowedBy(filt), [sig]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const track = LIB.tracks.find((t) => t.id === picks.audio[dlvl]) || LIB.tracks[0];
-  const tekst = TEKST[picks.tekst[dlvl] ?? 0];
-  const wers = WERSY[picks.wers[0] ?? 0];
-  const words = tekst.text.split(/\s+/);
+  const sourceFor = useCallback(
+    (k: Kind): Item[] => ((k === 'audio' ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
+    [allowed],
+  );
+
+  const dkey = (k: Kind, l: Level) => `d:${today}:${k}:${l}`;
+  const wkey = `d:${today}:wers`;
+  const bestKey = `bestS:${kind}:${lvl}${sig ? ':' + hash(sig) : ''}`;
+
+  const { item, tries, done, win } = round;
+  const words = kind === 'tekst' && item && 'text' in item ? item.text.split(/\s+/) : [];
   const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : STEPS.length;
+  const step = done ? STEPS.length - 1 : Math.min(tries.length, STEPS.length - 1);
+  const stage = Math.min(res.length, 2);
+  const curLevel: EndlessLevel = mode === 'daily' ? (kind === 'wers' ? LEVELS[stage] : dlvl) : lvl;
+
+  /* ---------- wybór utworu ---------- */
+  const dailyItem = useCallback(
+    (k: Kind, l: Level, wersIdx = 0): Item | null => {
+      if (k === 'audio') return LIB.tracks.find((t) => t.id === picks.audio[l]) || null;
+      if (k === 'tekst') {
+        const i = picks.tekst[l];
+        return i === null ? null : TEKST[i] || null;
+      }
+      const i = picks.wers[wersIdx];
+      return i === null || i === undefined ? null : WERSY[i] || null;
+    },
+    [picks],
+  );
+
+  const randomItem = useCallback((): Item | null => {
+    const p = poolFor(sourceFor(kind), lvl);
+    if (!p.length) return null;
+    let free = p.filter((x) => !used.current.has(x.title));
+    if (!free.length) {
+      p.forEach((x) => used.current.delete(x.title));
+      free = p;
+    }
+    const it = free[Math.floor(Math.random() * free.length)];
+    used.current.add(it.title);
+    return it;
+  }, [kind, lvl, sourceFor]);
+
+  const newRound = useCallback(() => {
+    clearTimeout(resultTimer.current);
+    setModal(null);
+    setMsg('');
+    setRound({ ...EMPTY_ROUND, item: randomItem() });
+  }, [randomItem]);
+
+  const start = useCallback(() => {
+    clearTimeout(resultTimer.current);
+    setModal((m) => (m === 'result' || m === 'confirm' ? null : m));
+    setMsg('');
+    setStreak(0);
+    setOver(false);
+    used.current.clear();
+    if (mode === 'endless') {
+      setRes([]);
+      newRound();
+      return;
+    }
+    if (kind === 'wers') {
+      const sv = store.get<{ res: WersDayRow[]; cur?: Try[] }>(wkey, { res: [] });
+      const rows = sv.res || [];
+      setRes(rows);
+      if (rows.length >= 3) {
+        const last = rows[rows.length - 1];
+        const it = WERSY.find((w) => w.title === last.t) || dailyItem('wers', 'hard', 2);
+        setRound({ item: it, tries: last.tr || [], done: true, win: !!last.pts });
+      } else {
+        setRound({ item: dailyItem('wers', LEVELS[rows.length], rows.length), tries: sv.cur || [], done: false, win: false });
+      }
+      return;
+    }
+    setRes([]);
+    const sv = store.get<DailyResult | null>(dkey(kind, dlvl), null);
+    setRound({ item: dailyItem(kind, dlvl), tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win });
+  }, [mode, kind, dlvl, wkey, dailyItem, newRound]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // nowa gra po zmianie trybu, rodzaju, poziomu albo wyboru wykonawców
+  useEffect(() => {
+    start();
+  }, [mode, kind, dlvl, lvl, sig]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  /* ---------- Deezer: podgląd, okładka, link ---------- */
+  const dzId = item ? (('deezerId' in item && item.deezerId) || trackFor(item)?.deezerId) : undefined;
+  useEffect(() => {
+    if (!dzId) return setDz(null);
+    let live = true;
+    setDz({ id: dzId, data: null });
+    deezerTrack(dzId).then(
+      (data) => live && setDz({ id: dzId, data }),
+      () => live && setDz({ id: dzId, data: null, err: true }),
+    );
+    return () => {
+      live = false;
+    };
+  }, [dzId]);
+  const dzData = dz && dz.id === dzId ? dz.data : null;
+  const preview = kind === 'audio' ? dzData?.preview || null : null;
+  const player = useClipPlayer(preview);
+
+  // brak podglądu na Deezerze: w Bez końca losujemy inny utwór
+  useEffect(() => {
+    if (kind !== 'audio' || !dz || dz.id !== dzId || (!dz.err && (!dz.data || dz.data.preview))) return;
+    if (mode === 'endless' && !done && !tries.length) newRound();
+    else setMsg(dz.err ? 'Nie udało się połączyć z Deezerem. Sprawdź internet i odśwież stronę.' : 'Ten fragment jest teraz niedostępny na Deezerze.');
+  }, [dz]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const onPlay = () => {
+    if (!preview) {
+      if (!msg) setMsg('Ładuję fragment…');
+      return;
+    }
+    if (msg === 'Ładuję fragment…') setMsg('');
+    player.play(STEPS[step]);
+  };
+
+  // spacja = odtwórz (poza polem tekstowym)
+  const playRef = useRef(onPlay);
+  playRef.current = onPlay;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== ' ' || kind !== 'audio' || modal) return;
+      const t = (e.target as HTMLElement).tagName;
+      if (t === 'INPUT' || t === 'BUTTON' || t === 'TEXTAREA') return;
+      e.preventDefault();
+      playRef.current();
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  }, [kind, modal]);
+
+  /* ---------- przebieg rundy ---------- */
+  const flash = (t: string) => {
+    setToast(t);
+    setTimeout(() => setToast((x) => (x === t ? '' : x)), 1800);
+  };
+
+  const gridOf = (t: Try[], n = max): GridCell[] => Array.from({ length: n }, (_, i) => t[i]?.r || '');
+
+  const updateStats = (k: Kind, won: boolean, firstOfDay: boolean) => {
+    const key = 'stats:' + k;
+    const st = store.get<Stats>(key, EMPTY_STATS);
+    if (firstOfDay) st.played++;
+    if (won && st.last !== today) {
+      st.wins++;
+      st.streak = st.last === day.yesterday ? st.streak + 1 : 1;
+      st.max = Math.max(st.max, st.streak);
+      st.last = today;
+    } else if (!won && k !== 'wers') st.streak = 0;
+    store.set(key, st);
+  };
+
+  const end = (won: boolean, t: Try[]) => {
+    player.stop();
+    setRound((r) => ({ ...r, tries: t, done: true, win: won }));
+    if (mode === 'endless') {
+      const ns = won ? streak + 1 : streak;
+      setStreak(ns);
+      if (!won) setOver(true);
+      if (ns > store.get<number>(bestKey, 0)) store.set(bestKey, ns);
+    } else if (kind === 'wers') {
+      const row: WersDayRow = { pts: won ? 1 : 0, g: gridOf(t, WERS_TRIES), t: item!.title, tr: t };
+      const rows = [...res, row];
+      store.set(wkey, { res: rows });
+      setRes(rows);
+      updateStats('wers', won || rows.some((x) => x.pts > 0), rows.length === 1);
+    } else {
+      store.set(dkey(kind, dlvl), { done: true, win: won, tries: t } satisfies DailyResult);
+      updateStats(kind, won, true);
+    }
+    resultTimer.current = setTimeout(() => setModal('result'), kind === 'wers' ? 600 : 350);
+  };
+
+  const add = (t: Try) => {
+    player.stop();
+    const next = [...tries, t];
+    if (next.length >= max) return end(false, next);
+    setRound((r) => ({ ...r, tries: next }));
+    if (mode === 'daily') {
+      if (kind === 'wers') store.set(wkey, { res, cur: next });
+      else store.set(dkey(kind, dlvl), { done: false, win: false, tries: next } satisfies DailyResult);
+    }
+    if (t.r === 'wrong' || t.r === 'half') setShakeKey((k) => k + 1);
+    if (t.r === 'half') flash('Dobry wykonawca, inny utwór');
+  };
+
+  const answerPool = useMemo<Candidate[]>(() => {
+    const seen = new Set<string>();
+    return ([...LIB.tracks, ...TEKST] as Item[])
+      .filter((t) => {
+        const k = norm(t.artist) + '|' + norm(t.title);
+        if (seen.has(k)) return false;
+        seen.add(k);
+        return true;
+      })
+      .map((t) => ({ title: t.title, artist: t.artist }));
+  }, []);
+
+  const onGuess = (text: string, selected: Candidate | null): boolean => {
+    if (done || !item) return false;
+    if (kind === 'wers') {
+      const answer = (item as WersEntry).answer;
+      if (closeEnough(text, answer)) end(true, [...tries, { r: 'ok', label: text }]);
+      else add({ r: 'wrong', label: text });
+      return true;
+    }
+    let c = selected;
+    if (!c) {
+      const n = norm(text);
+      c =
+        answerPool.find((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n) || null;
+    }
+    if (!c) {
+      setMsg('Wybierz utwór z listy.');
+      return false;
+    }
+    setMsg('');
+    const label = `${c.artist} · ${c.title}`;
+    if (norm(c.title) === norm(item.title)) end(true, [...tries, { r: 'ok', label }]);
+    else add({ r: norm(c.artist) === norm(item.artist) ? 'half' : 'wrong', label });
+    return true;
+  };
 
   const last = !done && tries.length === max - 1;
+  const onSkip = () => {
+    if (done || !item) return;
+    if (last) setModal('confirm');
+    else add({ r: 'skip' });
+  };
+
+  /* ---------- wynik ---------- */
+  const info: RevealInfo | null = item
+    ? {
+        title: item.title,
+        artist: item.artist,
+        feat: 'feat' in item && item.feat ? item.feat : featOf(item),
+        album: kind === 'audio' ? (item as Track).album || 'Single' : albumOf(item),
+        cover: dzData?.cover,
+        link: dzData?.link || ('link' in item ? item.link : undefined) || trackFor(item)?.link,
+      }
+    : null;
+
+  const dailyStats = store.get<Stats>('stats:' + kind, EMPTY_STATS);
+  const nextLevel = LEVELS.find((l) => !store.get<DailyResult | null>(dkey(kind, l), null)?.done);
+
+  const view: ResultView | null = (() => {
+    if (!info || !done) return null;
+    const g = gridOf(tries);
+    if (mode === 'endless')
+      return over
+        ? { kind: 'endless-over', info, streak, best: store.get<number>(bestKey, 0), grid: g }
+        : { kind: 'endless-win', info, tries: tries.length, streak, grid: g };
+    if (kind === 'wers')
+      return res.length >= 3
+        ? { kind: 'wers-final', date: today, total: res.reduce((a, r) => a + r.pts, 0), grids: res.map((r) => r.g as GridCell[]) }
+        : { kind: 'wers-round', info, win, tries: tries.length, grid: g };
+    return {
+      kind: 'daily',
+      info,
+      win,
+      triesText: `Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
+      grid: g,
+      streak: dailyStats.streak,
+      best: dailyStats.max || 0,
+      next: nextLevel ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, level: nextLevel } : undefined,
+    };
+  })();
+
+  const onNext = () => {
+    if (mode === 'endless') {
+      if (over) start();
+      else newRound();
+      return;
+    }
+    if (kind === 'wers' && res.length < 3) {
+      setModal(null);
+      setMsg('');
+      setRound({ ...EMPTY_ROUND, item: dailyItem('wers', LEVELS[res.length], res.length) });
+      return;
+    }
+    setModal(null);
+  };
+
+  const onCopy = async (): Promise<boolean> => {
+    const k = KIND_LABEL[kind];
+    let t: string;
+    if (mode === 'endless') t = `bitdle · ${k} bez końca (${LEVEL_LOWER[lvl]})\nseria ${streak}`;
+    else if (kind === 'wers')
+      t = `bitdle · ${k} ${today}\n${res.reduce((a, r) => a + r.pts, 0)}/3\n${res.map((r) => (r.g as GridCell[]).map((x) => EMO[x]).join('')).join('\n')}`;
+    else t = `bitdle · ${k} #${day.no} · ${LEVEL_LOWER[dlvl]}\n${gridOf(tries).map((x) => EMO[x]).join('')}`;
+    try {
+      await navigator.clipboard.writeText(t + '\n' + location.href.split(/[?#]/)[0]);
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
+  /* ---------- reszta widoku ---------- */
+  const marks: Record<Level, LevelMark> = { easy: '', mid: '', hard: '' };
+  if (mode === 'daily') {
+    if (kind === 'wers') res.forEach((r, i) => (marks[LEVELS[i]] = r.pts ? 'ok' : 'bad'));
+    else
+      for (const l of LEVELS) {
+        const sv = store.get<DailyResult | null>(dkey(kind, l), null);
+        marks[l] = sv?.done ? (sv.win ? 'ok' : 'bad') : '';
+      }
+  }
+
   const skipLabel = last ? (
     kind === 'wers' ? 'Pokaż odpowiedź' : 'Pokaż tytuł'
   ) : kind === 'audio' ? (
@@ -68,11 +404,34 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const statsFor = (k: Kind): KindStats => {
     const st = store.get<Stats>('stats:' + k, EMPTY_STATS);
-    const best = Math.max(...(['easy', 'mid', 'hard', 'mix'] as const).map((l) => store.get<number>(`bestS:${k}:${l}`, 0)));
+    let best = 0;
+    for (const l of ['easy', 'mid', 'hard', 'mix']) best = Math.max(best, store.get<number>(`bestS:${k}:${l}`, 0));
     return { played: st.played, streak: st.streak, max: st.max || 0, endlessBest: best };
   };
 
-  const pool = LIB.tracks.map((t) => ({ title: t.title, artist: t.artist }));
+  const pickThumbs = (() => {
+    const g = groups();
+    return [...g.keys()]
+      .filter((ar) => !filter || [...filter].some((k) => k.startsWith(norm(ar) + '|')))
+      .map((name) => ({ name, picture: artistImage(name) }));
+  })();
+  const pickText = !filter ? 'Wszyscy' : pickThumbs.map((t) => t.name).join(', ') || 'Nikt';
+
+  const emptyText =
+    kind === 'audio'
+      ? { h: 'Brak utworów', p: 'W tym wyborze nie ma żadnego utworu. Zmień wykonawców albo albumy.' }
+      : { h: 'Teksty wkrótce', p: 'Ten tryb ruszy, gdy dodamy teksty z prawami do wykorzystania. Na razie zagraj w Audio.' };
+
+  const revealNext =
+    mode === 'endless'
+      ? { label: over ? 'Zagraj od nowa' : 'Następny', onClick: onNext }
+      : kind === 'wers'
+        ? res.length < 3
+          ? { label: 'Następny wers', onClick: onNext }
+          : undefined
+        : nextLevel
+          ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, onClick: () => setDlvl(nextLevel) }
+          : undefined;
 
   return (
     <div className={s.app} style={{ '--lv': LEVEL_COLOR[curLevel] } as CSSProperties}>
@@ -83,12 +442,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       {mode === 'endless' && (
         <>
           <PickButton
-            thumbs={LIB.artists.map((name) => ({ name }))}
-            sub={`Wykonawcy · ${LIB.tracks.length} utworów`}
-            text="Wszyscy"
-            onClick={() => {}}
+            thumbs={pickThumbs.slice(0, 4)}
+            sub={(() => {
+              const n = sourceFor(kind).length;
+              return `Wykonawcy · ${n} ${plural(n, 'utwór', 'utwory', 'utworów')}`;
+            })()}
+            text={pickText}
+            onClick={() => setModal('pick')}
           />
-          <EndlessBar streak={0} best={0} current={lvl} onPick={setLvl} />
+          <EndlessBar streak={streak} best={store.get<number>(bestKey, 0)} current={lvl} onPick={setLvl} />
         </>
       )}
 
@@ -98,43 +460,95 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
             label={kind === 'wers' ? 'Wersy dnia' : 'Utwór dnia'}
             dayNo={day.no}
             pretty={day.pretty}
-            current={kind === 'wers' ? 'easy' : dlvl}
-            marks={NO_MARKS}
+            current={kind === 'wers' ? LEVELS[stage] : dlvl}
+            marks={marks}
             onPick={kind === 'wers' ? undefined : setDlvl}
           />
         )}
 
-        <div className={s.stage}>
-          {kind === 'audio' && <AudioClue step={step} seed={track.title} playing={false} onPlay={() => {}} />}
-          {kind === 'tekst' && <TekstClue words={words} max={max} tries={tries.length} done={done} />}
-          {kind === 'wers' && <WersClue line={wers.line} answer={wers.answer} tries={tries.length} done={done} win={false} />}
-        </div>
+        {!item ? (
+          <div className={s.stage}>
+            <p className={s.empty}>{emptyText.h}</p>
+            <p className={s.emptySub}>{emptyText.p}</p>
+          </div>
+        ) : (
+          <>
+            <div className={s.stage}>
+              {kind === 'audio' && (
+                <AudioClue step={step} seed={item.title} playing={player.playing} onPlay={onPlay} progressRef={player.progressRef} />
+              )}
+              {kind === 'tekst' && <TekstClue words={words} max={max} tries={tries.length} done={done} />}
+              {kind === 'wers' && (
+                <WersClue line={(item as WersEntry).line} answer={(item as WersEntry).answer} tries={tries.length} done={done} win={win} />
+              )}
+            </div>
 
-        <GuessBar
-          wers={kind === 'wers'}
-          disabled={done}
-          skipLabel={skipLabel}
-          pool={pool}
-          onGuess={() => false}
-          onSkip={() => {}}
-          shakeKey={0}
-        />
-        <p className={s.msg} role="status" />
+            {done && info ? (
+              <RevealCard info={info} win={win} tries={tries.length} onResult={() => setModal('result')} next={revealNext} />
+            ) : (
+              <GuessBar
+                wers={kind === 'wers'}
+                disabled={done}
+                skipLabel={skipLabel}
+                pool={answerPool}
+                onGuess={onGuess}
+                onSkip={onSkip}
+                shakeKey={shakeKey}
+              />
+            )}
+            <p className={s.msg} role="status">
+              {msg}
+            </p>
 
-        <History tries={tries} max={max} done={done} audio={kind === 'audio'} />
+            <History tries={tries} max={max} done={done} audio={kind === 'audio'} />
+          </>
+        )}
 
         {kind === 'audio' && (
           <div className={s.src}>
-            <span>Na razie lecą demówki z przeglądarki.</span>
+            <span>Fragmenty z podglądów Deezera.</span>
           </div>
         )}
       </main>
 
+      {toast && <div className={s.toast}>{toast}</div>}
+
       {modal === 'rules' && <RulesModal onClose={() => setModal(null)} />}
       {modal === 'stats' && (
-        <StatsModal
-          stats={{ audio: statsFor('audio'), tekst: statsFor('tekst'), wers: statsFor('wers') }}
+        <StatsModal stats={{ audio: statsFor('audio'), tekst: statsFor('tekst'), wers: statsFor('wers') }} onClose={() => setModal(null)} />
+      )}
+      {modal === 'confirm' && (
+        <ConfirmModal
+          wers={kind === 'wers'}
+          onBack={() => setModal(null)}
+          onGiveUp={() => {
+            setModal(null);
+            add({ r: 'skip' });
+          }}
+        />
+      )}
+      {modal === 'result' && view && (
+        <ResultModal
+          view={view}
           onClose={() => setModal(null)}
+          onCopy={onCopy}
+          onNext={onNext}
+          onLevel={(l) => {
+            setModal(null);
+            setDlvl(l as Level);
+          }}
+        />
+      )}
+      {modal === 'pick' && (
+        <PickerModal
+          filter={filter}
+          onClose={() => setModal(null)}
+          onSave={(f) => {
+            store.set('filter', f ? [...f] : null);
+            setFilter(f);
+            setModal(null);
+            if (filterSig(f) === sig) start();
+          }}
         />
       )}
     </div>

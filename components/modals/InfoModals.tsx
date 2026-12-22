@@ -11,7 +11,7 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
         <p className={s.k}>Codziennie ten sam utwór dla wszystkich. W trybie bez końca masz jedno życie.</p>
         <h3>Audio</h3>
         <p>
-          Słuchasz fragmentu od początku utworu: <b>0,1 s</b>, potem 0,5, 1, 2, 5 i 15 s. Każde pominięcie albo pomyłka
+          Słuchasz fragmentu utworu: najpierw <b>0,1 s</b>, potem 0,5, 1, 2, 5 i 15 s. Każde pominięcie albo pomyłka
           wydłuża fragment. Żółty znaczy dobry wykonawca, zły utwór.
         </p>
         <h3>Tekst</h3>

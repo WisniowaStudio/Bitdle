@@ -1,0 +1,251 @@
+.ph {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 20px 20px 0;
+}
+
+.ph > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.ph p {
+  margin: 4px 0 0 !important;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding: 0;
+  font-size: 14px;
+  color: var(--mute);
+  margin-bottom: 4px;
+}
+
+.back svg,
+.go svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+}
+
+.bar {
+  padding: 12px 20px;
+}
+
+.bar button {
+  min-height: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.bar button:hover {
+  border-color: var(--ink);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(150px, calc(50% - 5px)), 1fr));
+  grid-auto-rows: max-content;
+  align-content: start;
+  gap: 10px;
+  padding: 0 20px 16px;
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  padding: 8px;
+  border: 1.5px solid var(--line);
+  border-radius: 4px;
+  min-height: auto;
+  font-weight: 400;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.tile.on {
+  border-color: var(--ink);
+  background: var(--soft);
+}
+
+.tb {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  min-height: auto;
+  text-align: left;
+  font-weight: 400;
+}
+
+.cover {
+  aspect-ratio: 1;
+  width: 100%;
+  border-radius: 2px;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--bg);
+  font: 900 40px/1 var(--font-disp);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.cover {
+  overflow: hidden;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cover.spec {
+  background: none;
+  color: var(--ink);
+  border: 1.5px dashed var(--line);
+}
+
+.at .cover {
+  margin-bottom: 0;
+}
+
+.tile b {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tile small {
+  font-size: 12px;
+  color: var(--mute);
+}
+
+.tick {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 26px;
+  height: 26px;
+  border-radius: 2px;
+  border: 2px solid var(--bg);
+  background: rgb(0 0 0 / 0.3);
+  display: grid;
+  place-items: center;
+}
+
+.at .tick {
+  top: 6px;
+  right: 6px;
+}
+
+.tick svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--bg);
+  fill: none;
+  stroke-width: 3;
+  opacity: 0;
+}
+
+.tick.all,
+.tick.part {
+  background: var(--lv);
+}
+
+.tick.all svg,
+.tick.part svg {
+  opacity: 1;
+  stroke: #fff;
+}
+
+.tf {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.tf > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tf b {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+
+.go {
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--bg);
+}
+
+.go:hover {
+  border-color: var(--ink);
+}
+
+.pf {
+  border-top: 1px solid var(--line);
+  padding: 12px 20px 16px;
+}
+
+.note {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.row > div {
+  flex: 1;
+  line-height: 1.25;
+}
+
+.row b {
+  display: block;
+}
+
+.row small {
+  font-size: 12px;
+  color: var(--mute);
+}
+
+.row button {
+  background: var(--ink);
+  color: var(--bg);
+  min-width: 120px;
+  height: 50px;
+}
