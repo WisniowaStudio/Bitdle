@@ -2,6 +2,16 @@
  "_info": "Generowane przez scripts/build-covers.mjs. Kolejność = popularność.",
  "covers": [
   {
+   "cover": 192611312,
+   "title": "Kryptophon",
+   "artist": "LX",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 226776462,
    "title": "OIO",
    "artist": "OKI",
@@ -23,6 +33,46 @@
    "year": 2018
   },
   {
+   "cover": 208464832,
+   "title": "Bratan",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 181060932,
+   "title": "Import / Export",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 163629392,
+   "title": "Mordo Wez",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 277942462,
+   "title": "W Gore",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 10140236,
    "title": "7",
    "artist": "Otsochodzi",
@@ -31,6 +81,16 @@
    ],
    "type": "album",
    "year": 2015
+  },
+  {
+   "cover": 330266817,
+   "title": "Ratata",
+   "artist": "3robi",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 324315667,
@@ -43,6 +103,116 @@
    "year": 2022
   },
   {
+   "cover": 261673862,
+   "title": "Click Clack Bang",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 13625850,
+   "title": "Squadshits (Bootleg)",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2016
+  },
+  {
+   "cover": 181060832,
+   "title": "Tijara",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
+   "cover": 412990237,
+   "title": "Adwokat Diabla",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
+   "cover": 292122312,
+   "title": "Jetlag",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 302141337,
+   "title": "Kurwas und Schaschlik",
+   "artist": "Zino",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 304117597,
+   "title": "Brudasy With Attitude",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 287739832,
+   "title": "Chodz",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 181060842,
+   "title": "022 EP",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
+   "cover": 131007812,
+   "title": "Niedostępny",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 181060862,
+   "title": "Haram Masari",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
    "cover": 595102332,
    "title": "ERA47",
    "artist": "OKI",
@@ -51,6 +221,26 @@
    ],
    "type": "album",
    "year": 2024
+  },
+  {
+   "cover": 637198051,
+   "title": "100 dni do matury",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 637197891,
+   "title": "Młody Matczak",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2021
   },
   {
    "cover": 566303541,
@@ -63,6 +253,66 @@
    "year": 2024
   },
   {
+   "cover": 149144232,
+   "title": "Rundki",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 637199011,
+   "title": "Opowieści z Doliny Smoków",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 637197861,
+   "title": "Kwiat polskiej mlodzieży",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
+   "cover": 801869581,
+   "title": "2039: ZŁOTE PIASKI",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 299155642,
+   "title": "Naaajak",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2016
+  },
+  {
+   "cover": 355026547,
+   "title": "Do Tanca",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 345208037,
    "title": "Tarcho Terror",
    "artist": "Otsochodzi",
@@ -71,6 +321,16 @@
    ],
    "type": "album",
    "year": 2022
+  },
+  {
+   "cover": 268832182,
+   "title": "3 Telefony",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 308491247,
@@ -83,12 +343,72 @@
    "year": 2022
   },
   {
+   "cover": 253855782,
+   "title": "Luci",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 637645791,
+   "title": "Lloret de Mar",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 535162852,
+   "title": "Export/Import",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 547950182,
+   "title": "Samolotowy tryb",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 175739012,
+   "title": "Kokain & Barbiepüppchen",
+   "artist": "Eight O",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 224219142,
    "title": "Worki W Tłum",
    "artist": "OKI",
    "artists": [
     "Otsochodzi",
     "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 275295582,
+   "title": "Sukcesu Cena",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2021
@@ -114,6 +434,26 @@
    "year": 2026
   },
   {
+   "cover": 957940321,
+   "title": "Ciągle tutaj jestem (diss na raka)",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 982185041,
+   "title": "#MATA2040",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
    "cover": 402062317,
    "title": "77747mixtape",
    "artist": "OKI",
@@ -122,6 +462,16 @@
    ],
    "type": "album",
    "year": 2020
+  },
+  {
+   "cover": 515992392,
+   "title": "GM2L Mixtape",
+   "artist": "GM2L",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2023
   },
   {
    "cover": 317849007,
@@ -134,6 +484,16 @@
    "year": 2022
   },
   {
+   "cover": 637198001,
+   "title": "Rewolucja Romantyczna",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
    "cover": 373956657,
    "title": "47universe",
    "artist": "OKI",
@@ -142,6 +502,26 @@
    ],
    "type": "album",
    "year": 2019
+  },
+  {
+   "cover": 244001642,
+   "title": "Glosy w Glowie",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 339821167,
+   "title": "LDS",
+   "artist": "Alberto",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 226342342,
@@ -155,6 +535,26 @@
    "year": 2021
   },
   {
+   "cover": 384545977,
+   "title": "Chandelier",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 353689357,
+   "title": "KETCHUP",
+   "artist": "2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 255659942,
    "title": "Rutyna",
    "artist": "Deemz",
@@ -165,14 +565,85 @@
    "year": 2021
   },
   {
+   "cover": 636072241,
+   "title": "<33",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
+   "cover": 87209072,
+   "title": "Everynight",
+   "artist": "2's Day",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 354438177,
+   "title": "Bryła (Club Edit)",
+   "artist": "Kronkel Dom",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 344707047,
+   "title": "Wjazd",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 462066515,
+   "title": "Ostre Pestki",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 812870281,
    "title": "3347",
    "artist": "Mata",
    "artists": [
-    "OKI"
+    "OKI",
+    "Mata"
    ],
    "type": "album",
    "year": 2025
+  },
+  {
+   "cover": 339323907,
+   "title": "BEDOESIARA",
+   "artist": "2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 370337617,
+   "title": "By Any Means",
+   "artist": "ORIO",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 324386277,
@@ -205,6 +676,26 @@
    "year": 2023
   },
   {
+   "cover": 942895611,
+   "title": "PANGEA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 339323097,
+   "title": "WIĘCEJ DYMU",
+   "artist": "2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 396289297,
    "title": "Malibu Barbie",
    "artist": "club2020",
@@ -214,6 +705,46 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 843064912,
+   "title": "Generał",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 322258777,
+   "title": "Self Made",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 218785382,
+   "title": "Polityka",
+   "artist": "Magiera",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 364005297,
+   "title": "NA KRAŃCU ŚWIATA",
+   "artist": "2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 382538477,
@@ -237,11 +768,51 @@
    "year": 2020
   },
   {
+   "cover": 456380235,
+   "title": "Cartier",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 835825762,
+   "title": "Plan B",
+   "artist": "Pezet",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 737985941,
    "title": "I MISS YOU ON TOUR",
    "artist": "OKI",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 811705841,
+   "title": "Belly Dance International",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 864610072,
+   "title": "Kamień z serca",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
    ],
    "type": "single",
    "year": 2025
@@ -255,6 +826,26 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 369244937,
+   "title": "Kosi Kosi",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 379228687,
+   "title": "Na raz",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 492707921,
@@ -287,6 +878,16 @@
    "year": 2017
   },
   {
+   "cover": 95218972,
+   "title": "Light It Up",
+   "artist": "2's Day",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 403721417,
    "title": "CYPHER2022",
    "artist": "club2020",
@@ -296,6 +897,16 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 1065217791,
+   "title": "2040: SŁAWA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 218712192,
@@ -309,6 +920,26 @@
    "year": 2021
   },
   {
+   "cover": 303472467,
+   "title": "Biznesmeni z podwórka",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 695685781,
+   "title": "intro + up! up! up!",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 114977162,
    "title": "Koła",
    "artist": "OKI",
@@ -317,6 +948,16 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 785303091,
+   "title": "Lira Galore (Remix)",
+   "artist": "Dopebwoy",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 322246567,
@@ -329,6 +970,16 @@
    "year": 2022
   },
   {
+   "cover": 881219742,
+   "title": "BĘDĘ PREZYDENTEM :)",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 327724877,
    "title": "KFC",
    "artist": "Otsochodzi",
@@ -337,6 +988,46 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 465352635,
+   "title": "Gaz i benzyna",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 603352942,
+   "title": "2038: WARSZAWA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
+   "cover": 498691641,
+   "title": "GiEwOnT",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 892661772,
+   "title": "After",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 210398642,
@@ -350,6 +1041,16 @@
    "year": 2021
   },
   {
+   "cover": 636454091,
+   "title": "Patoreakcja",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 704532761,
    "title": "szary blok",
    "artist": "OKI",
@@ -358,6 +1059,16 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 1053255112,
+   "title": "Scorpios",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 127033732,
@@ -380,6 +1091,46 @@
    "year": 2022
   },
   {
+   "cover": 604827472,
+   "title": "CA$H READY",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 606250182,
+   "title": "911",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 637193081,
+   "title": "Aby śmierć miała znaczenie",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2017
+  },
+  {
+   "cover": 801722671,
+   "title": "Hit 'Em Up",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 253534682,
    "title": "Oni Nie Zamkną Mnie",
    "artist": "OKI",
@@ -391,6 +1142,46 @@
    "year": 2021
   },
   {
+   "cover": 812963271,
+   "title": "Ja to wiem",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 823740871,
+   "title": "Baciata",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 870698272,
+   "title": "to nieprawda, że nie lubisz róż ;**",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 412035327,
+   "title": "Na jedna karte",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 649072761,
    "title": "Miłość",
    "artist": "Otsochodzi",
@@ -399,6 +1190,16 @@
    ],
    "type": "album",
    "year": 2019
+  },
+  {
+   "cover": 708900141,
+   "title": "NIENAWIDZĘ BYĆ W KLUBIE",
+   "artist": "GOMBAO 33",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 213852252,
@@ -412,6 +1213,16 @@
    "year": 2021
   },
   {
+   "cover": 376986677,
+   "title": "I’M A STAR NOW",
+   "artist": "2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 406598167,
    "title": "No weź",
    "artist": "club2020",
@@ -420,6 +1231,36 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 474857485,
+   "title": "Jagodzianki",
+   "artist": "Mr. Polska",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 572259571,
+   "title": "Hotel Lobby",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 1046644482,
+   "title": "10/10",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 358056437,
@@ -432,6 +1273,16 @@
    "year": 2022
   },
   {
+   "cover": 474381515,
+   "title": "Pistolet",
+   "artist": "Mr. Polska",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 571435981,
    "title": "KAUCJA",
    "artist": "OKI",
@@ -440,6 +1291,66 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 631405351,
+   "title": "Falochrony",
+   "artist": "Roxie",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 756127661,
+   "title": "To tylko wiosna",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 402029467,
+   "title": "Cheese",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 615829812,
+   "title": "Ona Mówi",
+   "artist": "730 Huncho",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636453671,
+   "title": "Kiss cam (podryw roku)",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 1007319861,
+   "title": "Latamy",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 334049027,
@@ -472,6 +1383,16 @@
    "year": 2018
   },
   {
+   "cover": 394765837,
+   "title": "Adwokat Diabła Intro",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 577712471,
    "title": "ILE LAT?",
    "artist": "OKI",
@@ -480,6 +1401,37 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 609848052,
+   "title": "1 na 100",
+   "artist": "White 2115",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636427551,
+   "title": "Patointeligencja",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636453641,
+   "title": "Papuga",
+   "artist": "Mata",
+   "artists": [
+    "Mata",
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 649072591,
@@ -502,11 +1454,221 @@
    "year": 2025
   },
   {
+   "cover": 967548341,
+   "title": "Saudi",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 417555637,
+   "title": "RONDO",
+   "artist": "Asster",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 860467052,
+   "title": "sorry, taki jestem ;(",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 407913537,
+   "title": "Sidehoe",
+   "artist": "Żabson",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 529194632,
+   "title": "NIENAWIDZĘ WARSZAWY!",
+   "artist": "Chivas",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 971502221,
+   "title": "ECHO",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1012919211,
+   "title": "CZEMPION 2",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 82408112,
+   "title": "W2P",
+   "artist": "Książę Kapota",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 591322912,
    "title": "AGENT47",
    "artist": "OKI",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636001851,
+   "title": "MŁODY PADEREWSKI",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636072121,
+   "title": "JESTEM POJ384NY",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 868632942,
+   "title": "Plain Jane",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 898201702,
+   "title": "Ay ya yay",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 939403831,
+   "title": "GIFT",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 401307507,
+   "title": "pamiętam siebie",
+   "artist": "Kuban",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 475016095,
+   "title": "Lustro",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636454001,
+   "title": "Szafir",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 763908891,
+   "title": "Wracam",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 807858461,
+   "title": "21 Gram",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 406348187,
+   "title": "Więcej Życia",
+   "artist": "Kubi Producent",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 518060202,
+   "title": "Spaceship",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 628983341,
+   "title": "Tom Ford",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2024
@@ -523,6 +1685,126 @@
    "year": 2025
   },
   {
+   "cover": 761630471,
+   "title": "Ups znów",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 819957561,
+   "title": "POKOLOROWANA",
+   "artist": "Deemz",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 912653731,
+   "title": "BALENCI",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 939386401,
+   "title": "Vito Van",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 227947612,
+   "title": "Aromatyczne Przyprawy",
+   "artist": "Żabson",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 291441632,
+   "title": "Activa",
+   "artist": "DaChoyce",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 474857525,
+   "title": "Robię Yeah",
+   "artist": "K Koke",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475923325,
+   "title": "Banknoty",
+   "artist": "Mr. Polska",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 635995801,
+   "title": "</3 + :(",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 789835561,
+   "title": "Belly Dance",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 880424142,
+   "title": "Będzie mi dane",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1029831152,
+   "title": "Miasto",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1040047342,
    "title": "WIĘCEJ NIEBA",
    "artist": "Otsochodzi",
@@ -532,6 +1814,16 @@
    ],
    "type": "single",
    "year": 2026
+  },
+  {
+   "cover": 399995217,
+   "title": "OMDB",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 410889617,
@@ -544,6 +1836,76 @@
    "year": 2023
   },
   {
+   "cover": 609040962,
+   "title": "Dusza",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 660291451,
+   "title": "Poland Spring",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 727057161,
+   "title": "Sentymenty",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 880432772,
+   "title": "Rura musi yeah",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 906900292,
+   "title": "Raffles",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1034447722,
+   "title": "Piękny sen",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1126996911,
+   "title": "Kto ile jest wart",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 186166602,
    "title": "Teraz Albo Nigdy",
    "artist": "Eis",
@@ -552,6 +1914,26 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 413498527,
+   "title": "EK",
+   "artist": "Milonair",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 476091275,
+   "title": "Škorpion",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 503573671,
@@ -574,6 +1956,56 @@
    "year": 2024
   },
   {
+   "cover": 635934361,
+   "title": "Jesteś ładniejsza niż na zdjęciach (na zawsze)",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 635998921,
+   "title": "2 IZOTEKI",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636453751,
+   "title": "Szmata",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 649064181,
+   "title": "HEAVY",
+   "artist": "Polak GBP",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 754452741,
+   "title": "Opener",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 861223822,
    "title": "FAKTY",
    "artist": "Żabson",
@@ -582,6 +2014,46 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 958045181,
+   "title": "FREAK",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1019005591,
+   "title": "UUU AAA",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 507216681,
+   "title": "Eskimos",
+   "artist": "Kazior",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 516558672,
+   "title": "Mam tego dosc",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 553874542,
@@ -594,6 +2066,26 @@
    "year": 2024
   },
   {
+   "cover": 564680742,
+   "title": "EMBASSY / AMBASADA",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636052641,
+   "title": "PŁYTA NIE SIADA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 678971261,
    "title": "WSZYSTKO MIJA",
    "artist": "Otsochodzi",
@@ -604,11 +2096,31 @@
    "year": 2024
   },
   {
+   "cover": 721416641,
+   "title": "NIEBO",
+   "artist": "Jan-rapowanie",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 1024088051,
    "title": "NIC NIE MIJA / za tten rap",
    "artist": "Otsochodzi",
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1062678531,
+   "title": "1 na 1 000 000",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
    ],
    "type": "single",
    "year": 2026
@@ -644,6 +2156,125 @@
    "year": 2023
   },
   {
+   "cover": 476085205,
+   "title": "VvsNike",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 569640761,
+   "title": "START",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 595077362,
+   "title": "Czeski Plastik",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 635998801,
+   "title": "2119 EP",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 636002081,
+   "title": "PATOPROHIBICJA (28.01.2022)",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 636426981,
+   "title": "Pieniądze i sława",
+   "artist": "SB Maffija",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636453771,
+   "title": "Gucci Mane",
+   "artist": "Deemz",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 666022121,
+   "title": "Choć nie widać na zewnątrz",
+   "artist": "White 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 830525721,
+   "title": "TOKSYNA",
+   "artist": "Aron x Krux",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 987969221,
+   "title": "5 STÓW",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1081498752,
+   "title": "Styl Życia Haram",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1161629362,
+   "title": "Baller",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 133857582,
    "title": "Warsaw Local Boy",
    "artist": "Otsochodzi",
@@ -662,6 +2293,56 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 441002847,
+   "title": "St. Tropez",
+   "artist": "Pappaisjappa",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 463358585,
+   "title": "BLICKY",
+   "artist": "Beteo",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 475909395,
+   "title": "Mitoman",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 518039532,
+   "title": "Rockstar",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 523607162,
+   "title": "Niebezpiecznie",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 535478612,
@@ -704,11 +2385,81 @@
    "year": 2024
   },
   {
+   "cover": 636050591,
+   "title": "Kryształowa kula",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636426171,
+   "title": "Schodki",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 663253141,
+   "title": "40",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 1042074782,
+   "title": "Abi Mosa",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1062468491,
+   "title": "5980",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1073950312,
+   "title": "Siatki Pomarańczy",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1137803791,
    "title": "GATSBY",
    "artist": "SVM!R",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1142489031,
+   "title": "Boom Boom",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2026
@@ -744,6 +2495,16 @@
    "year": 2023
   },
   {
+   "cover": 507122611,
+   "title": "Walczyk",
+   "artist": "GM2L",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 544850422,
    "title": "New York Freestyle",
    "artist": "Otsochodzi",
@@ -764,6 +2525,16 @@
    "year": 2024
   },
   {
+   "cover": 586264982,
+   "title": "PLIKI",
+   "artist": "Kosior",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 829346731,
    "title": "NAWETT JAK",
    "artist": "Otsochodzi",
@@ -772,6 +2543,56 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 993320531,
+   "title": "Bez Listy",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1023421401,
+   "title": "OSH TY",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1052609952,
+   "title": "700 koni",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1150085351,
+   "title": "Felga",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1166807252,
+   "title": "Problemy Luksusowe",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 340722137,
@@ -804,11 +2625,151 @@
    "year": 2023
   },
   {
+   "cover": 417321057,
+   "title": "Run It Up!",
+   "artist": "NyoMii",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 431490467,
+   "title": "Nie ma sprawy",
+   "artist": "Diho",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 471915355,
+   "title": "You Can’t Sit With Us",
+   "artist": "Honorata Skarbek",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 474857515,
+   "title": "Łyżka",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475910755,
+   "title": "Blogerka",
+   "artist": "Dj.Frodo",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475912095,
+   "title": "Mona Lisa",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475912335,
+   "title": "Dla Rodziny",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 635935001,
+   "title": "1998 (mam to we krwi)",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 635999031,
+   "title": "Gustaw",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2017
+  },
+  {
+   "cover": 635999711,
+   "title": "MC",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 716792291,
+   "title": "lodowisko",
+   "artist": "Kuqe 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1119793892,
+   "title": "WAVY (LEJ MI BBY)",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1122473432,
+   "title": "100k",
+   "artist": "GOMBAO 33",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 397974777,
    "title": "Kochać bloki",
    "artist": "OKI",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 405398897,
+   "title": "Wilk",
+   "artist": "Kuqe 2115",
+   "artists": [
+    "Bedoes 2115"
    ],
    "type": "single",
    "year": 2023
@@ -822,6 +2783,106 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 474861095,
+   "title": "Trajkotka",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 609897612,
+   "title": "KFC",
+   "artist": "Kazior",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 636425531,
+   "title": "Janosik",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636453551,
+   "title": "Michelangelo",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636453651,
+   "title": "Brzydkie Rzeczy",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 723549541,
+   "title": "Hac A Dos",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 742360931,
+   "title": "Wychowanek Getta",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1001716311,
+   "title": "BIAŁY PIASEK",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1068961041,
+   "title": "Rain Man",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1142488941,
+   "title": "Nie zrozumiesz",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 135903712,
@@ -884,6 +2945,86 @@
    "year": 2023
   },
   {
+   "cover": 474857495,
+   "title": "Wyrosłem Na Blokach",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 635934041,
+   "title": "FPS",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 635996151,
+   "title": "Wpłatomat",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636426151,
+   "title": "OWOCE 33",
+   "artist": "Fukaj",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636426511,
+   "title": "Prawy do Lewego",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636426691,
+   "title": "PDW",
+   "artist": "Białas",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636426901,
+   "title": "3 w nocy w Międzyzdrojach",
+   "artist": "SB Maffija",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636427621,
+   "title": "05:05",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2017
+  },
+  {
    "cover": 649076171,
    "title": "Worldwide",
    "artist": "Otsochodzi",
@@ -892,6 +3033,56 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 665250211,
+   "title": "TRENINGOWY DRES",
+   "artist": "Francuz Mordo",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 675156761,
+   "title": "Grill u Gawrona (Remix)",
+   "artist": "Gawronek",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 748853901,
+   "title": "Motivation",
+   "artist": "Russ Millions",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 943472421,
+   "title": "Wartość Akcji",
+   "artist": "Hellfield",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 985661571,
+   "title": "HATERS GONNA HATE",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 1059511612,
@@ -909,6 +3100,16 @@
    "artist": "OKI",
    "artists": [
     "OKI"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1133316241,
+   "title": "Tańczę w ich łzach",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2026
@@ -954,6 +3155,166 @@
    "year": 2023
   },
   {
+   "cover": 474831665,
+   "title": "Siatki Z Zakupami",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 474857505,
+   "title": "To Nie Żart",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 487539985,
+   "title": "Kota",
+   "artist": "Mr. Polska",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 506695231,
+   "title": "Jawa czy sen",
+   "artist": "Kazior",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 523851502,
+   "title": "Voyage",
+   "artist": "Maro Music",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 635934921,
+   "title": "Hardcore Pleasure",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 635995821,
+   "title": "Gang, gang, gang",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 636003171,
+   "title": "2114 EP",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2014
+  },
+  {
+   "cover": 636063081,
+   "title": "JESTEŚ POJ384NA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636074001,
+   "title": "M",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636425561,
+   "title": "Bukiet Białych Róż (SQUADSHIT #13)",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636426181,
+   "title": "Chrome Hearts",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636427091,
+   "title": "Biblioteka Trap",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636427101,
+   "title": "Mata Montana",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636453531,
+   "title": "La La La (Oh Oh)",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636453721,
+   "title": "Nadchodzi lato",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 648935481,
    "title": "Mów",
    "artist": "Otsochodzi",
@@ -984,6 +3345,36 @@
    "year": 2020
   },
   {
+   "cover": 710565421,
+   "title": "NAPALONE FANKI",
+   "artist": "Eryk Moczko",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1114976342,
+   "title": "GDZIE JEST PERKA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1117572442,
+   "title": "3K (KRESKA KROPKA KRESKA)",
+   "artist": "OG ENZO",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 373987937,
    "title": "Zimna Wódka",
    "artist": "OKI",
@@ -1002,6 +3393,116 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 458129605,
+   "title": "Czempion",
+   "artist": "Kizo",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 474831905,
+   "title": "Shut Up",
+   "artist": "2’s Day",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 475930965,
+   "title": "Marzenia",
+   "artist": "Mr. Polska",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 476004975,
+   "title": "Botoks",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 476036285,
+   "title": "PLEIN",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 513284871,
+   "title": "Beztroski czas",
+   "artist": "Alberto",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 635999541,
+   "title": "Biały i młody",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 636002841,
+   "title": "Brum brum",
+   "artist": "SB Maffija",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636425441,
+   "title": "TOA$T",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636425591,
+   "title": "Doda :*",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636426771,
+   "title": "Wow",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 648935291,
@@ -1045,6 +3546,16 @@
    "year": 2023
   },
   {
+   "cover": 664692501,
+   "title": "Tiki Taka Euro (Remix)",
+   "artist": "Velo",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 676668391,
    "title": "Kiedyś Cię Znajdę",
    "artist": "Otsochodzi",
@@ -1065,6 +3576,46 @@
    "year": 2025
   },
   {
+   "cover": 1104516622,
+   "title": "Chce Mi Się",
+   "artist": "Tax Free",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1110919642,
+   "title": "Mami",
+   "artist": "730 Huncho",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1116024142,
+   "title": "CYRK",
+   "artist": "bambi",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1117541182,
+   "title": "DYMI CZACHA",
+   "artist": "OG ENZO",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 418991167,
    "title": "Mam chill",
    "artist": "Sitek",
@@ -1073,6 +3624,86 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 635998771,
+   "title": "Filipiny",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636001801,
+   "title": "Cały ja",
+   "artist": "ADM",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2016
+  },
+  {
+   "cover": 636085021,
+   "title": "Jestem zdrowy",
+   "artist": "Solar",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636426491,
+   "title": "Powodzenia Szaran",
+   "artist": "SB Maffija",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636426501,
+   "title": "Gady",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636426581,
+   "title": "LOS",
+   "artist": "SB Maffija",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636427601,
+   "title": "Toy Story",
+   "artist": "Bedoes 2115",
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 637998881,
+   "title": "King Size",
+   "artist": "Tomb",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 649069951,
@@ -1120,6 +3751,16 @@
    "artist": "Otsochodzi",
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2017
+  },
+  {
+   "cover": 735707061,
+   "title": "Replay",
+   "artist": "Olek",
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2017

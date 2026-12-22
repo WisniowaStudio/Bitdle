@@ -18,26 +18,45 @@ const own = tekstyJson as { tekst: TekstEntry[]; wersy: WersEntry[] };
 export const TEKST: TekstEntry[] = own.tekst.filter((t) => !banned.has(norm(t.artist)));
 export const WERSY: WersEntry[] = own.wersy.filter((t) => !banned.has(norm(t.artist)));
 
+const titleKey = (t: string): string => norm(t) || t.toLowerCase().trim();
+const byKey = new Map<string, Track>();
 const byTitle = new Map<string, Track>();
-for (const t of LIB.tracks) if (!byTitle.has(norm(t.title))) byTitle.set(norm(t.title), t);
+for (const t of LIB.tracks) {
+  byKey.set(norm(t.artist) + '|' + titleKey(t.title), t);
+  if (!byTitle.has(titleKey(t.title))) byTitle.set(titleKey(t.title), t);
+}
 
-/** Utwór z bazy dla wpisu (po znormalizowanym tytule). */
-export const trackFor = (x: { title: string }): Track | undefined => byTitle.get(norm(x.title));
+type Named = { title: string; artist?: string };
+
+/** Utwór z bazy dla wpisu: wykonawca i tytuł, a gdy wykonawca nie pasuje – sam tytuł. */
+export const trackFor = (x: Named): Track | undefined =>
+  (x.artist && byKey.get(norm(x.artist) + '|' + titleKey(x.title))) || byTitle.get(titleKey(x.title));
+
+/** Ten sam tytuł i wspólny wykonawca (główny albo feat). Sam tytuł nie wystarcza: różni raperzy mają takie same. */
+export function sameSong(a: Named, b: Named): boolean {
+  if (titleKey(a.title) !== titleKey(b.title)) return false;
+  const people = (x: Named) => {
+    const t = x.artist ? byKey.get(norm(x.artist) + '|' + titleKey(x.title)) : undefined;
+    return [x.artist || '', ...(t?.feat || [])].map(norm);
+  };
+  const pb = people(b);
+  return people(a).some((n) => pb.includes(n));
+}
 
 export const levelOfPos = (pos: number): Level =>
   pos < LIB.top.easy ? 'easy' : pos < LIB.top.mid ? 'mid' : 'hard';
 
 /** Poziom: dopasowanie do utworu z bazy → pos z wpisu → „trudny”. */
-export const levelOf = (x: { title: string; pos?: number }): Level => {
+export const levelOf = (x: Named & { pos?: number }): Level => {
   const t = trackFor(x);
   if (t) return levelOfPos(t.pos);
   if (typeof x.pos === 'number') return levelOfPos(x.pos);
   return 'hard';
 };
 
-export const albumOf = (x: { title: string }): string => {
+export const albumOf = (x: Named): string => {
   const t = trackFor(x);
   return t ? t.album || 'Single' : '';
 };
 
-export const featOf = (x: { title: string }): string[] => trackFor(x)?.feat || [];
+export const featOf = (x: Named): string[] => trackFor(x)?.feat || [];

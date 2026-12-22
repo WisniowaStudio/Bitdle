@@ -42,7 +42,7 @@ GitHub Pages nie ma serwera, więc utwór dnia liczy się w przeglądarce, ze st
 
 Żeby odświeżyć bazę albo dodać wykonawcę:
 
-1. Dopisz wykonawcę w `config/artists.json` (albo nic nie zmieniaj, jeśli chcesz tylko odświeżyć).
+1. Dopisz wykonawcę w `config/artists.json` (albo nic nie zmieniaj, jeśli chcesz tylko odświeżyć). Uwaga: na Deezerze bywa kilku wykonawców o tej samej ksywie. Wtedy podaj `ids` z adresu profilu (jak przy Macie).
 2. Wejdź w **Actions → Baza utworów → Run workflow**. Zmiana `config/artists.json` uruchamia to samo automatycznie.
 3. Workflow sam zapisze nową bazę i przebuduje stronę.
 

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
-import { albumOf, featOf, LIB, TEKST, trackFor, WERSY } from '@/lib/data';
+import { albumOf, featOf, LIB, sameSong, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
@@ -388,8 +388,11 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     let c = selected;
     if (!c) {
       const n = norm(text);
-      c =
-        guessPool.find((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n) || null;
+      const hits = n
+        ? guessPool.filter((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n)
+        : [];
+      // sam tytuł, który ma kilku raperów: liczymy na korzyść gracza
+      c = hits.find((t) => sameSong(t, item)) || hits[0] || null;
     }
     if (!c) {
       setMsg(kind === 'okladka' ? 'Wybierz wydanie z listy.' : 'Wybierz utwór z listy.');
@@ -397,7 +400,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     }
     setMsg('');
     const label = `${c.artist} · ${c.title}`;
-    if (norm(c.title) === norm(item.title)) end(true, [...tries, { r: 'ok', label }]);
+    if (sameSong(c, item)) end(true, [...tries, { r: 'ok', label }]);
     else add({ r: norm(c.artist) === norm(item.artist) ? 'half' : 'wrong', label });
     return true;
   };

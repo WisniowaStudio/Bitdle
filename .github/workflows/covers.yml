@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - scripts/build-covers.mjs
+      - scripts/deezer.mjs
       - config/artists.json
 
 permissions:
