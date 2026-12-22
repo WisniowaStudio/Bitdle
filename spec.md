@@ -49,7 +49,7 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
   - trafiony tytuł → wygrana,
   - **dobry wykonawca, zły utwór → „dobry wykonawca”** (żółty znacznik, dymek „Dobry wykonawca, inny utwór”),
   - inaczej → pudło.
-- Odpowiedź wybierana z listy podpowiedzi (autouzupełnianie tytuł + wykonawca, z zaznaczonym wpisanym fragmentem). Klawiatura: ↑ ↓ Enter, Esc zamyka listę.
+- Odpowiedź wybierana z listy podpowiedzi (szukanie **tylko po tytule**; wykonawca jest widoczny pod tytułem, ale nie da się po nim szukać). Klawiatura: ↑ ↓ Enter, Esc zamyka listę.
 - Docelowo: start od pierwszego uderzenia bitu (pomijanie ciszy/intro). W prototypie przy własnych mp3 wykrywany jest pierwszy głośny moment.
 
 ### 3.2 Tekst
@@ -127,7 +127,7 @@ Papier, tusz, wąska wysoka typografia. Jedyny kolor na ekranie to kolor poziomu
    - Audio: duża liczba długości fragmentu (np. „0,1 sekundy”) z trójkątnym znacznikiem nad falką (styl Songless), **falka dźwięku** (~56 słupków, wzór zależny od utworu; zablokowana część jasna, odblokowana czarna, odtwarzana w kolorze poziomu; podziałki w miejscach progów; „0 s … 15 s”), pod nią duży okrągły przycisk play z pierścieniem postępu w kolorze poziomu (w czasie grania ikona pauzy).
    - Tekst: duży cytat w cudzysłowie „…”, nowe słowo wskakuje animacją; pasek kresek postępu.
    - Wers: duży wers + luka w kolorze poziomu; jedna linijka objaśnienia podpowiedzi.
-7. **Pole odpowiedzi** + „Pomiń (+0,4 s)”. W Dokończ wers: pole na całą szerokość, pod nim „Pomiń” i „Sprawdź”. Placeholdery: „Tytuł albo wykonawca…”, „Brakujące słowa…”.
+7. **Pole odpowiedzi** + „Pomiń (+0,4 s)”. W Dokończ wers: pole na całą szerokość, pod nim „Pomiń” i „Sprawdź”. Placeholdery: „Wpisz tytuł…”, „Brakujące słowa…”.
 8. **„STRZAŁY”** (nagłówek) + „próba 3 z 6” / „koniec rundy”, pod spodem **historia jak lista utworów na tylnej okładce płyty**: numer (Big Shoulders), tekst próby, po prawej status (w Audio z długością fragmentu, np. „pudło · 0,5 s”). Puste wiersze z bladymi numerami, aktywny wiersz z kreską w kolorze poziomu. Lista podpowiedzi tytułów rozwija się w dół, nad historią.
 9. Stopka źródła audio (prototyp): „Na razie lecą demówki z przeglądarki. Wrzuć swoje mp3”.
 

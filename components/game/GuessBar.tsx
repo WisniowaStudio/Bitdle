@@ -7,7 +7,7 @@ import s from './GuessBar.module.css';
 export interface Candidate {
   title: string;
   artist: string;
-  /** Wszyscy wykonawcy do pokazania i wyszukiwania. */
+  /** Wszyscy wykonawcy, tylko do pokazania: szukamy po samym tytule. */
   by: string;
 }
 
@@ -83,16 +83,23 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
     setValue(v);
     sel.current = null;
     if (wers) return hide();
+    const raw = v.trim().toLowerCase();
+    if (!raw) return hide();
     const q = norm(v);
-    if (!q) return hide();
-    // każde wpisane słowo musi gdzieś pasować („igi worki”), a trafienia w tytule idą na górę
+    // Tylko tytuł: po wykonawcy nie da się szukać, bo lista zdradzałaby jego utwory.
+    // Najpierw wpisany ciąg, potem same słowa w innej kolejności. Tytuły ze znaków, jak „:)”, porównujemy wprost.
     const words = v.split(/\s+/).map(norm).filter(Boolean);
-    const hits = pool.filter((t) => {
-      const all = norm(t.title) + ' ' + norm(t.by.replace(' ft. ', ' '));
-      return all.includes(q) || words.every((w) => all.includes(w));
-    });
-    const inTitle = (t: Candidate) => norm(t.title).includes(q);
-    const list = [...hits.filter(inTitle), ...hits.filter((t) => !inTitle(t))];
+    const exact = (t: Candidate) => (q ? norm(t.title).includes(q) : false) || t.title.toLowerCase().includes(raw);
+    const loose = (t: Candidate) => words.length > 0 && words.every((w) => norm(t.title).includes(w));
+    // na górę dokładny tytuł, potem zaczynające się od wpisanego tekstu
+    const place = (t: Candidate) => {
+      const n = norm(t.title);
+      const low = t.title.toLowerCase();
+      if (low === raw || (q && n === q)) return 0;
+      if (low.startsWith(raw) || (q && n.startsWith(q))) return 1;
+      return exact(t) ? 2 : 3;
+    };
+    const list = pool.filter((t) => exact(t) || loose(t)).sort((x, y) => place(x) - place(y));
     setShown(PAGE);
     if (listRef.current) listRef.current.scrollTop = 0;
     setSug(list);
@@ -168,7 +175,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
           autoCorrect="off"
           spellCheck={false}
           enterKeyHint={wers ? 'done' : 'send'}
-          placeholder={wers ? 'Brakujące słowa…' : 'Tytuł albo wykonawca…'}
+          placeholder={wers ? 'Brakujące słowa…' : 'Wpisz tytuł…'}
           aria-label="Twoja odpowiedź"
           role={wers ? undefined : 'combobox'}
           aria-expanded={wers ? undefined : open}
@@ -214,7 +221,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
                 <Highlight text={t.title} q={value.trim()} />
               </span>
               <small>
-                <Highlight text={t.by} q={value.trim()} />
+                {t.by}
               </small>
             </div>
           ))}
