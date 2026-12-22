@@ -76,7 +76,7 @@ export default function Finale({ info, onDone }: { info: FinaleInfo; onDone: () 
         <div className={s.drop} aria-hidden="true">
           <div className={s.poster}>
             <i className={`${s.tape} ${s.tl}`} />
-            <div className={s.big} style={{ fontSize: fit(info.lines, 60, 118) }}>
+            <div className={s.big} style={{ fontSize: fit(info.lines, 60, 98) }}>
               {info.lines.map((l) => (
                 <span key={l}>{l}</span>
               ))}
