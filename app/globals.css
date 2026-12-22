@@ -1,0 +1,162 @@
+/* ===== Tokeny: kierunek „plakat na klatce” (spec, sekcja 5.2) ===== */
+:root {
+  --bg: #f2f0ea;
+  --ink: #151515;
+  --mute: #8c8a84;
+  --line: #d3d0c7;
+  --soft: #e7e4dc;
+  --scrim: rgb(21 21 21 / 0.55);
+  /* kolor bieżącego poziomu – jedyny akcent na ekranie */
+  --lv: #16a34a;
+  --radius: 4px;
+  --font-body: var(--font-instrument), system-ui, sans-serif;
+  --font-disp: var(--font-shoulders), Impact, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #131312;
+  --ink: #efede7;
+  --mute: #8c8a84;
+  --line: #34332f;
+  --soft: #1e1e1c;
+  --scrim: rgb(0 0 0 / 0.75);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #131312;
+    --ink: #efede7;
+    --mute: #8c8a84;
+    --line: #34332f;
+    --soft: #1e1e1c;
+    --scrim: rgb(0 0 0 / 0.75);
+    color-scheme: dark;
+  }
+}
+
+/* Kolory poziomów do znaczników (kwadracik przy nazwie poziomu) */
+[data-level='easy'] { --c: #16a34a; }
+[data-level='mid'] { --c: #eab308; }
+[data-level='hard'] { --c: #dc2626; }
+[data-level='mix'] { --c: #2563eb; }
+
+/* ===== Podstawy ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 var(--font-body);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  min-height: 44px;
+  border-radius: var(--radius);
+  padding: 0 16px;
+  font-weight: 600;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+a {
+  color: inherit;
+}
+
+/* Krój wąski (Big Shoulders, wariant Display = opsz 72) */
+.disp {
+  font-family: var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ===== Animacje tylko funkcjonalne ===== */
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes up {
+  from {
+    transform: translateY(10px) scale(0.97);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

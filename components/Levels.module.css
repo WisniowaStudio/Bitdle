@@ -1,0 +1,86 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-bottom: 4px;
+}
+
+.info {
+  display: flex;
+  align-items: baseline;
+  font-size: 14px;
+  color: var(--mute);
+}
+
+.info span {
+  white-space: nowrap;
+}
+
+.info b {
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.lv {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 3px;
+  background: none;
+  color: var(--mute);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* kwadracik w kolorze poziomu */
+.lv::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--c);
+  flex: none;
+}
+
+button.lv:hover {
+  background: var(--soft);
+  color: var(--ink);
+}
+
+.lv[aria-pressed='true'],
+.lv[data-cur='true'],
+button.lv[aria-pressed='true']:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.ok::after,
+.bad::after {
+  font-size: 13px;
+  font-weight: 800;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  margin-left: 2px;
+  color: inherit;
+}
+
+.ok::after {
+  content: '✓';
+}
+
+.bad::after {
+  content: '✕';
+}

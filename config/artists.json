@@ -1,0 +1,10 @@
+{
+  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs). Dopisz jedną linijkę, żeby dodać kolejnego. banned = główny wykonawca wykluczony (featy zostają).",
+  "artists": [
+    "Otsochodzi",
+    "OKI"
+  ],
+  "banned": [
+    "Taco Hemingway"
+  ]
+}

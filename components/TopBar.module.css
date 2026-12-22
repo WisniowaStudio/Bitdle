@@ -1,0 +1,101 @@
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+  margin: 0 -20px 10px;
+  padding: 0 14px 0 20px;
+  background: var(--bg);
+  border-bottom: 2px solid var(--ink);
+}
+
+.logo {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  line-height: 1;
+}
+
+.logo :global(.disp) {
+  font-size: 40px;
+  font-weight: 900;
+  text-transform: lowercase;
+  line-height: 0.8;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  background: var(--lv);
+  margin-bottom: 3px;
+  transition: background 0.3s;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tl {
+  min-height: 40px;
+  padding: 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tl:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.ib {
+  width: 42px;
+  height: 42px;
+  min-height: 42px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+}
+
+.ib:hover {
+  background: var(--soft);
+}
+
+.ib svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* słońce w jasnym motywie, księżyc w ciemnym */
+.moon {
+  display: none;
+}
+
+:global(:root[data-theme='dark']) .sun {
+  display: none;
+}
+
+:global(:root[data-theme='dark']) .moon {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :global(:root:not([data-theme='light'])) .sun {
+    display: none;
+  }
+  :global(:root:not([data-theme='light'])) .moon {
+    display: block;
+  }
+}

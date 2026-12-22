@@ -1,0 +1,81 @@
+.wrap {
+  margin: 0 0 12px;
+}
+
+.pick {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 14px 8px 10px;
+  text-align: left;
+  background: var(--soft);
+}
+
+.thumbs {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.thumbs i {
+  width: 30px;
+  height: 30px;
+  border-radius: 2px;
+  background: var(--ink);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  font: 900 13px var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  font-style: normal;
+}
+
+.thumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pt {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.pt small {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mute);
+}
+
+.pt b {
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pick em {
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 700;
+  flex: none;
+  padding: 6px 10px;
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+@media (max-width: 400px) {
+  .pick {
+    gap: 10px;
+  }
+  .thumbs i {
+    width: 24px;
+    height: 24px;
+  }
+}

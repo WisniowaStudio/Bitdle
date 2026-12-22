@@ -1,0 +1,298 @@
+/* ===== Audio: długość fragmentu, falka, przycisk play ===== */
+.audio {
+  --fill: 0;
+  --ring: 0;
+}
+
+.clip {
+  position: relative;
+  height: 80px;
+}
+
+.lab {
+  position: absolute;
+  bottom: 14px;
+  white-space: nowrap;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  transition: left 0.3s;
+}
+
+.lab b {
+  font: 900 76px/0.85 var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  letter-spacing: 0;
+}
+
+.lab span {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--mute);
+}
+
+/* trójkątny znacznik nad falką */
+.tri {
+  position: absolute;
+  bottom: 0;
+  border: 6px solid transparent;
+  border-top: 8px solid var(--ink);
+  border-bottom: 0;
+  transform: translateX(-50%);
+  transition: left 0.3s;
+}
+
+.wave {
+  position: relative;
+  height: 76px;
+  margin: 4px 0 0;
+  container-type: inline-size;
+}
+
+.ly {
+  position: absolute;
+  inset: 0 auto 0 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.ly > div {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 100%;
+  flex: none;
+  width: 100cqw;
+}
+
+.ly i {
+  display: block;
+  flex: 1;
+  border-radius: 1px;
+  min-height: 3px;
+}
+
+.base {
+  width: 100%;
+}
+
+.base i {
+  background: var(--line);
+}
+
+.unl {
+  transition: width 0.3s;
+}
+
+.unl i {
+  background: var(--ink);
+}
+
+.fill {
+  width: calc(var(--fill) * 100%);
+}
+
+.fill i {
+  background: var(--lv);
+}
+
+/* podziałki w miejscach progów */
+.cut {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--bg);
+  z-index: 2;
+}
+
+.ends {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -22px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--mute);
+}
+
+.playw {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 34px 0 2px;
+}
+
+.play {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  min-height: 80px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  transition: transform 0.12s;
+}
+
+.play:hover {
+  transform: scale(1.04);
+}
+
+.play:active {
+  transform: scale(0.95);
+}
+
+.ic {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+  margin-left: 3px;
+}
+
+.ps {
+  display: none;
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.on .ic {
+  display: none;
+}
+
+.on .ps {
+  display: block;
+}
+
+/* pierścień postępu w kolorze poziomu */
+.ring {
+  position: absolute;
+  inset: -6px;
+  width: 96px;
+  height: 96px;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.pr {
+  fill: none;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  stroke: var(--lv);
+  stroke-dasharray: 264;
+  stroke-dashoffset: calc(264px * (1 - var(--ring)));
+}
+
+/* ===== Tekst ===== */
+.quote,
+.verse {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-top: 4px;
+}
+
+.quote {
+  min-height: 80px;
+}
+
+.w {
+  display: inline-block;
+  animation: pop 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+}
+
+.el {
+  color: var(--mute);
+  font-family: var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  letter-spacing: 0;
+}
+
+.dots {
+  display: flex;
+  gap: 3px;
+  margin-top: 20px;
+}
+
+.dots i {
+  flex: 1;
+  height: 4px;
+  background: var(--line);
+}
+
+.dots i.dOn {
+  background: var(--ink);
+}
+
+.dots i.dNow {
+  background: var(--lv);
+}
+
+.sub {
+  font-size: 14px;
+  color: var(--mute);
+  margin: 10px 0 0;
+}
+
+/* ===== Dokończ wers ===== */
+.gap {
+  display: inline-block;
+  min-width: 110px;
+  border-bottom: 3px solid var(--lv);
+  margin-left: 6px;
+  color: var(--ink);
+  line-height: 1.1;
+}
+
+.gap.lost {
+  color: var(--mute);
+  text-decoration: line-through;
+}
+
+.gapw {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  vertical-align: baseline;
+  margin-left: 4px;
+}
+
+.wd {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.wd i {
+  display: inline-block;
+  width: 0.68em;
+  min-height: 1.15em;
+  border-bottom: 3px solid var(--lv);
+  text-align: center;
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  line-height: 1.3;
+  animation: pop 0.25s ease-out;
+}
+
+.wd i.on {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.blank {
+  display: inline-block;
+  width: 3.2em;
+  border-bottom: 3px solid var(--lv);
+  min-height: 1.1em;
+  animation: pop 0.25s ease-out;
+}

@@ -1,0 +1,73 @@
+export type Mode = 'daily' | 'endless';
+export type Kind = 'audio' | 'tekst' | 'wers';
+export type Level = 'easy' | 'mid' | 'hard';
+export type EndlessLevel = Level | 'mix';
+
+/** Parametry syntezatora dla utworów demo (zmyślone, generowane w przeglądarce). */
+export interface DemoSynth {
+  bpm: number;
+  k: string;
+  s: string;
+  h: string;
+  bass: number[];
+  lead: number[];
+  wave: OscillatorType;
+}
+
+export interface Track {
+  id: string;
+  title: string;
+  artist: string;
+  /** Brak = Single (utwór spoza albumów). */
+  album?: string;
+  albumYear?: number;
+  feat?: string[];
+  /** Miejsce w topce wykonawcy (0 = najpopularniejszy). */
+  pos: number;
+  deezerId?: number;
+  cover?: string;
+  link?: string;
+  /** Ręczne przesunięcie startu fragmentu w ms; ma pierwszeństwo przed wykrywaniem ciszy. */
+  startMs?: number;
+  synth?: DemoSynth;
+}
+
+export interface TekstEntry {
+  title: string;
+  artist: string;
+  text: string;
+  pos?: number;
+}
+
+export interface WersEntry {
+  title: string;
+  artist: string;
+  line: string;
+  answer: string;
+  next: string;
+  pos?: number;
+}
+
+export interface Library {
+  /** Wykonawcy z listy bazowej (karty w wyborze). */
+  artists: string[];
+  /** Progi poziomów: pos < easy → łatwy, pos < mid → średni, reszta → trudny. */
+  top: { easy: number; mid: number };
+  albumYears: Record<string, number>;
+  tracks: Track[];
+}
+
+export type TryResult = 'ok' | 'wrong' | 'half' | 'skip';
+export interface Try {
+  r: TryResult;
+  label?: string;
+}
+
+export interface DayInfo {
+  /** RRRR-MM-DD w strefie Europe/Warsaw. */
+  date: string;
+  yesterday: string;
+  no: number;
+  /** np. „21 grudnia”. */
+  pretty: string;
+}

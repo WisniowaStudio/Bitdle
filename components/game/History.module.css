@@ -1,0 +1,110 @@
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 26px 0 8px;
+  font-size: 13px;
+  color: var(--mute);
+}
+
+.head h2 {
+  margin: 0;
+  font: 900 22px/1 var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  border-top: 2px solid var(--ink);
+}
+
+.rows li {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 2px;
+  font-size: 15px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.no {
+  width: 22px;
+  flex: none;
+  font: 800 20px/1.5 var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  color: var(--line);
+}
+
+.tx {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rows small {
+  flex: none;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+/* aktywny wiersz: kreska w kolorze poziomu */
+.rows li.cur {
+  border-bottom: 2px solid var(--lv);
+}
+
+.cur .no {
+  color: var(--ink);
+}
+
+.rows li.skip {
+  color: var(--mute);
+}
+
+.skip .no {
+  color: var(--mute);
+}
+
+.ok .no,
+.wrong .no,
+.half .no,
+.rows .ok small,
+.rows .wrong small,
+.rows .half small {
+  color: var(--ink);
+}
+
+/* wynik bez kolorów: pudło przekreślone, trafienie pogrubione */
+.wrong .tx {
+  text-decoration: line-through;
+  text-decoration-thickness: 1.5px;
+  color: var(--mute);
+}
+
+.rows li.ok {
+  border-bottom: 2px solid var(--ink);
+}
+
+.ok .tx {
+  font-weight: 700;
+}
+
+/* znacznik „dobry wykonawca” w kolorze poziomu */
+.half small::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--lv);
+  margin-right: 6px;
+  vertical-align: 1px;
+}

@@ -1,0 +1,396 @@
+{
+ "_info": "Zmyślone utwory demo z prototypu (dźwięk generowany w przeglądarce). Nie są to prawdziwe piosenki.",
+ "artists": [
+  "Demo MC",
+  "Nocny Kurs",
+  "Ksero"
+ ],
+ "top": {
+  "easy": 3,
+  "mid": 6
+ },
+ "albumYears": {
+  "Blok": 2024,
+  "Klatka": 2022,
+  "N30": 2025,
+  "Kopia": 2023,
+  "Pętla": 2021
+ },
+ "tracks": [
+  {
+   "id": "demo-szary-poranek",
+   "title": "Szary poranek",
+   "artist": "Demo MC",
+   "album": "Blok",
+   "albumYear": 2024,
+   "pos": 0,
+   "synth": {
+    "bpm": 88,
+    "k": "x.....x...x.....",
+    "s": "....x.......x...",
+    "h": "x.x.x.x.x.x.x.x.",
+    "bass": [
+     40,
+     40,
+     43,
+     38
+    ],
+    "lead": [
+     64,
+     0,
+     67,
+     0,
+     69,
+     0,
+     67,
+     64
+    ],
+    "wave": "triangle"
+   }
+  },
+  {
+   "id": "demo-nocny-kurs",
+   "title": "Nocny kurs",
+   "artist": "Nocny Kurs",
+   "album": "N30",
+   "albumYear": 2025,
+   "pos": 1,
+   "synth": {
+    "bpm": 140,
+    "k": "x.........x.....",
+    "s": "........x.......",
+    "h": "xxxxxxxxx.xxxxxx",
+    "bass": [
+     36,
+     36,
+     34,
+     31
+    ],
+    "lead": [
+     72,
+     0,
+     0,
+     71,
+     0,
+     0,
+     67,
+     0
+    ],
+    "wave": "square"
+   }
+  },
+  {
+   "id": "demo-ksero",
+   "title": "Ksero",
+   "artist": "Ksero",
+   "album": "Kopia",
+   "albumYear": 2023,
+   "pos": 2,
+   "synth": {
+    "bpm": 94,
+    "k": "x..x....x.x.....",
+    "s": "....x.......x..x",
+    "h": "x...x...x...x...",
+    "bass": [
+     45,
+     45,
+     48,
+     43
+    ],
+    "lead": [
+     57,
+     60,
+     64,
+     0,
+     62,
+     0,
+     60,
+     0
+    ],
+    "wave": "sawtooth"
+   }
+  },
+  {
+   "id": "demo-blokowisko",
+   "title": "Blokowisko",
+   "artist": "Demo MC",
+   "album": "Blok",
+   "albumYear": 2024,
+   "pos": 3,
+   "synth": {
+    "bpm": 84,
+    "k": "x.......x.x.....",
+    "s": "....x.......x...",
+    "h": "x.xxx.x.x.xxx.x.",
+    "bass": [
+     38,
+     38,
+     41,
+     36
+    ],
+    "lead": [
+     62,
+     0,
+     65,
+     0,
+     0,
+     0,
+     69,
+     67
+    ],
+    "wave": "sine"
+   }
+  },
+  {
+   "id": "demo-tramwaj-17",
+   "title": "Tramwaj 17",
+   "artist": "Ksero",
+   "album": "Kopia",
+   "albumYear": 2023,
+   "pos": 4,
+   "synth": {
+    "bpm": 128,
+    "k": "x...x...x...x...",
+    "s": "....x.......x...",
+    "h": "..x...x...x...x.",
+    "bass": [
+     41,
+     41,
+     44,
+     39
+    ],
+    "lead": [
+     65,
+     68,
+     72,
+     68,
+     65,
+     0,
+     63,
+     0
+    ],
+    "wave": "square"
+   }
+  },
+  {
+   "id": "demo-zloty-mikrofon",
+   "title": "Złoty mikrofon",
+   "artist": "Nocny Kurs",
+   "album": "N30",
+   "albumYear": 2025,
+   "pos": 5,
+   "synth": {
+    "bpm": 90,
+    "k": "x.....x.x.......",
+    "s": "....x.......x...",
+    "h": "x.x.x.x.x.x.x.xx",
+    "bass": [
+     43,
+     43,
+     46,
+     41
+    ],
+    "lead": [
+     67,
+     0,
+     70,
+     0,
+     72,
+     70,
+     67,
+     0
+    ],
+    "wave": "triangle"
+   }
+  },
+  {
+   "id": "demo-klatka-b",
+   "title": "Klatka B",
+   "artist": "Demo MC",
+   "album": "Klatka",
+   "albumYear": 2022,
+   "pos": 6,
+   "synth": {
+    "bpm": 146,
+    "k": "x.......x..x....",
+    "s": "........x.......",
+    "h": "x.xxx.xxx.xxx.xx",
+    "bass": [
+     33,
+     33,
+     36,
+     31
+    ],
+    "lead": [
+     69,
+     0,
+     0,
+     0,
+     68,
+     0,
+     64,
+     0
+    ],
+    "wave": "sawtooth"
+   }
+  },
+  {
+   "id": "demo-ostatni-wagon",
+   "title": "Ostatni wagon",
+   "artist": "Ksero",
+   "album": "Pętla",
+   "albumYear": 2021,
+   "pos": 7,
+   "synth": {
+    "bpm": 80,
+    "k": "x.........x.....",
+    "s": "....x.......x...",
+    "h": "x...x.x.x...x.x.",
+    "bass": [
+     36,
+     39,
+     41,
+     34
+    ],
+    "lead": [
+     60,
+     63,
+     0,
+     67,
+     0,
+     65,
+     63,
+     0
+    ],
+    "wave": "sine"
+   }
+  },
+  {
+   "id": "demo-dwa-bloki-dalej",
+   "title": "Dwa bloki dalej",
+   "artist": "Ksero",
+   "feat": [
+    "Demo MC"
+   ],
+   "pos": 8,
+   "synth": {
+    "bpm": 92,
+    "k": "x.....x.x.......",
+    "s": "....x.......x...",
+    "h": "x.x.x.x.x.x.x.x.",
+    "bass": [
+     38,
+     38,
+     36,
+     33
+    ],
+    "lead": [
+     62,
+     0,
+     64,
+     0,
+     65,
+     64,
+     62,
+     0
+    ],
+    "wave": "triangle"
+   }
+  },
+  {
+   "id": "demo-ostatni-kurs",
+   "title": "Ostatni kurs",
+   "artist": "Demo MC",
+   "feat": [
+    "Nocny Kurs"
+   ],
+   "pos": 9,
+   "synth": {
+    "bpm": 136,
+    "k": "x.........x.....",
+    "s": "........x.......",
+    "h": "xx.xxx.xxx.xxx.x",
+    "bass": [
+     34,
+     34,
+     37,
+     32
+    ],
+    "lead": [
+     70,
+     0,
+     68,
+     0,
+     66,
+     0,
+     65,
+     0
+    ],
+    "wave": "square"
+   }
+  },
+  {
+   "id": "demo-kopia-kopii",
+   "title": "Kopia kopii",
+   "artist": "Nocny Kurs",
+   "album": "N30",
+   "albumYear": 2025,
+   "feat": [
+    "Ksero"
+   ],
+   "pos": 10,
+   "synth": {
+    "bpm": 86,
+    "k": "x..x......x.....",
+    "s": "....x.......x...",
+    "h": "x...x...x...x...",
+    "bass": [
+     41,
+     41,
+     39,
+     36
+    ],
+    "lead": [
+     65,
+     0,
+     0,
+     68,
+     0,
+     70,
+     0,
+     68
+    ],
+    "wave": "sawtooth"
+   }
+  },
+  {
+   "id": "demo-swiatla-miasta",
+   "title": "Światła miasta",
+   "artist": "Nocny Kurs",
+   "pos": 11,
+   "synth": {
+    "bpm": 100,
+    "k": "x.......x.......",
+    "s": "....x.......x...",
+    "h": "x.x.x.x.x.x.x.x.",
+    "bass": [
+     44,
+     44,
+     47,
+     42
+    ],
+    "lead": [
+     68,
+     71,
+     0,
+     73,
+     0,
+     71,
+     68,
+     0
+    ],
+    "wave": "sine"
+   }
+  }
+ ]
+}

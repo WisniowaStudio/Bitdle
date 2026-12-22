@@ -1,0 +1,52 @@
+import Cover from '../Cover';
+import s from './RevealCard.module.css';
+
+export interface RevealInfo {
+  title: string;
+  artist: string;
+  feat: string[];
+  album: string;
+  cover?: string;
+  link?: string;
+}
+
+interface Props {
+  info: RevealInfo;
+  win: boolean;
+  tries: number;
+  onResult: () => void;
+  next?: { label: string; onClick: () => void };
+}
+
+/** Codzienna po rundzie: utwór pokazany zamiast pola odpowiedzi. */
+export default function RevealCard({ info, win, tries, onResult, next }: Props) {
+  return (
+    <div className={s.reveal}>
+      <Cover title={info.title} src={info.cover} size="lg" />
+      <div className={s.rt}>
+        <small className={win ? s.w : s.l}>{win ? `Trafione w ${tries}. próbie` : 'Tym razem nie'}</small>
+        <b className="disp">{info.title}</b>
+        <span>
+          {info.artist}
+          {info.feat.length > 0 && ` ft. ${info.feat.join(', ')}`}
+          {info.album && ` · ${info.album}`}
+        </span>
+        {info.link && (
+          <a className={s.link} href={info.link} target="_blank" rel="noopener noreferrer">
+            Posłuchaj na Deezerze
+          </a>
+        )}
+      </div>
+      <div className={s.rb}>
+        <button type="button" onClick={onResult}>
+          Pokaż wynik
+        </button>
+        {next && (
+          <button type="button" className={s.p} onClick={next.onClick}>
+            {next.label}
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}

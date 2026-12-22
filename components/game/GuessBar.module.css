@@ -1,0 +1,166 @@
+.guess {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.field {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  height: 54px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+/* fokus pola: kreska 3 px w kolorze poziomu na dole */
+.field:focus-within {
+  box-shadow: inset 0 -3px 0 var(--lv);
+}
+
+.field svg {
+  width: 18px;
+  height: 18px;
+  margin: 0 10px 0 15px;
+  stroke: var(--mute);
+  fill: none;
+  stroke-width: 2;
+  flex: none;
+}
+
+.field input {
+  flex: 1;
+  height: 100%;
+  border: 0;
+  background: none;
+  outline: none;
+  font-size: 16px;
+  padding: 1px 12px 1px 2px;
+}
+
+.field input:focus-visible {
+  outline: none;
+}
+
+.field input::placeholder {
+  color: var(--mute);
+  opacity: 1;
+}
+
+.btn2 {
+  flex: none;
+  height: 54px;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.1;
+  padding: 0 14px;
+}
+
+.btn2 small {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--mute);
+}
+
+.btn2:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.btn2:hover:not(:disabled) small {
+  color: inherit;
+}
+
+.btn1 {
+  flex: none;
+  height: 54px;
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.btn1:hover:not(:disabled) {
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+
+/* Dokończ wers: pole na całą szerokość, przyciski pod spodem */
+.wrap {
+  flex-wrap: wrap;
+}
+
+.wrap .field {
+  flex: 1 1 100%;
+}
+
+.wrap .btn2,
+.wrap .btn1 {
+  flex: 1;
+  padding: 0 8px;
+  align-items: center;
+}
+
+/* lista podpowiedzi rozwija się w dół, nad historią */
+.sug {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 58px;
+  z-index: 5;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.sug div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sug div:last-child {
+  border-bottom: 0;
+}
+
+.sug div[aria-selected='true'],
+.sug div:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.sug small {
+  color: var(--mute);
+  white-space: nowrap;
+}
+
+.sug div[aria-selected='true'] small,
+.sug div:hover small {
+  color: var(--bg);
+  opacity: 0.7;
+}
+
+.sug mark {
+  background: none;
+  color: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.shake {
+  animation: shake 0.38s ease-in-out;
+}

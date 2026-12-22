@@ -1,0 +1,5 @@
+{
+ "_info": "Uzupełnij ręcznie. tekst: {title, artist, text (>= 15 słów), pos?}. wersy: {title, artist, line, answer, next, pos?}. Dopóki obie listy są puste, gra używa danych demo (demo-teksty.json). Poziom: dopasowanie do utworu z bazy po tytule -> pos z wpisu -> trudny.",
+ "tekst": [],
+ "wersy": []
+}
