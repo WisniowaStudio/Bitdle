@@ -17,7 +17,7 @@ function placesOf(t: Track): { artist: string; album: string }[] {
   for (const a of LIB.artists) {
     if (!has(people, a)) continue;
     const own = norm(t.artist) === norm(a);
-    out.push({ artist: a, album: t.album && (own || has(owners, a)) ? t.album : own ? 'Single' : 'Featy' });
+    out.push({ artist: a, album: t.album && has(owners, a) ? t.album : own ? 'Single' : 'Featy' });
   }
   return out;
 }

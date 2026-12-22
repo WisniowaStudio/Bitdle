@@ -1,11 +1,13 @@
 {
-  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej ksywie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu.",
+  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu.",
   "artists": [
     "Otsochodzi",
     "OKI",
     { "name": "Mata", "ids": [353802652] },
     { "name": "Bedoes 2115", "ids": [187799287, 10733148], "aliases": ["Bedoes"] },
-    { "name": "Malik Montana", "ids": [11270412] }
+    { "name": "Malik Montana", "ids": [11270412] },
+    { "name": "Sobel", "ids": [4965552] },
+    { "name": "White 2115", "ids": [14000817] }
   ],
   "banned": [
     "Taco Hemingway"

@@ -98,6 +98,16 @@
    "year": 2021
   },
   {
+   "cover": 221475112,
+   "title": "PUŁAPKA NA MOTYLE",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
    "cover": 10140236,
    "title": "7",
    "artist": "Otsochodzi",
@@ -106,6 +116,30 @@
    ],
    "type": "album",
    "year": 2015
+  },
+  {
+   "cover": 155985192,
+   "title": "KONTRAST",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 264378422,
+   "title": "Cześć, jak się masz?",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "sanah"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 330266817,
@@ -210,6 +244,20 @@
    "year": 2022
   },
   {
+   "cover": 217873962,
+   "title": "Bandyta",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 304117597,
    "title": "Brudasy With Attitude",
    "artist": "Malik Montana",
@@ -254,6 +302,30 @@
    "year": 2018
   },
   {
+   "cover": 155539542,
+   "title": "Impreza",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 221374172,
+   "title": "Fiołkowe Pole",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 131007812,
    "title": "Niedostępny",
    "artist": "Malik Montana",
@@ -291,6 +363,40 @@
    "year": 2024
   },
   {
+   "cover": 630051131,
+   "title": "W ZWIĄZKU Z MUZYKĄ",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 155539472,
+   "title": "Wygladasz Tak Pięknie",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 145189672,
+   "title": "Każdego Dnia",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 637198051,
    "title": "100 dni do matury",
    "artist": "Mata",
@@ -311,6 +417,21 @@
    "year": 2021
   },
   {
+   "cover": 164422562,
+   "title": "Testarossa",
+   "artist": "Wiatr",
+   "mains": [
+    "Wiatr",
+    "Sobel",
+    "be vis"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 566303541,
    "title": "TTHE GRIND",
    "artist": "Otsochodzi",
@@ -323,6 +444,16 @@
    ],
    "type": "album",
    "year": 2024
+  },
+  {
+   "cover": 744126961,
+   "title": "NAPISZ JAK BĘDZIESZ",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 149144232,
@@ -366,6 +497,20 @@
    ],
    "type": "album",
    "year": 2018
+  },
+  {
+   "cover": 247628882,
+   "title": "Drobna zabawa",
+   "artist": "Magiera",
+   "mains": [
+    "Magiera",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 801869581,
@@ -416,6 +561,16 @@
    "year": 2022
   },
   {
+   "cover": 155539512,
+   "title": "Kocham Cię Mamo.",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 268832182,
    "title": "3 Telefony",
    "artist": "Malik Montana",
@@ -445,6 +600,20 @@
    "artist": "Malik Montana",
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 206246232,
+   "title": "Alien",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "artists": [
+    "Sobel"
    ],
    "type": "single",
    "year": 2021
@@ -515,6 +684,30 @@
    "year": 2021
   },
   {
+   "cover": 194805372,
+   "title": "Kinol",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 155539432,
+   "title": "Chcę Żyć",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 275295582,
    "title": "Sukcesu Cena",
    "artist": "Malik Montana",
@@ -551,6 +744,20 @@
    ],
    "type": "album",
    "year": 2026
+  },
+  {
+   "cover": 195281202,
+   "title": "Mam Na Twarzy Krew I Tym Razem Nie Jest Sztuczna",
+   "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 957940321,
@@ -617,6 +824,25 @@
    "year": 2022
   },
   {
+   "cover": 340723627,
+   "title": "TURYSTA",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "Blacha 2115",
+    "White 2115",
+    "Flexxy 2115"
+   ],
+   "feat": [
+    "Kuqe 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 637198001,
    "title": "Rewolucja Romantyczna",
    "artist": "Bedoes 2115",
@@ -653,6 +879,21 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 177854162,
+   "title": "Fiesta",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Smolasty",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 339821167,
@@ -715,10 +956,21 @@
     "Kuqe 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 155539612,
+   "title": "Padam Na Ryj",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 255659942,
@@ -730,7 +982,8 @@
     "OKI"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Sobel"
    ],
    "type": "single",
    "year": 2021
@@ -761,6 +1014,20 @@
    "year": 2019
   },
   {
+   "cover": 262486752,
+   "title": "Patologiczny Zew",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 354438177,
    "title": "Bryła (Club Edit)",
    "artist": "Kronkel Dom",
@@ -774,6 +1041,31 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 665913371,
+   "title": "Wynalazek Filipa Golarza",
+   "artist": "Kleks",
+   "mains": [
+    "Kleks",
+    "Sobel",
+    "sanah"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 693991451,
+   "title": "ROCKST4R",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 344707047,
@@ -827,7 +1119,8 @@
     "Abel de Jong"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2022
@@ -848,6 +1141,51 @@
    "year": 2022
   },
   {
+   "cover": 637199041,
+   "title": "Rockstar: Do zachodu słońca",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
+   "cover": 637197881,
+   "title": "Rockstar",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
+   "cover": 637197911,
+   "title": "Pretty Boy",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2022
+  },
+  {
+   "cover": 686306661,
+   "title": "KOCHASZ?",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis",
+    "Deemz"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 324386277,
    "title": "Dzielny Pacjent",
    "artist": "OKI",
@@ -857,7 +1195,8 @@
     "Young Igi"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Sobel"
    ],
    "type": "single",
    "year": 2022
@@ -909,6 +1248,20 @@
    "year": 2026
   },
   {
+   "cover": 212092952,
+   "title": "To Ja",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 339323097,
    "title": "WIĘCEJ DYMU",
    "artist": "2115",
@@ -922,7 +1275,8 @@
     "Flexxy 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2022
@@ -978,6 +1332,30 @@
    "year": 2022
   },
   {
+   "cover": 376198007,
+   "title": "PIĘKNI LUDZIE",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 636428061,
+   "title": "Młody Książę",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
    "cover": 218785382,
    "title": "Polityka",
    "artist": "Magiera",
@@ -993,6 +1371,24 @@
    "year": 2021
   },
   {
+   "cover": 335318647,
+   "title": "BRUCE",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "White 2115",
+    "Kuqe 2115"
+   ],
+   "feat": [
+    "Flexxy 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 364005297,
    "title": "NA KRAŃCU ŚWIATA",
    "artist": "2115",
@@ -1005,7 +1401,8 @@
     "Kuqe 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2022
@@ -1076,6 +1473,24 @@
    "year": 2025
   },
   {
+   "cover": 108643182,
+   "title": "Small Town Boy",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Beteo",
+    "White 2115"
+   ],
+   "feat": [
+    "Deemz"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 737985941,
    "title": "I MISS YOU ON TOUR",
    "artist": "OKI",
@@ -1115,6 +1530,21 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 945304641,
+   "title": "CALIFORNIA LOVE EP",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "VVSimon",
+    "Palar"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 951424051,
@@ -1166,10 +1596,25 @@
     "Magiera"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Sobel"
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 150705922,
+   "title": "Dopiski",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 164422582,
@@ -1186,6 +1631,21 @@
    "year": 2020
   },
   {
+   "cover": 190431892,
+   "title": "Raj",
+   "artist": "Czarny HIFI",
+   "mains": [
+    "Czarny HIFI",
+    "Young Igi",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 649068521,
    "title": "Nowy Kolor",
    "artist": "Otsochodzi",
@@ -1194,6 +1654,36 @@
    ],
    "type": "album",
    "year": 2017
+  },
+  {
+   "cover": 882953392,
+   "title": "ZA KOGO MNIE MASZ?",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 155539362,
+   "title": "Presja",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 707045911,
+   "title": "BENTLEY MUSIC MIXTAPE",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 95218972,
@@ -1209,6 +1699,16 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 137308362,
+   "title": "Tajne Info",
+   "artist": "Sobel",
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 403721417,
@@ -1244,6 +1744,30 @@
    "year": 2023
   },
   {
+   "cover": 733984301,
+   "title": "Dwoje ludzieńków (B. Leśmian)",
+   "artist": "sanah",
+   "mains": [
+    "sanah",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 781860811,
+   "title": "ROCKST4R DELUXE",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
    "cover": 1065217791,
    "title": "2040: SŁAWA",
    "artist": "Mata",
@@ -1268,6 +1792,21 @@
    "artists": [
     "Otsochodzi",
     "OKI"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 236856192,
+   "title": "Fresh",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "White 2115",
+    "donGURALesko"
+   ],
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2021
@@ -1343,6 +1882,20 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 459579165,
+   "title": "nóż motylkowy",
+   "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 881219742,
@@ -1462,7 +2015,8 @@
     "bvdy47"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Sobel"
    ],
    "type": "single",
    "year": 2025
@@ -1612,7 +2166,8 @@
     "Sobel"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "Sobel"
    ],
    "type": "single",
    "year": 2025
@@ -1691,7 +2246,8 @@
     "Flexxy 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2022
@@ -1800,6 +2356,20 @@
    "year": 2024
   },
   {
+   "cover": 617825541,
+   "title": "MAMA POWTARZAŁA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 631405351,
    "title": "Falochrony",
    "artist": "Roxie",
@@ -1868,6 +2438,22 @@
    "year": 2021
   },
   {
+   "cover": 937461061,
+   "title": "CALIFORNIA LOVE",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "VVSimon",
+    "Palar",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1007319861,
    "title": "Latamy",
    "artist": "Tax Free",
@@ -1933,6 +2519,20 @@
    "year": 2023
   },
   {
+   "cover": 555719662,
+   "title": "NIECH BOLI",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 577712471,
    "title": "ILE LAT?",
    "artist": "OKI",
@@ -1942,7 +2542,8 @@
     "@atutowy"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "Sobel"
    ],
    "type": "single",
    "year": 2024
@@ -1956,7 +2557,8 @@
     "Mata"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "White 2115"
    ],
    "type": "single",
    "year": 2024
@@ -2082,6 +2684,20 @@
    "year": 2024
   },
   {
+   "cover": 647585791,
+   "title": "Sto tysięcy razy",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Chivas"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 971502221,
    "title": "ECHO",
    "artist": "Mata",
@@ -2149,6 +2765,44 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 636426991,
+   "title": "California",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 637197841,
+   "title": "Diamentowy Las",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
+   "cover": 723975281,
+   "title": "Z TYŁU GŁOWY",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 868632942,
@@ -2555,6 +3209,16 @@
    "year": 2024
   },
   {
+   "cover": 636427081,
+   "title": "RiRi",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 660291451,
    "title": "Poland Spring",
    "artist": "Malik Montana",
@@ -2574,6 +3238,21 @@
    "artist": "Malik Montana",
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 743585761,
+   "title": "CHA CHA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW",
+    "francis"
+   ],
+   "artists": [
+    "Sobel"
    ],
    "type": "single",
    "year": 2025
@@ -2699,6 +3378,21 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 566152841,
+   "title": "Offwhite",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 568856071,
@@ -2899,6 +3593,21 @@
    "year": 2023
   },
   {
+   "cover": 636427591,
+   "title": "Uzi",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "Sobel",
+    "Deemz"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 678971261,
    "title": "WSZYSTKO MIJA",
    "artist": "Otsochodzi",
@@ -2929,6 +3638,22 @@
    "year": 2025
   },
   {
+   "cover": 737233721,
+   "title": "NIE BĘDĘ ZA NIC PRZEPRASZAĆ",
+   "artist": "slowez",
+   "mains": [
+    "slowez",
+    "White 2115",
+    "Palar",
+    "1olliee"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 1024088051,
    "title": "NIC NIE MIJA / za tten rap",
    "artist": "Otsochodzi",
@@ -2951,7 +3676,8 @@
     "White 2115"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "White 2115"
    ],
    "type": "single",
    "year": 2026
@@ -3038,6 +3764,20 @@
    "year": 2024
   },
   {
+   "cover": 621910591,
+   "title": "BOŻE",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 635998801,
    "title": "2119 EP",
    "artist": "Bedoes 2115",
@@ -3075,7 +3815,8 @@
     "Sobel"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "Sobel"
    ],
    "type": "single",
    "year": 2023
@@ -3105,10 +3846,25 @@
     "Kubi Producent"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 737510121,
+   "title": "BALASANA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 830525721,
@@ -3134,6 +3890,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1035478172,
+   "title": "NIEKOŃCZĄCY ZŁY SEN",
+   "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
    ],
    "type": "single",
    "year": 2026
@@ -3276,6 +4046,21 @@
    "year": 2024
   },
   {
+   "cover": 566152871,
+   "title": "Spadająca gwiazda",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 570273111,
    "title": "WRAK",
    "artist": "OKI",
@@ -3323,6 +4108,21 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 636426161,
+   "title": "Pierwszy raz",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kinny Zimmer",
+    "@atutowy"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 636426171,
@@ -3456,6 +4256,20 @@
    "year": 2023
   },
   {
+   "cover": 494262521,
+   "title": "1000 lat",
+   "artist": "Waima",
+   "mains": [
+    "Waima",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 507122611,
    "title": "Walczyk",
    "artist": "GM2L",
@@ -3484,6 +4298,20 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 551788192,
+   "title": "SIERRA PAPA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "artists": [
+    "Sobel"
    ],
    "type": "single",
    "year": 2024
@@ -3522,6 +4350,21 @@
    "year": 2024
   },
   {
+   "cover": 729415551,
+   "title": "NIE MA CB (PRZY MNIE TU)",
+   "artist": "Kinny Zimmer",
+   "mains": [
+    "Kinny Zimmer",
+    "White 2115",
+    "Kaptur"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 829346731,
    "title": "NAWETT JAK",
    "artist": "Otsochodzi",
@@ -3532,6 +4375,21 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 877847692,
+   "title": "Happy New Year Freestyle 2",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "slowez"
+   ],
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2025
@@ -3744,6 +4602,35 @@
    "year": 2018
   },
   {
+   "cover": 600678792,
+   "title": "Nawiedzony dom",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 623992731,
+   "title": "Za tych co nie mogą",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 635935001,
    "title": "1998 (mam to we krwi)",
    "artist": "Bedoes 2115",
@@ -3778,6 +4665,22 @@
    "year": 2021
   },
   {
+   "cover": 669630021,
+   "title": "LONDON EYE",
+   "artist": "slowez",
+   "mains": [
+    "slowez",
+    "White 2115",
+    "Polak GBP",
+    "Pedro"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 716792291,
    "title": "lodowisko",
    "artist": "Kuqe 2115",
@@ -3791,6 +4694,51 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 768046941,
+   "title": "RELAX",
+   "artist": "Asster",
+   "mains": [
+    "Asster",
+    "lohleq",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 938499451,
+   "title": "NIE WSZYSTKO ZABOLI RAZ",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "Mercury",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1025218442,
+   "title": "RED FLAG",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 1119793892,
@@ -3879,6 +4827,20 @@
    "year": 2018
   },
   {
+   "cover": 580244261,
+   "title": "Najmłodszy Książę",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 609897612,
    "title": "KFC",
    "artist": "Kazior",
@@ -3906,6 +4868,30 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 636426321,
+   "title": "Broly",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636426761,
+   "title": "+48",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Jan-rapowanie"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 636453551,
@@ -3974,6 +4960,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1055510662,
+   "title": "1DAY IN PL",
+   "artist": "francis",
+   "mains": [
+    "francis",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
    ],
    "type": "single",
    "year": 2026
@@ -4068,6 +5068,20 @@
    "year": 2023
   },
   {
+   "cover": 399955947,
+   "title": "Jak Ty",
+   "artist": "Bober",
+   "mains": [
+    "Bober",
+    "Sobel"
+   ],
+   "artists": [
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 444363415,
    "title": "Kotlina Fellaz",
    "artist": "HAŁASTRA",
@@ -4120,6 +5134,60 @@
    "year": 2018
   },
   {
+   "cover": 636000901,
+   "title": "Gubię kroki",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636002901,
+   "title": "Pretty Girl",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 636059381,
+   "title": "Popstar & Rockstar",
+   "artist": "Beteo",
+   "mains": [
+    "Beteo",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636425991,
+   "title": "Pałac",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 636426011,
+   "title": "Trzy Butelki",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 636426151,
    "title": "OWOCE 33",
    "artist": "Fukaj",
@@ -4133,6 +5201,16 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 636426201,
+   "title": "La vida loca",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 636426511,
@@ -4160,6 +5238,16 @@
    "year": 2020
   },
   {
+   "cover": 636426751,
+   "title": "Jaki ojciec taki syn",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 636426901,
    "title": "3 w nocy w Międzyzdrojach",
    "artist": "SB Maffija",
@@ -4169,7 +5257,8 @@
     "White 2115"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "White 2115"
    ],
    "type": "single",
    "year": 2023
@@ -4187,6 +5276,16 @@
    ],
    "type": "single",
    "year": 2017
+  },
+  {
+   "cover": 636427751,
+   "title": "Morgan",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 649076171,
@@ -4242,6 +5341,16 @@
    "year": 2025
   },
   {
+   "cover": 940602101,
+   "title": "WIECZÓR KAWALERSKI",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 943472421,
    "title": "Wartość Akcji",
    "artist": "Hellfield",
@@ -4252,6 +5361,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 971452521,
+   "title": "Chciałam Ciebie więcej",
+   "artist": "Roxie",
+   "mains": [
+    "Roxie",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2026
@@ -4276,6 +5399,20 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1125236252,
+   "title": "TROFEA",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2026
@@ -4429,6 +5566,21 @@
    "year": 2023
   },
   {
+   "cover": 584328612,
+   "title": "Dzwoni telefonik",
+   "artist": "Dobry Dzieciak",
+   "mains": [
+    "Dobry Dzieciak",
+    "White 2115",
+    "WOWO"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 635934921,
    "title": "Hardcore Pleasure",
    "artist": "Bedoes 2115",
@@ -4457,6 +5609,16 @@
    "year": 2016
   },
   {
+   "cover": 636001581,
+   "title": "Nie ma boga",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2017
+  },
+  {
    "cover": 636003171,
    "title": "2114 EP",
    "artist": "Bedoes 2115",
@@ -4469,6 +5631,16 @@
    ],
    "type": "album",
    "year": 2014
+  },
+  {
+   "cover": 636003701,
+   "title": "Kimś",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2017
   },
   {
    "cover": 636063081,
@@ -4520,6 +5692,60 @@
    "year": 2020
   },
   {
+   "cover": 636426721,
+   "title": "Traplife",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636426731,
+   "title": "Papieros",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Deemz"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636426871,
+   "title": "18",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 636426921,
+   "title": "Krzyki na blokach",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636426941,
+   "title": "Noc",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 636427091,
    "title": "Biblioteka Trap",
    "artist": "Mata",
@@ -4540,6 +5766,16 @@
    "year": 2019
   },
   {
+   "cover": 636427161,
+   "title": "Mogę Dziś Umierać",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 636453531,
    "title": "La La La (Oh Oh)",
    "artist": "Mata",
@@ -4549,7 +5785,8 @@
     "Maurycy Żółtański"
    ],
    "artists": [
-    "Mata"
+    "Mata",
+    "White 2115"
    ],
    "type": "single",
    "year": 2021
@@ -4616,6 +5853,41 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 713175921,
+   "title": "Red Bull 64 Bars",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 755565071,
+   "title": "Lovestory",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1058849232,
+   "title": "HUSTLER",
+   "artist": "VVSimon",
+   "mains": [
+    "VVSimon",
+    "White 2115",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
   },
   {
    "cover": 1114976342,
@@ -4756,6 +6028,16 @@
    "year": 2023
   },
   {
+   "cover": 635999511,
+   "title": "Traproom",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 635999541,
    "title": "Biały i młody",
    "artist": "Bedoes 2115",
@@ -4784,6 +6066,16 @@
    "year": 2019
   },
   {
+   "cover": 636425371,
+   "title": "Cry Baby",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 636425441,
    "title": "TOA$T",
    "artist": "Bedoes 2115",
@@ -4798,6 +6090,20 @@
    "year": 2021
   },
   {
+   "cover": 636425481,
+   "title": "Intruz",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Luna"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 636425591,
    "title": "Doda :*",
    "artist": "Bedoes 2115",
@@ -4807,6 +6113,16 @@
    ],
    "artists": [
     "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 636426091,
+   "title": "Booker (baw się)",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2021
@@ -4824,6 +6140,61 @@
    ],
    "type": "single",
    "year": 2018
+  },
+  {
+   "cover": 636426841,
+   "title": "Sen",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
+   "cover": 636427021,
+   "title": "Porsche",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Friz",
+    "Raff J.R."
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 636453681,
+   "title": "Hotel Maffija 3",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Kinny Zimmer",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636453991,
+   "title": "Obcy",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Bryan",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 648935291,
@@ -4921,6 +6292,53 @@
    "year": 2025
   },
   {
+   "cover": 968704671,
+   "title": "RIO / NA ŻYWO",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kizo",
+    "Palar"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1061816502,
+   "title": "Na dłoni",
+   "artist": "1olliee",
+   "mains": [
+    "1olliee",
+    "kidzlori",
+    "White 2115",
+    "AG"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1100471502,
+   "title": "JEST WEEKEND DZISIAJ",
+   "artist": "Palar",
+   "mains": [
+    "Palar",
+    "White 2115",
+    "PMBTZ",
+    "Mercury"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1104516622,
    "title": "Chce Mi Się",
    "artist": "Tax Free",
@@ -4981,6 +6399,35 @@
    "year": 2026
   },
   {
+   "cover": 1136490931,
+   "title": "Ja bym oszalał (znowu)",
+   "artist": "Onar",
+   "mains": [
+    "Onar",
+    "White 2115",
+    "Mercury"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1162437102,
+   "title": "WSZYSTKO GUCCI",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 418991167,
    "title": "Mam chill",
    "artist": "Sitek",
@@ -4993,6 +6440,21 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 635995961,
+   "title": "HESTIA",
+   "artist": "Adi Nowak",
+   "mains": [
+    "Adi Nowak",
+    "White 2115",
+    "Zalucki"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 635998771,
@@ -5024,6 +6486,20 @@
    "year": 2016
   },
   {
+   "cover": 636003731,
+   "title": "Mr. Deeds",
+   "artist": "Moli",
+   "mains": [
+    "Moli",
+    "White 2115"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 636085021,
    "title": "Jestem zdrowy",
    "artist": "Solar",
@@ -5036,6 +6512,21 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 636426481,
+   "title": "Botoks",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115",
+    "Wroobel"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2022
   },
   {
    "cover": 636426491,
@@ -5067,6 +6558,16 @@
    "year": 2018
   },
   {
+   "cover": 636426561,
+   "title": "Do zachodu słońca",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 636426581,
    "title": "LOS",
    "artist": "SB Maffija",
@@ -5076,7 +6577,8 @@
     "Bedoes 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "White 2115"
    ],
    "type": "single",
    "year": 2023

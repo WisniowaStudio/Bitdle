@@ -6,7 +6,9 @@
   "OKI",
   "Mata",
   "Bedoes 2115",
-  "Malik Montana"
+  "Malik Montana",
+  "Sobel",
+  "White 2115"
  ],
  "top": {
   "easy": 15,
@@ -16,34 +18,47 @@
   "7": 2015,
   "2011": 2020,
   "3347": 2025,
+  "PUŁAPKA NA MOTYLE": 2021,
   "OIO": 2021,
   "RIOTT": 2026,
   "TTHE GRIND": 2024,
+  "CALIFORNIA LOVE EP": 2026,
   "PRODUKT47": 2022,
   "2039: ZŁOTE PIASKI": 2025,
   "Kwiat polskiej mlodzieży": 2018,
+  "NAPISZ JAK BĘDZIESZ": 2025,
   "#MATA2040": 2026,
   "Opowieści z Doliny Smoków": 2019,
   "REKLAMACJA'47": 2026,
   "Młody Matczak": 2021,
+  "Rockstar": 2018,
   "ERA47": 2024,
   "Adwokat Diabla": 2023,
   "Tarcho Terror": 2022,
   "77747mixtape": 2020,
   "2114 EP": 2014,
   "100 dni do matury": 2020,
-  "Nowy Kolor": 2017,
-  "Aby śmierć miała znaczenie": 2017,
-  "<33": 2023,
+  "Pretty Boy": 2022,
   "2040: SŁAWA": 2026,
+  "Nowy Kolor": 2017,
+  "Młody Książę": 2019,
+  "Aby śmierć miała znaczenie": 2017,
+  "ROCKST4R": 2025,
+  "<33": 2023,
+  "W ZWIĄZKU Z MUZYKĄ": 2024,
   "Rewolucja Romantyczna": 2021,
+  "KONTRAST": 2020,
   "Import / Export": 2019,
+  "Rockstar: Do zachodu słońca": 2020,
   "Haram Masari": 2020,
   "2038: WARSZAWA": 2023,
   "GM2L Mixtape": 2023,
   "Miłość": 2019,
+  "Diamentowy Las": 2021,
   "Tijara": 2018,
+  "BENTLEY MUSIC MIXTAPE": 2025,
   "Squadshits (Bootleg)": 2016,
+  "ROCKST4R DELUXE": 2025,
   "Slam": 2016,
   "47universe": 2019,
   "47playground": 2020,
@@ -59,7 +74,9 @@
   "OKI": 12552,
   "Mata": 353802652,
   "Bedoes 2115": 187799287,
-  "Malik Montana": 11270412
+  "Malik Montana": 11270412,
+  "Sobel": 4965552,
+  "White 2115": 14000817
  },
  "albumIds": {
   "7": 10140236,
@@ -101,7 +118,20 @@
   "Adwokat Diabla": 412990237,
   "GM2L Mixtape": 515992392,
   "Export/Import": 535162852,
-  "GIFT": 939403831
+  "GIFT": 939403831,
+  "KONTRAST": 155985192,
+  "PUŁAPKA NA MOTYLE": 221475112,
+  "W ZWIĄZKU Z MUZYKĄ": 630051131,
+  "NAPISZ JAK BĘDZIESZ": 744126961,
+  "Rockstar": 637197881,
+  "Młody Książę": 636428061,
+  "Rockstar: Do zachodu słońca": 637199041,
+  "Diamentowy Las": 637197841,
+  "Pretty Boy": 637197911,
+  "ROCKST4R": 693991451,
+  "BENTLEY MUSIC MIXTAPE": 707045911,
+  "ROCKST4R DELUXE": 781860811,
+  "CALIFORNIA LOVE EP": 945304641
  },
  "albumOwners": {
   "7": [
@@ -114,6 +144,9 @@
    "OKI",
    "Mata"
   ],
+  "PUŁAPKA NA MOTYLE": [
+   "Sobel"
+  ],
   "OIO": [
    "Otsochodzi",
    "OKI"
@@ -124,6 +157,9 @@
   "TTHE GRIND": [
    "Otsochodzi"
   ],
+  "CALIFORNIA LOVE EP": [
+   "White 2115"
+  ],
   "PRODUKT47": [
    "OKI"
   ],
@@ -132,6 +168,9 @@
   ],
   "Kwiat polskiej mlodzieży": [
    "Bedoes 2115"
+  ],
+  "NAPISZ JAK BĘDZIESZ": [
+   "Sobel"
   ],
   "#MATA2040": [
    "Mata"
@@ -144,6 +183,9 @@
   ],
   "Młody Matczak": [
    "Mata"
+  ],
+  "Rockstar": [
+   "White 2115"
   ],
   "ERA47": [
    "OKI"
@@ -163,23 +205,41 @@
   "100 dni do matury": [
    "Mata"
   ],
-  "Nowy Kolor": [
-   "Otsochodzi"
-  ],
-  "Aby śmierć miała znaczenie": [
-   "Bedoes 2115"
-  ],
-  "<33": [
-   "Mata"
+  "Pretty Boy": [
+   "White 2115"
   ],
   "2040: SŁAWA": [
    "Mata"
   ],
+  "Nowy Kolor": [
+   "Otsochodzi"
+  ],
+  "Młody Książę": [
+   "White 2115"
+  ],
+  "Aby śmierć miała znaczenie": [
+   "Bedoes 2115"
+  ],
+  "ROCKST4R": [
+   "White 2115"
+  ],
+  "<33": [
+   "Mata"
+  ],
+  "W ZWIĄZKU Z MUZYKĄ": [
+   "Sobel"
+  ],
   "Rewolucja Romantyczna": [
    "Bedoes 2115"
   ],
+  "KONTRAST": [
+   "Sobel"
+  ],
   "Import / Export": [
    "Malik Montana"
+  ],
+  "Rockstar: Do zachodu słońca": [
+   "White 2115"
   ],
   "Haram Masari": [
    "Malik Montana"
@@ -193,11 +253,20 @@
   "Miłość": [
    "Otsochodzi"
   ],
+  "Diamentowy Las": [
+   "White 2115"
+  ],
   "Tijara": [
    "Malik Montana"
   ],
+  "BENTLEY MUSIC MIXTAPE": [
+   "White 2115"
+  ],
   "Squadshits (Bootleg)": [
    "Bedoes 2115"
+  ],
+  "ROCKST4R DELUXE": [
+   "White 2115"
   ],
   "Slam": [
    "Otsochodzi"
@@ -228,6 +297,20 @@
   ]
  },
  "tracks": [
+  {
+   "id": "dz-1516747762",
+   "title": "Cześć, jak się masz?",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "sanah"
+   ],
+   "deezerId": 1516747762,
+   "link": "https://www.deezer.com/track/1516747762",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "pos": 0
+  },
   {
    "id": "dz-3910337931",
    "title": "fantazje",
@@ -307,6 +390,18 @@
    "pos": 0
   },
   {
+   "id": "dz-4457636712",
+   "title": "WSZYSTKO GUCCI",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "deezerId": 4457636712,
+   "link": "https://www.deezer.com/track/4457636712",
+   "pos": 0
+  },
+  {
    "id": "dz-2727885641",
    "title": "„Tak to leciało!”",
    "artist": "Otsochodzi",
@@ -319,6 +414,22 @@
    "albumYear": 2024,
    "deezerId": 2727885641,
    "link": "https://www.deezer.com/track/2727885641",
+   "pos": 1
+  },
+  {
+   "id": "dz-3894247211",
+   "title": "CALIFORNIA LOVE",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "VVSimon",
+    "Palar",
+    "PMBTZ"
+   ],
+   "deezerId": 3894247211,
+   "link": "https://www.deezer.com/track/3894247211",
+   "album": "CALIFORNIA LOVE EP",
+   "albumYear": 2026,
    "pos": 1
   },
   {
@@ -377,6 +488,19 @@
    "pos": 1
   },
   {
+   "id": "dz-3075694041",
+   "title": "Wynalazek Filipa Golarza",
+   "artist": "Kleks",
+   "mains": [
+    "Kleks",
+    "Sobel",
+    "sanah"
+   ],
+   "deezerId": 3075694041,
+   "link": "https://www.deezer.com/track/3075694041",
+   "pos": 1
+  },
+  {
    "id": "dz-2974995431",
    "title": "Chłopaki nie płaczą",
    "artist": "Bedoes 2115",
@@ -389,6 +513,21 @@
    "albumYear": 2018,
    "deezerId": 2974995431,
    "link": "https://www.deezer.com/track/2974995431",
+   "pos": 2
+  },
+  {
+   "id": "dz-3151136611",
+   "title": "KOCHASZ?",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis",
+    "Deemz"
+   ],
+   "deezerId": 3151136611,
+   "link": "https://www.deezer.com/track/3151136611",
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
    "pos": 2
   },
   {
@@ -412,6 +551,18 @@
    ],
    "deezerId": 1802819967,
    "link": "https://www.deezer.com/track/1802819967",
+   "pos": 2
+  },
+  {
+   "id": "dz-4356798492",
+   "title": "TROFEA",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "deezerId": 4356798492,
+   "link": "https://www.deezer.com/track/4356798492",
    "pos": 2
   },
   {
@@ -476,6 +627,23 @@
    "pos": 3
   },
   {
+   "id": "dz-2970193731",
+   "title": "Lawenda",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "White 2115",
+    "Białas",
+    "Kinny Zimmer",
+    "Pedro",
+    "francis",
+    "Bedoes 2115"
+   ],
+   "deezerId": 2970193731,
+   "link": "https://www.deezer.com/track/2970193731",
+   "pos": 3
+  },
+  {
    "id": "dz-2972527501",
    "title": "Papuga",
    "artist": "Mata",
@@ -488,6 +656,14 @@
    "link": "https://www.deezer.com/track/2972527501",
    "album": "Młody Matczak",
    "albumYear": 2021,
+   "pos": 3
+  },
+  {
+   "id": "dz-996069402",
+   "title": "Wygladasz Tak Pięknie",
+   "artist": "Sobel",
+   "deezerId": 996069402,
+   "link": "https://www.deezer.com/track/996069402",
    "pos": 3
   },
   {
@@ -517,6 +693,28 @@
    "albumYear": 2024,
    "deezerId": 2727885721,
    "link": "https://www.deezer.com/track/2727885721",
+   "pos": 4
+  },
+  {
+   "id": "dz-2972348551",
+   "title": "California",
+   "artist": "White 2115",
+   "deezerId": 2972348551,
+   "link": "https://www.deezer.com/track/2972348551",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "pos": 4
+  },
+  {
+   "id": "dz-3298026691",
+   "title": "Dwoje ludzieńków (B. Leśmian)",
+   "artist": "sanah",
+   "mains": [
+    "sanah",
+    "Sobel"
+   ],
+   "deezerId": 3298026691,
+   "link": "https://www.deezer.com/track/3298026691",
    "pos": 4
   },
   {
@@ -593,23 +791,6 @@
    "pos": 5
   },
   {
-   "id": "dz-2970193731",
-   "title": "Lawenda",
-   "artist": "SB Maffija",
-   "mains": [
-    "SB Maffija",
-    "White 2115",
-    "Białas",
-    "Kinny Zimmer",
-    "Pedro",
-    "francis",
-    "Bedoes 2115"
-   ],
-   "deezerId": 2970193731,
-   "link": "https://www.deezer.com/track/2970193731",
-   "pos": 5
-  },
-  {
    "id": "dz-1817971547",
    "title": "Luty",
    "artist": "Otsochodzi",
@@ -630,6 +811,35 @@
    "pos": 5
   },
   {
+   "id": "dz-1039221672",
+   "title": "Testarossa",
+   "artist": "Wiatr",
+   "mains": [
+    "Wiatr",
+    "Sobel",
+    "be vis"
+   ],
+   "deezerId": 1039221672,
+   "link": "https://www.deezer.com/track/1039221672",
+   "pos": 5
+  },
+  {
+   "id": "dz-2975000331",
+   "title": "Wschód (lubię zapierdalać)",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "Kosa",
+    "White 2115"
+   ],
+   "album": "Opowieści z Doliny Smoków",
+   "albumYear": 2019,
+   "deezerId": 2975000331,
+   "link": "https://www.deezer.com/track/2975000331",
+   "pos": 5
+  },
+  {
    "id": "dz-3195683031",
    "title": "300 BANIEK",
    "artist": "Otsochodzi",
@@ -642,6 +852,23 @@
    "link": "https://www.deezer.com/track/3195683031",
    "album": "TTHE GRIND",
    "albumYear": 2025,
+   "pos": 6
+  },
+  {
+   "id": "dz-1839373767",
+   "title": "BEDOESIARA",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "@atutowy",
+    "Abel de Jong"
+   ],
+   "deezerId": 1839373767,
+   "link": "https://www.deezer.com/track/1839373767",
    "pos": 6
   },
   {
@@ -659,6 +886,20 @@
    "pos": 6
   },
   {
+   "id": "dz-1331080372",
+   "title": "Fiołkowe Pole",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "deezerId": 1331080372,
+   "link": "https://www.deezer.com/track/1331080372",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "pos": 6
+  },
+  {
    "id": "dz-2129709377",
    "title": "SIRI",
    "artist": "OKI",
@@ -671,22 +912,6 @@
    "albumYear": 2020,
    "deezerId": 2129709377,
    "link": "https://www.deezer.com/track/2129709377",
-   "pos": 6
-  },
-  {
-   "id": "dz-2975000331",
-   "title": "Wschód (lubię zapierdalać)",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "Kosa",
-    "White 2115"
-   ],
-   "album": "Opowieści z Doliny Smoków",
-   "albumYear": 2019,
-   "deezerId": 2975000331,
-   "link": "https://www.deezer.com/track/2975000331",
    "pos": 6
   },
   {
@@ -728,6 +953,38 @@
    "link": "https://www.deezer.com/track/2816258922",
    "album": "ERA47",
    "albumYear": 2024,
+   "pos": 7
+  },
+  {
+   "id": "dz-3329668141",
+   "title": "CAŁE LATO",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668141,
+   "link": "https://www.deezer.com/track/3329668141",
+   "pos": 7
+  },
+  {
+   "id": "dz-2061566377",
+   "title": "DRESSCODE",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "from": "RODZINNY BIZNES",
+   "feat": [
+    "Taco Hemingway",
+    "prześwit"
+   ],
+   "deezerId": 2061566377,
+   "link": "https://www.deezer.com/track/2061566377",
    "pos": 7
   },
   {
@@ -775,6 +1032,18 @@
    "albumYear": 2014,
    "deezerId": 2970220101,
    "link": "https://www.deezer.com/track/2970220101",
+   "pos": 8
+  },
+  {
+   "id": "dz-3990342761",
+   "title": "Chciałam Ciebie więcej",
+   "artist": "Roxie",
+   "mains": [
+    "Roxie",
+    "White 2115"
+   ],
+   "deezerId": 3990342761,
+   "link": "https://www.deezer.com/track/3990342761",
    "pos": 8
   },
   {
@@ -853,6 +1122,14 @@
    "pos": 9
   },
   {
+   "id": "dz-996069552",
+   "title": "Impreza",
+   "artist": "Sobel",
+   "deezerId": 996069552,
+   "link": "https://www.deezer.com/track/996069552",
+   "pos": 9
+  },
+  {
    "id": "dz-2107341287",
    "title": "Malibu Barbie",
    "artist": "club2020",
@@ -897,6 +1174,30 @@
    "pos": 9
   },
   {
+   "id": "dz-2972349891",
+   "title": "RiRi",
+   "artist": "White 2115",
+   "deezerId": 2972349891,
+   "link": "https://www.deezer.com/track/2972349891",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "pos": 9
+  },
+  {
+   "id": "dz-4244989771",
+   "title": "1 na 1 000 000",
+   "artist": "Mata",
+   "mains": [
+    "Mata",
+    "White 2115"
+   ],
+   "deezerId": 4244989771,
+   "link": "https://www.deezer.com/track/4244989771",
+   "album": "2040: SŁAWA",
+   "albumYear": 2026,
+   "pos": 10
+  },
+  {
    "id": "dz-4204351762",
    "title": "10/10",
    "artist": "Malik Montana",
@@ -909,20 +1210,17 @@
    "pos": 10
   },
   {
-   "id": "dz-1839373767",
-   "title": "BEDOESIARA",
-   "artist": "2115",
+   "id": "dz-1287595412",
+   "title": "Bandyta",
+   "artist": "Sobel",
    "mains": [
-    "2115",
-    "Bedoes 2115",
-    "White 2115"
+    "Sobel",
+    "PSR"
    ],
-   "feat": [
-    "@atutowy",
-    "Abel de Jong"
-   ],
-   "deezerId": 1839373767,
-   "link": "https://www.deezer.com/track/1839373767",
+   "deezerId": 1287595412,
+   "link": "https://www.deezer.com/track/1287595412",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
    "pos": 10
   },
   {
@@ -970,24 +1268,6 @@
    "deezerId": 2974996021,
    "link": "https://www.deezer.com/track/2974996021",
    "pos": 10
-  },
-  {
-   "id": "dz-2061566377",
-   "title": "DRESSCODE",
-   "artist": "2115",
-   "mains": [
-    "2115",
-    "Bedoes 2115",
-    "White 2115"
-   ],
-   "from": "RODZINNY BIZNES",
-   "feat": [
-    "Taco Hemingway",
-    "prześwit"
-   ],
-   "deezerId": 2061566377,
-   "link": "https://www.deezer.com/track/2061566377",
-   "pos": 11
   },
   {
    "id": "dz-3617141012",
@@ -1041,6 +1321,31 @@
    "pos": 11
   },
   {
+   "id": "dz-1844413697",
+   "title": "TURYSTA",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "Blacha 2115",
+    "White 2115",
+    "Flexxy 2115"
+   ],
+   "feat": [
+    "Kuqe 2115"
+   ],
+   "deezerId": 1844413697,
+   "link": "https://www.deezer.com/track/1844413697",
+   "pos": 11
+  },
+  {
+   "id": "dz-3733543822",
+   "title": "ZA KOGO MNIE MASZ?",
+   "artist": "Sobel",
+   "deezerId": 3733543822,
+   "link": "https://www.deezer.com/track/3733543822",
+   "pos": 11
+  },
+  {
    "id": "dz-1777271857",
    "title": "ADHD",
    "artist": "OKI",
@@ -1071,6 +1376,30 @@
    ],
    "deezerId": 2534117421,
    "link": "https://www.deezer.com/track/2534117421",
+   "pos": 12
+  },
+  {
+   "id": "dz-2972350411",
+   "title": "Mogę Dziś Umierać",
+   "artist": "White 2115",
+   "deezerId": 2972350411,
+   "link": "https://www.deezer.com/track/2972350411",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "pos": 12
+  },
+  {
+   "id": "dz-3441762161",
+   "title": "NORADRENALINA",
+   "artist": "Quebonafide",
+   "mains": [
+    "Quebonafide",
+    "Sobel",
+    "DUIT"
+   ],
+   "from": "PÓŁNOC / POŁUDNIE",
+   "deezerId": 3441762161,
+   "link": "https://www.deezer.com/track/3441762161",
    "pos": 12
   },
   {
@@ -1147,6 +1476,36 @@
    "pos": 13
   },
   {
+   "id": "dz-2972342901",
+   "title": "Czarna Perła",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Szpaku",
+    "Białas",
+    "Fukaj",
+    "White 2115",
+    "27.Fuckdemons",
+    "Chivas",
+    "Kubi Producent"
+   ],
+   "deezerId": 2972342901,
+   "link": "https://www.deezer.com/track/2972342901",
+   "pos": 13
+  },
+  {
+   "id": "dz-1447181382",
+   "title": "Drobna zabawa",
+   "artist": "Magiera",
+   "mains": [
+    "Magiera",
+    "Sobel"
+   ],
+   "deezerId": 1447181382,
+   "link": "https://www.deezer.com/track/1447181382",
+   "pos": 13
+  },
+  {
    "id": "dz-4285581322",
    "title": "juttro zaczyna się tu sezon",
    "artist": "Otsochodzi",
@@ -1174,6 +1533,22 @@
    "album": "100 dni do matury",
    "albumYear": 2020,
    "pos": 13
+  },
+  {
+   "id": "dz-2872879512",
+   "title": "1 na 100",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Mata",
+    "Pedro",
+    "Brojustchill"
+   ],
+   "deezerId": 2872879512,
+   "link": "https://www.deezer.com/track/2872879512",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "pos": 14
   },
   {
    "id": "dz-1496304532",
@@ -1207,6 +1582,20 @@
    ],
    "deezerId": 4285581382,
    "link": "https://www.deezer.com/track/4285581382",
+   "pos": 14
+  },
+  {
+   "id": "dz-1185722422",
+   "title": "Kinol",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "deezerId": 1185722422,
+   "link": "https://www.deezer.com/track/1185722422",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
    "pos": 14
   },
   {
@@ -1304,18 +1693,39 @@
    "pos": 15
   },
   {
-   "id": "dz-4244989771",
-   "title": "1 na 1 000 000",
-   "artist": "Mata",
+   "id": "dz-2471278241",
+   "title": "SEXTAPE",
+   "artist": "Sobel",
    "mains": [
-    "Mata",
-    "White 2115"
+    "Sobel",
+    "OKI",
+    "Deemz"
    ],
-   "deezerId": 4244989771,
-   "link": "https://www.deezer.com/track/4244989771",
-   "album": "2040: SŁAWA",
+   "feat": [
+    "Magiera",
+    "PSR"
+   ],
+   "deezerId": 2471278241,
+   "link": "https://www.deezer.com/track/2471278241",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "pos": 15
+  },
+  {
+   "id": "dz-3915738351",
+   "title": "TO COŚ",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "VVSimon",
+    "Mercury"
+   ],
+   "album": "CALIFORNIA LOVE EP",
    "albumYear": 2026,
-   "pos": 16
+   "deezerId": 3915738351,
+   "link": "https://www.deezer.com/track/3915738351",
+   "pos": 15
   },
   {
    "id": "dz-2409621075",
@@ -1343,6 +1753,33 @@
    "albumYear": 2021,
    "deezerId": 2974997371,
    "link": "https://www.deezer.com/track/2974997371",
+   "pos": 16
+  },
+  {
+   "id": "dz-1187622972",
+   "title": "Mam Na Twarzy Krew I Tym Razem Nie Jest Sztuczna",
+   "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "White 2115"
+   ],
+   "deezerId": 1187622972,
+   "link": "https://www.deezer.com/track/1187622972",
+   "pos": 16
+  },
+  {
+   "id": "dz-1331784062",
+   "title": "Restart",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Gedz",
+    "Deemz"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331784062,
+   "link": "https://www.deezer.com/track/1331784062",
    "pos": 16
   },
   {
@@ -1449,22 +1886,31 @@
    "pos": 17
   },
   {
-   "id": "dz-1357440292",
-   "title": "Amerykańskie Teledyski",
+   "id": "dz-4144046442",
+   "title": "RED FLAG",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "deezerId": 4144046442,
+   "link": "https://www.deezer.com/track/4144046442",
+   "pos": 17
+  },
+  {
+   "id": "dz-3207118181",
+   "title": "szary blok",
    "artist": "OKI",
    "mains": [
     "OKI",
-    "Young Igi",
-    "Otsochodzi"
+    "Sobel",
+    "bvdy47"
    ],
-   "feat": [
-    "Kubi Producent"
-   ],
-   "deezerId": 1357440292,
-   "link": "https://www.deezer.com/track/1357440292",
-   "album": "OIO",
-   "albumYear": 2021,
-   "pos": 18
+   "deezerId": 3207118181,
+   "link": "https://www.deezer.com/track/3207118181",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "pos": 17
   },
   {
    "id": "dz-2972349901",
@@ -1488,6 +1934,55 @@
    "albumYear": 2017,
    "deezerId": 2974980081,
    "link": "https://www.deezer.com/track/2974980081",
+   "pos": 18
+  },
+  {
+   "id": "dz-2652422172",
+   "title": "New York Freestyle",
+   "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "Kusha"
+   ],
+   "feat": [
+    "Suwal"
+   ],
+   "deezerId": 2652422172,
+   "link": "https://www.deezer.com/track/2652422172",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "pos": 18
+  },
+  {
+   "id": "dz-2974995801",
+   "title": "Nowi kumple",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Bedoes 2115",
+    "Kuqe 2115"
+   ],
+   "from": "Rockstar",
+   "deezerId": 2974995801,
+   "link": "https://www.deezer.com/track/2974995801",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "pos": 18
+  },
+  {
+   "id": "dz-3329668171",
+   "title": "POTWÓR",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW",
+    "francis"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668171,
+   "link": "https://www.deezer.com/track/3329668171",
    "pos": 18
   },
   {
@@ -1518,6 +2013,24 @@
    "deezerId": 4039877411,
    "link": "https://www.deezer.com/track/4039877411",
    "pos": 18
+  },
+  {
+   "id": "dz-1357440292",
+   "title": "Amerykańskie Teledyski",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Kubi Producent"
+   ],
+   "deezerId": 1357440292,
+   "link": "https://www.deezer.com/track/1357440292",
+   "album": "OIO",
+   "albumYear": 2021,
+   "pos": 19
   },
   {
    "id": "dz-4075159181",
@@ -1563,6 +2076,20 @@
    "pos": 19
   },
   {
+   "id": "dz-945952202",
+   "title": "Każdego Dnia",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "deezerId": 945952202,
+   "link": "https://www.deezer.com/track/945952202",
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "pos": 19
+  },
+  {
    "id": "dz-2970208241",
    "title": "MC",
    "artist": "Mata",
@@ -1573,21 +2100,19 @@
    "pos": 19
   },
   {
-   "id": "dz-2652422172",
-   "title": "New York Freestyle",
-   "artist": "Otsochodzi",
+   "id": "dz-739098982",
+   "title": "Small Town Boy",
+   "artist": "Żabson",
    "mains": [
-    "Otsochodzi",
-    "lohleq",
-    "Kusha"
+    "Żabson",
+    "Beteo",
+    "White 2115"
    ],
    "feat": [
-    "Suwal"
+    "Deemz"
    ],
-   "deezerId": 2652422172,
-   "link": "https://www.deezer.com/track/2652422172",
-   "album": "TTHE GRIND",
-   "albumYear": 2024,
+   "deezerId": 739098982,
+   "link": "https://www.deezer.com/track/739098982",
    "pos": 19
   },
   {
@@ -1603,6 +2128,21 @@
    "link": "https://www.deezer.com/track/2972527511",
    "album": "Opowieści z Doliny Smoków",
    "albumYear": 2019,
+   "pos": 20
+  },
+  {
+   "id": "dz-2764908581",
+   "title": "ILE LAT?",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Sobel",
+    "@atutowy"
+   ],
+   "deezerId": 2764908581,
+   "link": "https://www.deezer.com/track/2764908581",
+   "album": "ERA47",
+   "albumYear": 2024,
    "pos": 20
   },
   {
@@ -1631,6 +2171,16 @@
    ],
    "deezerId": 3979072161,
    "link": "https://www.deezer.com/track/3979072161",
+   "pos": 20
+  },
+  {
+   "id": "dz-3902551331",
+   "title": "WIECZÓR KAWALERSKI",
+   "artist": "White 2115",
+   "deezerId": 3902551331,
+   "link": "https://www.deezer.com/track/3902551331",
+   "album": "CALIFORNIA LOVE EP",
+   "albumYear": 2026,
    "pos": 20
   },
   {
@@ -1680,6 +2230,37 @@
    ],
    "deezerId": 4091932381,
    "link": "https://www.deezer.com/track/4091932381",
+   "pos": 21
+  },
+  {
+   "id": "dz-1952407217",
+   "title": "NA KRAŃCU ŚWIATA",
+   "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "Kuqe 2115",
+    "@atutowy"
+   ],
+   "deezerId": 1952407217,
+   "link": "https://www.deezer.com/track/1952407217",
+   "pos": 21
+  },
+  {
+   "id": "dz-2949455961",
+   "title": "ONE TYLKO KŁAMIĄ",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455961,
+   "link": "https://www.deezer.com/track/2949455961",
    "pos": 21
   },
   {
@@ -1749,6 +2330,34 @@
    "albumYear": 2025,
    "deezerId": 3532262331,
    "link": "https://www.deezer.com/track/3532262331",
+   "pos": 22
+  },
+  {
+   "id": "dz-3329668151",
+   "title": "JAKBY JUTRA MIAŁO NIE BYĆ",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668151,
+   "link": "https://www.deezer.com/track/3329668151",
+   "pos": 22
+  },
+  {
+   "id": "dz-3173774831",
+   "title": "Lady Gaga (zejdź w dół)",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "1olliee"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774831,
+   "link": "https://www.deezer.com/track/3173774831",
    "pos": 22
   },
   {
@@ -1848,6 +2457,48 @@
    "pos": 23
   },
   {
+   "id": "dz-1331784052",
+   "title": "Pobudka",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "OKI",
+    "PSR"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331784052,
+   "link": "https://www.deezer.com/track/1331784052",
+   "pos": 23
+  },
+  {
+   "id": "dz-2974995741",
+   "title": "Rockstar",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995741,
+   "link": "https://www.deezer.com/track/2974995741",
+   "pos": 23
+  },
+  {
+   "id": "dz-2972343261",
+   "title": "A nie pamiętasz jak?",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata",
+    "Bedoes 2115",
+    "White 2115",
+    "Solar",
+    "Janusz Walczuk",
+    "Adi Nowak"
+   ],
+   "deezerId": 2972343261,
+   "link": "https://www.deezer.com/track/2972343261",
+   "pos": 24
+  },
+  {
    "id": "dz-4333885332",
    "title": "CYRK",
    "artist": "bambi",
@@ -1874,28 +2525,25 @@
    "pos": 24
   },
   {
+   "id": "dz-1509140102",
+   "title": "Patologiczny Zew",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "deezerId": 1509140102,
+   "link": "https://www.deezer.com/track/1509140102",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "pos": 24
+  },
+  {
    "id": "dz-3691695462",
    "title": "Plain Jane",
    "artist": "Malik Montana",
    "deezerId": 3691695462,
    "link": "https://www.deezer.com/track/3691695462",
-   "pos": 24
-  },
-  {
-   "id": "dz-2471278241",
-   "title": "SEXTAPE",
-   "artist": "Sobel",
-   "mains": [
-    "Sobel",
-    "OKI",
-    "Deemz"
-   ],
-   "feat": [
-    "Magiera",
-    "PSR"
-   ],
-   "deezerId": 2471278241,
-   "link": "https://www.deezer.com/track/2471278241",
    "pos": 24
   },
   {
@@ -1912,6 +2560,20 @@
    "album": "TTHE GRIND",
    "albumYear": 2025,
    "pos": 24
+  },
+  {
+   "id": "dz-2974996291",
+   "title": "Afterparty",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "@atutowy"
+   ],
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996291,
+   "link": "https://www.deezer.com/track/2974996291",
+   "pos": 25
   },
   {
    "id": "dz-1906465007",
@@ -1954,6 +2616,20 @@
    ],
    "deezerId": 2406040855,
    "link": "https://www.deezer.com/track/2406040855",
+   "pos": 25
+  },
+  {
+   "id": "dz-998708242",
+   "title": "Porysowany",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Frosti Rege"
+   ],
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "deezerId": 998708242,
+   "link": "https://www.deezer.com/track/998708242",
    "pos": 25
   },
   {
@@ -2009,6 +2685,21 @@
    "pos": 26
   },
   {
+   "id": "dz-3328074361",
+   "title": "CHA CHA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW",
+    "francis"
+   ],
+   "deezerId": 3328074361,
+   "link": "https://www.deezer.com/track/3328074361",
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "pos": 26
+  },
+  {
    "id": "dz-2727885731",
    "title": "Czarne Chmury",
    "artist": "Otsochodzi",
@@ -2024,17 +2715,20 @@
    "pos": 26
   },
   {
-   "id": "dz-2974995801",
-   "title": "Nowi kumple",
-   "artist": "White 2115",
+   "id": "dz-1839371167",
+   "title": "WIĘCEJ DYMU",
+   "artist": "2115",
    "mains": [
-    "White 2115",
+    "2115",
     "Bedoes 2115",
-    "Kuqe 2115"
+    "White 2115"
    ],
-   "from": "Rockstar",
-   "deezerId": 2974995801,
-   "link": "https://www.deezer.com/track/2974995801",
+   "feat": [
+    "Kuqe 2115",
+    "Flexxy 2115"
+   ],
+   "deezerId": 1839371167,
+   "link": "https://www.deezer.com/track/1839371167",
    "pos": 26
   },
   {
@@ -2050,6 +2744,31 @@
    "album": "ERA47",
    "albumYear": 2024,
    "pos": 26
+  },
+  {
+   "id": "dz-2972527541",
+   "title": "Hotel Maffija 3",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Kinny Zimmer",
+    "White 2115",
+    "Solar",
+    "Tomb",
+    "Janusz Walczuk",
+    "Lanek",
+    "Jacuś",
+    "Bryan",
+    "Fukaj",
+    "Szaran",
+    "Beteo",
+    "Białas",
+    "SHDØW",
+    "Tony2000"
+   ],
+   "deezerId": 2972527541,
+   "link": "https://www.deezer.com/track/2972527541",
+   "pos": 27
   },
   {
    "id": "dz-4469568252",
@@ -2081,18 +2800,13 @@
    "pos": 27
   },
   {
-   "id": "dz-3207118181",
-   "title": "szary blok",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Sobel",
-    "bvdy47"
-   ],
-   "deezerId": 3207118181,
-   "link": "https://www.deezer.com/track/3207118181",
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
+   "id": "dz-909006802",
+   "title": "Tajne Info",
+   "artist": "Sobel",
+   "deezerId": 909006802,
+   "link": "https://www.deezer.com/track/909006802",
+   "album": "KONTRAST",
+   "albumYear": 2020,
    "pos": 27
   },
   {
@@ -2108,6 +2822,24 @@
    "album": "Rewolucja Romantyczna",
    "albumYear": 2021,
    "pos": 27
+  },
+  {
+   "id": "dz-998708312",
+   "title": "Daj Mi Znać",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Czarny HIFI"
+   ],
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "feat": [
+    "Michał Szczygieł",
+    "Piotrek Lewandowski"
+   ],
+   "deezerId": 998708312,
+   "link": "https://www.deezer.com/track/998708312",
+   "pos": 28
   },
   {
    "id": "dz-1116642532",
@@ -2138,6 +2870,38 @@
    "pos": 28
   },
   {
+   "id": "dz-2146374257",
+   "title": "No weź",
+   "artist": "club2020",
+   "mains": [
+    "club2020",
+    "OKI",
+    "Young Igi"
+   ],
+   "feat": [
+    "Young Leosia",
+    "Taco Hemingway",
+    "PSR"
+   ],
+   "deezerId": 2146374257,
+   "link": "https://www.deezer.com/track/2146374257",
+   "pos": 28
+  },
+  {
+   "id": "dz-2975000571",
+   "title": "Oh oh (lalala)",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Mata"
+   ],
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000571,
+   "link": "https://www.deezer.com/track/2975000571",
+   "pos": 28
+  },
+  {
    "id": "dz-1359123772",
    "title": "Potłuczone Szkła",
    "artist": "OKI",
@@ -2156,34 +2920,6 @@
    "pos": 28
   },
   {
-   "id": "dz-2827331952",
-   "title": "ŻYCIE TO ZA MAŁO",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "@atutowy"
-   ],
-   "album": "ERA47",
-   "albumYear": 2024,
-   "deezerId": 2827331952,
-   "link": "https://www.deezer.com/track/2827331952",
-   "pos": 28
-  },
-  {
-   "id": "dz-2872879512",
-   "title": "1 na 100",
-   "artist": "White 2115",
-   "mains": [
-    "White 2115",
-    "Mata",
-    "Pedro",
-    "Brojustchill"
-   ],
-   "deezerId": 2872879512,
-   "link": "https://www.deezer.com/track/2872879512",
-   "pos": 29
-  },
-  {
    "id": "dz-1116642152",
    "title": "Do rana",
    "artist": "Malik Montana",
@@ -2191,6 +2927,21 @@
    "albumYear": 2020,
    "deezerId": 1116642152,
    "link": "https://www.deezer.com/track/1116642152",
+   "pos": 29
+  },
+  {
+   "id": "dz-2972527391",
+   "title": "La La La (Oh Oh)",
+   "artist": "Mata",
+   "mains": [
+    "Mata",
+    "White 2115",
+    "Maurycy Żółtański"
+   ],
+   "deezerId": 2972527391,
+   "link": "https://www.deezer.com/track/2972527391",
+   "album": "Młody Matczak",
+   "albumYear": 2021,
    "pos": 29
   },
   {
@@ -2208,16 +2959,16 @@
    "pos": 29
   },
   {
-   "id": "dz-2789559722",
-   "title": "NA ZAWSZE MAŁOLAT",
-   "artist": "OKI",
+   "id": "dz-2897948011",
+   "title": "MAMA POWTARZAŁA",
+   "artist": "Sobel",
    "mains": [
-    "OKI",
-    "@atutowy"
+    "Sobel",
+    "Deemz"
    ],
-   "deezerId": 2789559722,
-   "link": "https://www.deezer.com/track/2789559722",
-   "album": "ERA47",
+   "deezerId": 2897948011,
+   "link": "https://www.deezer.com/track/2897948011",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
    "albumYear": 2024,
    "pos": 29
   },
@@ -2233,6 +2984,20 @@
    "link": "https://www.deezer.com/track/1762670247",
    "album": "Tarcho Terror",
    "albumYear": 2022,
+   "pos": 29
+  },
+  {
+   "id": "dz-2827331952",
+   "title": "ŻYCIE TO ZA MAŁO",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
+   "album": "ERA47",
+   "albumYear": 2024,
+   "deezerId": 2827331952,
+   "link": "https://www.deezer.com/track/2827331952",
    "pos": 29
   },
   {
@@ -2258,20 +3023,39 @@
    "pos": 30
   },
   {
-   "id": "dz-1952407217",
-   "title": "NA KRAŃCU ŚWIATA",
-   "artist": "2115",
+   "id": "dz-2972358181",
+   "title": "Morgan",
+   "artist": "White 2115",
+   "deezerId": 2972358181,
+   "link": "https://www.deezer.com/track/2972358181",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "pos": 30
+  },
+  {
+   "id": "dz-2789559722",
+   "title": "NA ZAWSZE MAŁOLAT",
+   "artist": "OKI",
    "mains": [
-    "2115",
-    "Bedoes 2115",
-    "White 2115"
-   ],
-   "feat": [
-    "Kuqe 2115",
+    "OKI",
     "@atutowy"
    ],
-   "deezerId": 1952407217,
-   "link": "https://www.deezer.com/track/1952407217",
+   "deezerId": 2789559722,
+   "link": "https://www.deezer.com/track/2789559722",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "pos": 30
+  },
+  {
+   "id": "dz-4170488202",
+   "title": "NIEKOŃCZĄCY ZŁY SEN",
+   "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "Sobel"
+   ],
+   "deezerId": 4170488202,
+   "link": "https://www.deezer.com/track/4170488202",
    "pos": 30
   },
   {
@@ -2285,6 +3069,16 @@
    "pos": 30
   },
   {
+   "id": "dz-2972348341",
+   "title": "18",
+   "artist": "White 2115",
+   "deezerId": 2972348341,
+   "link": "https://www.deezer.com/track/2972348341",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "pos": 31
+  },
+  {
    "id": "dz-2970206641",
    "title": "2 IZOTEKI",
    "artist": "Mata",
@@ -2292,21 +3086,6 @@
    "link": "https://www.deezer.com/track/2970206641",
    "album": "#MATA2040",
    "albumYear": 2026,
-   "pos": 31
-  },
-  {
-   "id": "dz-4075159131",
-   "title": "bluza taty",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Dawid Podsiadlo",
-    "bvdy47"
-   ],
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
-   "deezerId": 4075159131,
-   "link": "https://www.deezer.com/track/4075159131",
    "pos": 31
   },
   {
@@ -2348,6 +3127,20 @@
    "pos": 31
   },
   {
+   "id": "dz-2949455901",
+   "title": "WŁASNY FILM",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455901,
+   "link": "https://www.deezer.com/track/2949455901",
+   "pos": 31
+  },
+  {
    "id": "dz-2972354721",
    "title": "05:05",
    "artist": "Bedoes 2115",
@@ -2359,6 +3152,26 @@
    "link": "https://www.deezer.com/track/2972354721",
    "album": "Kwiat polskiej mlodzieży",
    "albumYear": 2018,
+   "pos": 32
+  },
+  {
+   "id": "dz-2972348371",
+   "title": "3 w nocy w Międzyzdrojach",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata",
+    "White 2115",
+    "Wyguś",
+    "WOLA",
+    "slowez",
+    "Mario",
+    "Pedro",
+    "wxrrior",
+    "SHDØW"
+   ],
+   "deezerId": 2972348371,
+   "link": "https://www.deezer.com/track/2972348371",
    "pos": 32
   },
   {
@@ -2374,6 +3187,34 @@
    "pos": 32
   },
   {
+   "id": "dz-4075159131",
+   "title": "bluza taty",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Dawid Podsiadlo",
+    "bvdy47"
+   ],
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "deezerId": 4075159131,
+   "link": "https://www.deezer.com/track/4075159131",
+   "pos": 32
+  },
+  {
+   "id": "dz-1100765022",
+   "title": "Fiesta",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Smolasty",
+    "Sobel"
+   ],
+   "deezerId": 1100765022,
+   "link": "https://www.deezer.com/track/1100765022",
+   "pos": 32
+  },
+  {
    "id": "dz-4020059301",
    "title": "hiszpańska inkwizycja",
    "artist": "Mata",
@@ -2381,21 +3222,6 @@
    "albumYear": 2026,
    "deezerId": 4020059301,
    "link": "https://www.deezer.com/track/4020059301",
-   "pos": 32
-  },
-  {
-   "id": "dz-2764908581",
-   "title": "ILE LAT?",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Sobel",
-    "@atutowy"
-   ],
-   "deezerId": 2764908581,
-   "link": "https://www.deezer.com/track/2764908581",
-   "album": "ERA47",
-   "albumYear": 2024,
    "pos": 32
   },
   {
@@ -2407,36 +3233,6 @@
    "album": "Miłość",
    "albumYear": 2019,
    "pos": 32
-  },
-  {
-   "id": "dz-2135849747",
-   "title": "CYPHER2022",
-   "artist": "club2020",
-   "mains": [
-    "club2020",
-    "Taco Hemingway",
-    "OKI"
-   ],
-   "feat": [
-    "Otsochodzi",
-    "Young Igi",
-    "Łajzol",
-    "GRUBY MIELZKY",
-    "HAŁASTRA",
-    "Kukon",
-    "Dwa Sławy",
-    "Young Leosia",
-    "Catchup",
-    "Margaret",
-    "schafter",
-    "DZIARMA",
-    "Szczyl",
-    "Miły ATZ",
-    "@atutowy"
-   ],
-   "deezerId": 2135849747,
-   "link": "https://www.deezer.com/track/2135849747",
-   "pos": 33
   },
   {
    "id": "dz-2870445302",
@@ -2476,6 +3272,20 @@
    "pos": 33
   },
   {
+   "id": "dz-2688173192",
+   "title": "NIECH BOLI",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "deezerId": 2688173192,
+   "link": "https://www.deezer.com/track/2688173192",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "pos": 33
+  },
+  {
    "id": "dz-1271520722",
    "title": "WMTB",
    "artist": "OKI",
@@ -2491,6 +3301,22 @@
    "link": "https://www.deezer.com/track/1271520722",
    "album": "OIO",
    "albumYear": 2021,
+   "pos": 33
+  },
+  {
+   "id": "dz-2930672581",
+   "title": "Za tych co nie mogą",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee",
+    "Mercury"
+   ],
+   "deezerId": 2930672581,
+   "link": "https://www.deezer.com/track/2930672581",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
    "pos": 33
   },
   {
@@ -2536,17 +3362,49 @@
    "pos": 34
   },
   {
-   "id": "dz-2827332032",
-   "title": "QUAD STUDIO FREESTYLE",
-   "artist": "OKI",
+   "id": "dz-1823321257",
+   "title": "BRUCE",
+   "artist": "2115",
    "mains": [
-    "OKI",
-    "bvdy47"
+    "2115",
+    "White 2115",
+    "Kuqe 2115"
    ],
-   "album": "ERA47",
-   "albumYear": 2024,
-   "deezerId": 2827332032,
-   "link": "https://www.deezer.com/track/2827332032",
+   "feat": [
+    "Flexxy 2115"
+   ],
+   "deezerId": 1823321257,
+   "link": "https://www.deezer.com/track/1823321257",
+   "pos": 34
+  },
+  {
+   "id": "dz-2135849747",
+   "title": "CYPHER2022",
+   "artist": "club2020",
+   "mains": [
+    "club2020",
+    "Taco Hemingway",
+    "OKI"
+   ],
+   "feat": [
+    "Otsochodzi",
+    "Young Igi",
+    "Łajzol",
+    "GRUBY MIELZKY",
+    "HAŁASTRA",
+    "Kukon",
+    "Dwa Sławy",
+    "Young Leosia",
+    "Catchup",
+    "Margaret",
+    "schafter",
+    "DZIARMA",
+    "Szczyl",
+    "Miły ATZ",
+    "@atutowy"
+   ],
+   "deezerId": 2135849747,
+   "link": "https://www.deezer.com/track/2135849747",
    "pos": 34
   },
   {
@@ -2565,18 +3423,31 @@
    "pos": 34
   },
   {
-   "id": "dz-2827331902",
-   "title": "CERTIFIED LOVER",
-   "artist": "OKI",
+   "id": "dz-3268157061",
+   "title": "Z TYŁU GŁOWY",
+   "artist": "Sobel",
    "mains": [
-    "OKI",
-    "Bedoes 2115",
-    "@atutowy"
+    "Sobel",
+    "francis"
    ],
-   "album": "ERA47",
-   "albumYear": 2024,
-   "deezerId": 2827331902,
-   "link": "https://www.deezer.com/track/2827331902",
+   "deezerId": 3268157061,
+   "link": "https://www.deezer.com/track/3268157061",
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "pos": 34
+  },
+  {
+   "id": "dz-3329668111",
+   "title": "CAŁA CHATA GOŚCI",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668111,
+   "link": "https://www.deezer.com/track/3329668111",
    "pos": 35
   },
   {
@@ -2617,6 +3488,30 @@
    "pos": 35
   },
   {
+   "id": "dz-2972348411",
+   "title": "Noc",
+   "artist": "White 2115",
+   "deezerId": 2972348411,
+   "link": "https://www.deezer.com/track/2972348411",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "pos": 35
+  },
+  {
+   "id": "dz-2827332032",
+   "title": "QUAD STUDIO FREESTYLE",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "bvdy47"
+   ],
+   "album": "ERA47",
+   "albumYear": 2024,
+   "deezerId": 2827332032,
+   "link": "https://www.deezer.com/track/2827332032",
+   "pos": 35
+  },
+  {
    "id": "dz-2621925192",
    "title": "RAP",
    "artist": "Otsochodzi",
@@ -2631,15 +3526,30 @@
    "pos": 35
   },
   {
-   "id": "dz-3310952801",
-   "title": "BRAND NEW SQ8",
+   "id": "dz-4226879732",
+   "title": "1DAY IN PL",
+   "artist": "francis",
+   "mains": [
+    "francis",
+    "Sobel"
+   ],
+   "deezerId": 4226879732,
+   "link": "https://www.deezer.com/track/4226879732",
+   "pos": 36
+  },
+  {
+   "id": "dz-2827331902",
+   "title": "CERTIFIED LOVER",
    "artist": "OKI",
    "mains": [
     "OKI",
-    "bvdy47"
+    "Bedoes 2115",
+    "@atutowy"
    ],
-   "deezerId": 3310952801,
-   "link": "https://www.deezer.com/track/3310952801",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "deezerId": 2827331902,
+   "link": "https://www.deezer.com/track/2827331902",
    "pos": 36
   },
   {
@@ -2676,6 +3586,21 @@
    "pos": 36
   },
   {
+   "id": "dz-3308727241",
+   "title": "NIE BĘDĘ ZA NIC PRZEPRASZAĆ",
+   "artist": "slowez",
+   "mains": [
+    "slowez",
+    "White 2115",
+    "Palar",
+    "1olliee",
+    "Cavz"
+   ],
+   "deezerId": 3308727241,
+   "link": "https://www.deezer.com/track/3308727241",
+   "pos": 36
+  },
+  {
    "id": "dz-3364937631",
    "title": "To tylko wiosna",
    "artist": "Mata",
@@ -2708,16 +3633,25 @@
    "pos": 36
   },
   {
-   "id": "dz-3401685571",
-   "title": "1DAY IN LA",
-   "artist": "francis",
+   "id": "dz-3310952801",
+   "title": "BRAND NEW SQ8",
+   "artist": "OKI",
    "mains": [
-    "francis",
-    "bambi",
-    "OKI"
+    "OKI",
+    "bvdy47"
    ],
-   "deezerId": 3401685571,
-   "link": "https://www.deezer.com/track/3401685571",
+   "deezerId": 3310952801,
+   "link": "https://www.deezer.com/track/3310952801",
+   "pos": 37
+  },
+  {
+   "id": "dz-2972342871",
+   "title": "Broly",
+   "artist": "White 2115",
+   "deezerId": 2972342871,
+   "link": "https://www.deezer.com/track/2972342871",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
    "pos": 37
   },
   {
@@ -2745,6 +3679,21 @@
    "pos": 37
   },
   {
+   "id": "dz-3329668091",
+   "title": "PAMIĘTAM JAK",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW",
+    "francis"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668091,
+   "link": "https://www.deezer.com/track/3329668091",
+   "pos": 37
+  },
+  {
    "id": "dz-4167806612",
    "title": "Piękny sen",
    "artist": "Malik Montana",
@@ -2767,20 +3716,34 @@
    "pos": 37
   },
   {
-   "id": "dz-2972343261",
-   "title": "A nie pamiętasz jak?",
-   "artist": "SB Maffija",
+   "id": "dz-3401685571",
+   "title": "1DAY IN LA",
+   "artist": "francis",
    "mains": [
-    "SB Maffija",
-    "Mata",
-    "Bedoes 2115",
-    "White 2115",
-    "Solar",
-    "Janusz Walczuk",
-    "Adi Nowak"
+    "francis",
+    "bambi",
+    "OKI"
    ],
-   "deezerId": 2972343261,
-   "link": "https://www.deezer.com/track/2972343261",
+   "deezerId": 3401685571,
+   "link": "https://www.deezer.com/track/3401685571",
+   "pos": 38
+  },
+  {
+   "id": "dz-1777614147",
+   "title": "Dzielny Pacjent",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Sobel",
+    "Young Igi"
+   ],
+   "feat": [
+    "Sekko"
+   ],
+   "deezerId": 1777614147,
+   "link": "https://www.deezer.com/track/1777614147",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
    "pos": 38
   },
   {
@@ -2830,17 +3793,17 @@
    "pos": 38
   },
   {
-   "id": "dz-4075159111",
-   "title": "w razie w pt.2",
-   "artist": "OKI",
+   "id": "dz-2974995251",
+   "title": "Święto ogródka",
+   "artist": "Białas",
    "mains": [
-    "OKI",
-    "@atutowy"
+    "Białas",
+    "White 2115"
    ],
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
-   "deezerId": 4075159111,
-   "link": "https://www.deezer.com/track/4075159111",
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995251,
+   "link": "https://www.deezer.com/track/2974995251",
    "pos": 38
   },
   {
@@ -2876,18 +3839,13 @@
    "pos": 39
   },
   {
-   "id": "dz-3931899601",
-   "title": "my love",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Machine Gun Kelly",
-    "@atutowy"
-   ],
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
-   "deezerId": 3931899601,
-   "link": "https://www.deezer.com/track/3931899601",
+   "id": "dz-2975000591",
+   "title": "Jesteśmy tu",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000591,
+   "link": "https://www.deezer.com/track/2975000591",
    "pos": 39
   },
   {
@@ -2905,13 +3863,70 @@
    "pos": 39
   },
   {
-   "id": "dz-3931899631",
-   "title": "ile byś dał?",
+   "id": "dz-1263655932",
+   "title": "To Ja",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "deezerId": 1263655932,
+   "link": "https://www.deezer.com/track/1263655932",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "pos": 39
+  },
+  {
+   "id": "dz-4075159111",
+   "title": "w razie w pt.2",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
    "album": "REKLAMACJA'47",
    "albumYear": 2026,
-   "deezerId": 3931899631,
-   "link": "https://www.deezer.com/track/3931899631",
+   "deezerId": 4075159111,
+   "link": "https://www.deezer.com/track/4075159111",
+   "pos": 39
+  },
+  {
+   "id": "dz-2972343231",
+   "title": "Do zachodu słońca",
+   "artist": "White 2115",
+   "deezerId": 2972343231,
+   "link": "https://www.deezer.com/track/2972343231",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "pos": 40
+  },
+  {
+   "id": "dz-2949455981",
+   "title": "LISTY DO M",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455981,
+   "link": "https://www.deezer.com/track/2949455981",
+   "pos": 40
+  },
+  {
+   "id": "dz-3931899601",
+   "title": "my love",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Machine Gun Kelly",
+    "@atutowy"
+   ],
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "deezerId": 3931899601,
+   "link": "https://www.deezer.com/track/3931899601",
    "pos": 40
   },
   {
@@ -2975,6 +3990,16 @@
    "pos": 40
   },
   {
+   "id": "dz-2974996221",
+   "title": "Easy Rider",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996221,
+   "link": "https://www.deezer.com/track/2974996221",
+   "pos": 41
+  },
+  {
    "id": "dz-3019700651",
    "title": "Euforia",
    "artist": "Otsochodzi",
@@ -2982,6 +4007,24 @@
    "link": "https://www.deezer.com/track/3019700651",
    "album": "Miłość",
    "albumYear": 2019,
+   "pos": 41
+  },
+  {
+   "id": "dz-3931899631",
+   "title": "ile byś dał?",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "deezerId": 3931899631,
+   "link": "https://www.deezer.com/track/3931899631",
+   "pos": 41
+  },
+  {
+   "id": "dz-996069522",
+   "title": "Kocham Cię Mamo.",
+   "artist": "Sobel",
+   "deezerId": 996069522,
+   "link": "https://www.deezer.com/track/996069522",
    "pos": 41
   },
   {
@@ -3013,38 +4056,32 @@
    "pos": 41
   },
   {
-   "id": "dz-1839371167",
-   "title": "WIĘCEJ DYMU",
-   "artist": "2115",
+   "id": "dz-2949455891",
+   "title": "ASYSTENT NIEKREATYWNY",
+   "artist": "Sobel",
    "mains": [
-    "2115",
-    "Bedoes 2115",
-    "White 2115"
+    "Sobel",
+    "Magiera"
    ],
-   "feat": [
-    "Kuqe 2115",
-    "Flexxy 2115"
-   ],
-   "deezerId": 1839371167,
-   "link": "https://www.deezer.com/track/1839371167",
-   "pos": 41
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455891,
+   "link": "https://www.deezer.com/track/2949455891",
+   "pos": 42
   },
   {
-   "id": "dz-1777614147",
-   "title": "Dzielny Pacjent",
-   "artist": "OKI",
+   "id": "dz-3076051491",
+   "title": "Choć nie widać na zewnątrz",
+   "artist": "White 2115",
    "mains": [
-    "OKI",
-    "Sobel",
-    "Young Igi"
+    "White 2115",
+    "Bedoes 2115",
+    "Kubi Producent"
    ],
-   "feat": [
-    "Sekko"
-   ],
-   "deezerId": 1777614147,
-   "link": "https://www.deezer.com/track/1777614147",
-   "album": "PRODUKT47",
-   "albumYear": 2022,
+   "deezerId": 3076051491,
+   "link": "https://www.deezer.com/track/3076051491",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
    "pos": 42
   },
   {
@@ -3107,17 +4144,16 @@
    "pos": 42
   },
   {
-   "id": "dz-1777271907",
-   "title": "Doja Cat",
-   "artist": "OKI",
+   "id": "dz-4235444512",
+   "title": "HUSTLER",
+   "artist": "VVSimon",
    "mains": [
-    "OKI",
-    "@atutowy"
+    "VVSimon",
+    "White 2115",
+    "PMBTZ"
    ],
-   "album": "PRODUKT47",
-   "albumYear": 2022,
-   "deezerId": 1777271907,
-   "link": "https://www.deezer.com/track/1777271907",
+   "deezerId": 4235444512,
+   "link": "https://www.deezer.com/track/4235444512",
    "pos": 43
   },
   {
@@ -3132,6 +4168,20 @@
    "albumYear": 2026,
    "deezerId": 4285581282,
    "link": "https://www.deezer.com/track/4285581282",
+   "pos": 43
+  },
+  {
+   "id": "dz-2949455941",
+   "title": "JAK MAM TO NAZWAĆ?",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455941,
+   "link": "https://www.deezer.com/track/2949455941",
    "pos": 43
   },
   {
@@ -3170,6 +4220,34 @@
    "pos": 43
   },
   {
+   "id": "dz-1777271907",
+   "title": "Doja Cat",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "deezerId": 1777271907,
+   "link": "https://www.deezer.com/track/1777271907",
+   "pos": 44
+  },
+  {
+   "id": "dz-998708292",
+   "title": "Dosyć Łez",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "deezerId": 998708292,
+   "link": "https://www.deezer.com/track/998708292",
+   "pos": 44
+  },
+  {
    "id": "dz-3769519462",
    "title": "FREAKY",
    "artist": "Fagata",
@@ -3179,20 +4257,6 @@
    ],
    "deezerId": 3769519462,
    "link": "https://www.deezer.com/track/3769519462",
-   "pos": 44
-  },
-  {
-   "id": "dz-3532262341",
-   "title": "HA HA HA",
-   "artist": "Mata",
-   "mains": [
-    "Mata",
-    "OKI"
-   ],
-   "album": "3347",
-   "albumYear": 2025,
-   "deezerId": 3532262341,
-   "link": "https://www.deezer.com/track/3532262341",
    "pos": 44
   },
   {
@@ -3219,6 +4283,18 @@
    ],
    "deezerId": 1359123792,
    "link": "https://www.deezer.com/track/1359123792",
+   "pos": 44
+  },
+  {
+   "id": "dz-2970413451",
+   "title": "Popstar & Rockstar",
+   "artist": "Beteo",
+   "mains": [
+    "Beteo",
+    "White 2115"
+   ],
+   "deezerId": 2970413451,
+   "link": "https://www.deezer.com/track/2970413451",
    "pos": 44
   },
   {
@@ -3251,17 +4327,11 @@
    "pos": 45
   },
   {
-   "id": "dz-4039877391",
-   "title": "bby blue",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "bvdy47"
-   ],
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
-   "deezerId": 4039877391,
-   "link": "https://www.deezer.com/track/4039877391",
+   "id": "dz-996069322",
+   "title": "Chcę Żyć",
+   "artist": "Sobel",
+   "deezerId": 996069322,
+   "link": "https://www.deezer.com/track/996069322",
    "pos": 45
   },
   {
@@ -3276,6 +4346,35 @@
    "albumYear": 2021,
    "deezerId": 2974997391,
    "link": "https://www.deezer.com/track/2974997391",
+   "pos": 45
+  },
+  {
+   "id": "dz-3532262341",
+   "title": "HA HA HA",
+   "artist": "Mata",
+   "mains": [
+    "Mata",
+    "OKI"
+   ],
+   "album": "3347",
+   "albumYear": 2025,
+   "deezerId": 3532262341,
+   "link": "https://www.deezer.com/track/3532262341",
+   "pos": 45
+  },
+  {
+   "id": "dz-3214480271",
+   "title": "Jesteś inna",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480271,
+   "link": "https://www.deezer.com/track/3214480271",
    "pos": 45
   },
   {
@@ -3321,6 +4420,30 @@
    "pos": 46
   },
   {
+   "id": "dz-4039877391",
+   "title": "bby blue",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "bvdy47"
+   ],
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "deezerId": 4039877391,
+   "link": "https://www.deezer.com/track/4039877391",
+   "pos": 46
+  },
+  {
+   "id": "dz-2972358671",
+   "title": "Byliśmy tu",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358671,
+   "link": "https://www.deezer.com/track/2972358671",
+   "pos": 46
+  },
+  {
    "id": "dz-2974997601",
    "title": "GOMBAO 33",
    "artist": "Mata",
@@ -3335,6 +4458,14 @@
    "albumYear": 2020,
    "deezerId": 2974997601,
    "link": "https://www.deezer.com/track/2974997601",
+   "pos": 46
+  },
+  {
+   "id": "dz-996069622",
+   "title": "Padam Na Ryj",
+   "artist": "Sobel",
+   "deezerId": 996069622,
+   "link": "https://www.deezer.com/track/996069622",
    "pos": 46
   },
   {
@@ -3363,20 +4494,6 @@
    "albumYear": 2026,
    "deezerId": 4285581402,
    "link": "https://www.deezer.com/track/4285581402",
-   "pos": 46
-  },
-  {
-   "id": "dz-4075158971",
-   "title": "znasz mnie?",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "bvdy47"
-   ],
-   "album": "REKLAMACJA'47",
-   "albumYear": 2026,
-   "deezerId": 4075158971,
-   "link": "https://www.deezer.com/track/4075158971",
    "pos": 46
   },
   {
@@ -3422,16 +4539,13 @@
    "pos": 47
   },
   {
-   "id": "dz-3310952811",
-   "title": "DAY ONE",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Taco Hemingway",
-    "@atutowy"
-   ],
-   "deezerId": 3310952811,
-   "link": "https://www.deezer.com/track/3310952811",
+   "id": "dz-2972342741",
+   "title": "La vida loca",
+   "artist": "White 2115",
+   "deezerId": 2972342741,
+   "link": "https://www.deezer.com/track/2972342741",
+   "album": "Rockstar",
+   "albumYear": 2018,
    "pos": 47
   },
   {
@@ -3448,6 +4562,46 @@
    "album": "Opowieści z Doliny Smoków",
    "albumYear": 2019,
    "pos": 47
+  },
+  {
+   "id": "dz-1481258372",
+   "title": "Rutyna",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Sobel",
+    "OKI"
+   ],
+   "deezerId": 1481258372,
+   "link": "https://www.deezer.com/track/1481258372",
+   "pos": 47
+  },
+  {
+   "id": "dz-4075158971",
+   "title": "znasz mnie?",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "bvdy47"
+   ],
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "deezerId": 4075158971,
+   "link": "https://www.deezer.com/track/4075158971",
+   "pos": 47
+  },
+  {
+   "id": "dz-3310952811",
+   "title": "DAY ONE",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Taco Hemingway",
+    "@atutowy"
+   ],
+   "deezerId": 3310952811,
+   "link": "https://www.deezer.com/track/3310952811",
+   "pos": 48
   },
   {
    "id": "dz-2953389651",
@@ -3481,17 +4635,28 @@
    "pos": 48
   },
   {
-   "id": "dz-2827331892",
-   "title": "NIEWOLNIK",
-   "artist": "OKI",
+   "id": "dz-2972342701",
+   "title": "Pierwszy raz",
+   "artist": "White 2115",
    "mains": [
-    "OKI",
+    "White 2115",
+    "Kinny Zimmer",
     "@atutowy"
    ],
-   "album": "ERA47",
-   "albumYear": 2024,
-   "deezerId": 2827331892,
-   "link": "https://www.deezer.com/track/2827331892",
+   "deezerId": 2972342701,
+   "link": "https://www.deezer.com/track/2972342701",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "pos": 48
+  },
+  {
+   "id": "dz-996069202",
+   "title": "Presja",
+   "artist": "Sobel",
+   "deezerId": 996069202,
+   "link": "https://www.deezer.com/track/996069202",
+   "album": "KONTRAST",
+   "albumYear": 2020,
    "pos": 48
   },
   {
@@ -3543,6 +4708,20 @@
    "pos": 49
   },
   {
+   "id": "dz-971452592",
+   "title": "Dopiski",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "deezerId": 971452592,
+   "link": "https://www.deezer.com/track/971452592",
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "pos": 49
+  },
+  {
    "id": "dz-2974995941",
    "title": "Kurtz",
    "artist": "Mata",
@@ -3555,6 +4734,34 @@
    "albumYear": 2021,
    "deezerId": 2974995941,
    "link": "https://www.deezer.com/track/2974995941",
+   "pos": 49
+  },
+  {
+   "id": "dz-2827331892",
+   "title": "NIEWOLNIK",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
+   "album": "ERA47",
+   "albumYear": 2024,
+   "deezerId": 2827331892,
+   "link": "https://www.deezer.com/track/2827331892",
+   "pos": 49
+  },
+  {
+   "id": "dz-2972343501",
+   "title": "Papieros",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Deemz"
+   ],
+   "deezerId": 2972343501,
+   "link": "https://www.deezer.com/track/2972343501",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
    "pos": 49
   },
   {
@@ -3598,6 +4805,22 @@
    "pos": 50
   },
   {
+   "id": "dz-3214480231",
+   "title": "Gdzie jest Nemo",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "slowez",
+    "Palar",
+    "Pedro"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480231,
+   "link": "https://www.deezer.com/track/3214480231",
+   "pos": 50
+  },
+  {
    "id": "dz-1116642382",
    "title": "Jungle Boyz",
    "artist": "Malik Montana",
@@ -3630,6 +4853,44 @@
    "deezerId": 2974997261,
    "link": "https://www.deezer.com/track/2974997261",
    "pos": 50
+  },
+  {
+   "id": "dz-1331783952",
+   "title": "Zaczarowany Mózg",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331783952,
+   "link": "https://www.deezer.com/track/1331783952",
+   "pos": 50
+  },
+  {
+   "id": "dz-2972342451",
+   "title": "Booker (baw się)",
+   "artist": "White 2115",
+   "deezerId": 2972342451,
+   "link": "https://www.deezer.com/track/2972342451",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "pos": 51
+  },
+  {
+   "id": "dz-2922887751",
+   "title": "BOŻE",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "deezerId": 2922887751,
+   "link": "https://www.deezer.com/track/2922887751",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "pos": 51
   },
   {
    "id": "dz-873025552",
@@ -3707,6 +4968,20 @@
    "pos": 52
   },
   {
+   "id": "dz-1331784022",
+   "title": "Gruby Temat",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331784022,
+   "link": "https://www.deezer.com/track/1331784022",
+   "pos": 52
+  },
+  {
    "id": "dz-2970451621",
    "title": "ogród",
    "artist": "Mata",
@@ -3731,17 +5006,13 @@
    "pos": 52
   },
   {
-   "id": "dz-2740843221",
-   "title": "WRAK",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "@atutowy"
-   ],
-   "deezerId": 2740843221,
-   "link": "https://www.deezer.com/track/2740843221",
-   "album": "ERA47",
-   "albumYear": 2024,
+   "id": "dz-2972342301",
+   "title": "Trzy Butelki",
+   "artist": "White 2115",
+   "deezerId": 2972342301,
+   "link": "https://www.deezer.com/track/2972342301",
+   "album": "Młody Książę",
+   "albumYear": 2019,
    "pos": 52
   },
   {
@@ -3752,6 +5023,20 @@
    "albumYear": 2026,
    "deezerId": 4020059531,
    "link": "https://www.deezer.com/track/4020059531",
+   "pos": 53
+  },
+  {
+   "id": "dz-998708262",
+   "title": "Biznes",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "album": "KONTRAST",
+   "albumYear": 2020,
+   "deezerId": 998708262,
+   "link": "https://www.deezer.com/track/998708262",
    "pos": 53
   },
   {
@@ -3802,6 +5087,33 @@
    "pos": 53
   },
   {
+   "id": "dz-4385574841",
+   "title": "Ja bym oszalał (znowu)",
+   "artist": "Onar",
+   "mains": [
+    "Onar",
+    "White 2115",
+    "Mercury"
+   ],
+   "deezerId": 4385574841,
+   "link": "https://www.deezer.com/track/4385574841",
+   "pos": 53
+  },
+  {
+   "id": "dz-2740843221",
+   "title": "WRAK",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
+   "deezerId": 2740843221,
+   "link": "https://www.deezer.com/track/2740843221",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "pos": 53
+  },
+  {
    "id": "dz-2975000341",
    "title": "Anarchia 2019 (zawsze chciałem to zrobić)",
    "artist": "Bedoes 2115",
@@ -3842,16 +5154,32 @@
    "pos": 54
   },
   {
-   "id": "dz-1481258372",
-   "title": "Rutyna",
-   "artist": "Deemz",
+   "id": "dz-3284222701",
+   "title": "NIE MA CB (PRZY MNIE TU)",
+   "artist": "Kinny Zimmer",
    "mains": [
-    "Deemz",
-    "Sobel",
-    "OKI"
+    "Kinny Zimmer",
+    "White 2115",
+    "Kaptur"
    ],
-   "deezerId": 1481258372,
-   "link": "https://www.deezer.com/track/1481258372",
+   "deezerId": 3284222701,
+   "link": "https://www.deezer.com/track/3284222701",
+   "pos": 54
+  },
+  {
+   "id": "dz-2972348541",
+   "title": "Pieniądze i sława",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata",
+    "Sobel",
+    "Białas",
+    "Kinny Zimmer",
+    "Pedro"
+   ],
+   "deezerId": 2972348541,
+   "link": "https://www.deezer.com/track/2972348541",
    "pos": 54
   },
   {
@@ -3895,6 +5223,16 @@
    "pos": 55
   },
   {
+   "id": "dz-2972339081",
+   "title": "Cry Baby",
+   "artist": "White 2115",
+   "deezerId": 2972339081,
+   "link": "https://www.deezer.com/track/2972339081",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "pos": 55
+  },
+  {
    "id": "dz-4155828662",
    "title": "Miasto",
    "artist": "Tax Free",
@@ -3923,22 +5261,43 @@
    "pos": 55
   },
   {
-   "id": "dz-2146374257",
-   "title": "No weź",
-   "artist": "club2020",
+   "id": "dz-2949456111",
+   "title": "TO MOJA WINA",
+   "artist": "Sobel",
    "mains": [
-    "club2020",
-    "OKI",
-    "Young Igi"
+    "Sobel",
+    "Białas",
+    "Deemz"
    ],
-   "feat": [
-    "Young Leosia",
-    "Taco Hemingway",
-    "PSR"
-   ],
-   "deezerId": 2146374257,
-   "link": "https://www.deezer.com/track/2146374257",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456111,
+   "link": "https://www.deezer.com/track/2949456111",
    "pos": 55
+  },
+  {
+   "id": "dz-2974995771",
+   "title": "Anioł stróż",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995771,
+   "link": "https://www.deezer.com/track/2974995771",
+   "pos": 56
+  },
+  {
+   "id": "dz-2949455911",
+   "title": "CZERWONE ŚWIATŁO",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455911,
+   "link": "https://www.deezer.com/track/2949455911",
+   "pos": 56
   },
   {
    "id": "dz-1432572062",
@@ -4004,6 +5363,20 @@
    "pos": 56
   },
   {
+   "id": "dz-3173774841",
+   "title": "2KC",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "slowez"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774841,
+   "link": "https://www.deezer.com/track/3173774841",
+   "pos": 57
+  },
+  {
    "id": "dz-2744519921",
    "title": "KAUCJA",
    "artist": "OKI",
@@ -4046,6 +5419,16 @@
    "pos": 57
   },
   {
+   "id": "dz-2949456161",
+   "title": "TAK WYSZŁO",
+   "artist": "Sobel",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456161,
+   "link": "https://www.deezer.com/track/2949456161",
+   "pos": 57
+  },
+  {
    "id": "dz-459567732",
    "title": "Uzależniony",
    "artist": "Smolasty",
@@ -4056,6 +5439,36 @@
    "deezerId": 459567732,
    "link": "https://www.deezer.com/track/459567732",
    "pos": 57
+  },
+  {
+   "id": "dz-1237521202",
+   "title": "Alien",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "deezerId": 1237521202,
+   "link": "https://www.deezer.com/track/1237521202",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "pos": 58
+  },
+  {
+   "id": "dz-3915738371",
+   "title": "BAUNS",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "VVSimon",
+    "Mercury"
+   ],
+   "album": "CALIFORNIA LOVE EP",
+   "albumYear": 2026,
+   "deezerId": 3915738371,
+   "link": "https://www.deezer.com/track/3915738371",
+   "pos": 58
   },
   {
    "id": "dz-4050766281",
@@ -4121,18 +5534,28 @@
    "pos": 59
   },
   {
-   "id": "dz-2975000351",
-   "title": "Polaco (to też)",
-   "artist": "Bedoes 2115",
+   "id": "dz-2471278251",
+   "title": "MUSZĘ TO WYKRZYCZEĆ",
+   "artist": "Sobel",
    "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "Mr. Polska"
+    "Sobel",
+    "OKI",
+    "Magiera"
    ],
-   "album": "Opowieści z Doliny Smoków",
+   "deezerId": 2471278251,
+   "link": "https://www.deezer.com/track/2471278251",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "pos": 59
+  },
+  {
+   "id": "dz-2972342281",
+   "title": "Pałac",
+   "artist": "White 2115",
+   "deezerId": 2972342281,
+   "link": "https://www.deezer.com/track/2972342281",
+   "album": "Młody Książę",
    "albumYear": 2019,
-   "deezerId": 2975000351,
-   "link": "https://www.deezer.com/track/2975000351",
    "pos": 59
   },
   {
@@ -4190,21 +5613,6 @@
    "pos": 60
   },
   {
-   "id": "dz-2972527391",
-   "title": "La La La (Oh Oh)",
-   "artist": "Mata",
-   "mains": [
-    "Mata",
-    "White 2115",
-    "Maurycy Żółtański"
-   ],
-   "deezerId": 2972527391,
-   "link": "https://www.deezer.com/track/2972527391",
-   "album": "Młody Matczak",
-   "albumYear": 2021,
-   "pos": 60
-  },
-  {
    "id": "dz-3019736381",
    "title": "Mini-show",
    "artist": "Otsochodzi",
@@ -4219,18 +5627,45 @@
    "pos": 60
   },
   {
-   "id": "dz-2975000431",
-   "title": "Playboy (dla Lanka)",
+   "id": "dz-2975000351",
+   "title": "Polaco (to też)",
    "artist": "Bedoes 2115",
    "mains": [
     "Bedoes 2115",
     "Lanek",
-    "Blacha 2115"
+    "Mr. Polska"
    ],
    "album": "Opowieści z Doliny Smoków",
    "albumYear": 2019,
-   "deezerId": 2975000431,
-   "link": "https://www.deezer.com/track/2975000431",
+   "deezerId": 2975000351,
+   "link": "https://www.deezer.com/track/2975000351",
+   "pos": 60
+  },
+  {
+   "id": "dz-3982813571",
+   "title": "RIO / NA ŻYWO",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kizo",
+    "Palar"
+   ],
+   "deezerId": 3982813571,
+   "link": "https://www.deezer.com/track/3982813571",
+   "pos": 60
+  },
+  {
+   "id": "dz-2949456171",
+   "title": "W ZWIĄZKU Z MUZYKĄ",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456171,
+   "link": "https://www.deezer.com/track/2949456171",
    "pos": 60
   },
   {
@@ -4289,17 +5724,32 @@
    "pos": 61
   },
   {
-   "id": "dz-2974997311",
-   "title": "Tajemnice Atlantydy",
+   "id": "dz-2975000431",
+   "title": "Playboy (dla Lanka)",
    "artist": "Bedoes 2115",
    "mains": [
     "Bedoes 2115",
-    "Lanek"
+    "Lanek",
+    "Blacha 2115"
    ],
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
-   "deezerId": 2974997311,
-   "link": "https://www.deezer.com/track/2974997311",
+   "album": "Opowieści z Doliny Smoków",
+   "albumYear": 2019,
+   "deezerId": 2975000431,
+   "link": "https://www.deezer.com/track/2975000431",
+   "pos": 61
+  },
+  {
+   "id": "dz-3013905601",
+   "title": "Sto tysięcy razy",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Chivas"
+   ],
+   "deezerId": 3013905601,
+   "link": "https://www.deezer.com/track/3013905601",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
    "pos": 61
   },
   {
@@ -4310,6 +5760,20 @@
    "albumYear": 2023,
    "deezerId": 2970451601,
    "link": "https://www.deezer.com/track/2970451601",
+   "pos": 61
+  },
+  {
+   "id": "dz-2949456151",
+   "title": "ZAUFAJ MI",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456151,
+   "link": "https://www.deezer.com/track/2949456151",
    "pos": 61
   },
   {
@@ -4328,14 +5792,32 @@
    "pos": 62
   },
   {
-   "id": "dz-2409642325",
-   "title": "Marzenia",
-   "artist": "Mr. Polska",
-   "feat": [
-    "Bedoes 2115"
+   "id": "dz-2949456001",
+   "title": "MIĘSO",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "White 2115",
+    "Magiera"
    ],
-   "deezerId": 2409642325,
-   "link": "https://www.deezer.com/track/2409642325",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456001,
+   "link": "https://www.deezer.com/track/2949456001",
+   "pos": 62
+  },
+  {
+   "id": "dz-2974996231",
+   "title": "Milanówek callin'",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar"
+   ],
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996231,
+   "link": "https://www.deezer.com/track/2974996231",
    "pos": 62
   },
   {
@@ -4364,6 +5846,20 @@
    "pos": 62
   },
   {
+   "id": "dz-2974997311",
+   "title": "Tajemnice Atlantydy",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997311,
+   "link": "https://www.deezer.com/track/2974997311",
+   "pos": 62
+  },
+  {
    "id": "dz-3388754371",
    "title": "Wracam",
    "artist": "Malik Montana",
@@ -4377,17 +5873,18 @@
    "pos": 62
   },
   {
-   "id": "dz-2974997401",
-   "title": "Doda :*",
-   "artist": "Bedoes 2115",
+   "id": "dz-2949456031",
+   "title": "DARKSKIN BIAŁAS",
+   "artist": "Sobel",
    "mains": [
-    "Bedoes 2115",
-    "Lanek"
+    "Sobel",
+    "Malik Montana",
+    "Magiera"
    ],
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
-   "deezerId": 2974997401,
-   "link": "https://www.deezer.com/track/2974997401",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456031,
+   "link": "https://www.deezer.com/track/2949456031",
    "pos": 63
   },
   {
@@ -4402,6 +5899,25 @@
    "albumYear": 2026,
    "deezerId": 4020059291,
    "link": "https://www.deezer.com/track/4020059291",
+   "pos": 63
+  },
+  {
+   "id": "dz-2970212471",
+   "title": "Gubię kroki",
+   "artist": "White 2115",
+   "deezerId": 2970212471,
+   "link": "https://www.deezer.com/track/2970212471",
+   "pos": 63
+  },
+  {
+   "id": "dz-2409642325",
+   "title": "Marzenia",
+   "artist": "Mr. Polska",
+   "feat": [
+    "Bedoes 2115"
+   ],
+   "deezerId": 2409642325,
+   "link": "https://www.deezer.com/track/2409642325",
    "pos": 63
   },
   {
@@ -4430,6 +5946,20 @@
    "pos": 63
   },
   {
+   "id": "dz-2974997401",
+   "title": "Doda :*",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997401,
+   "link": "https://www.deezer.com/track/2974997401",
+   "pos": 64
+  },
+  {
    "id": "dz-4020059431",
    "title": "Dzieciaki na przystankach",
    "artist": "Mata",
@@ -4437,21 +5967,6 @@
    "albumYear": 2026,
    "deezerId": 4020059431,
    "link": "https://www.deezer.com/track/4020059431",
-   "pos": 64
-  },
-  {
-   "id": "dz-2975000421",
-   "title": "Fendi (poznaliśmy się w studio)",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "Smxkey Nunno"
-   ],
-   "album": "Opowieści z Doliny Smoków",
-   "albumYear": 2019,
-   "deezerId": 2975000421,
-   "link": "https://www.deezer.com/track/2975000421",
    "pos": 64
   },
   {
@@ -4467,6 +5982,20 @@
    "albumYear": 2024,
    "deezerId": 2827331972,
    "link": "https://www.deezer.com/track/2827331972",
+   "pos": 64
+  },
+  {
+   "id": "dz-2972358721",
+   "title": "John Travolta",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Żabson"
+   ],
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358721,
+   "link": "https://www.deezer.com/track/2972358721",
    "pos": 64
   },
   {
@@ -4494,17 +6023,47 @@
    "pos": 64
   },
   {
-   "id": "dz-2974997301",
-   "title": "NBP",
+   "id": "dz-2949455931",
+   "title": "PRZYMIARKI KSIĘCIA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Szpaku",
+    "Czarny HIFI"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455931,
+   "link": "https://www.deezer.com/track/2949455931",
+   "pos": 64
+  },
+  {
+   "id": "dz-3214480281",
+   "title": "ET",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480281,
+   "link": "https://www.deezer.com/track/3214480281",
+   "pos": 65
+  },
+  {
+   "id": "dz-2975000421",
+   "title": "Fendi (poznaliśmy się w studio)",
    "artist": "Bedoes 2115",
    "mains": [
     "Bedoes 2115",
-    "Lanek"
+    "Lanek",
+    "Smxkey Nunno"
    ],
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
-   "deezerId": 2974997301,
-   "link": "https://www.deezer.com/track/2974997301",
+   "album": "Opowieści z Doliny Smoków",
+   "albumYear": 2019,
+   "deezerId": 2975000421,
+   "link": "https://www.deezer.com/track/2975000421",
    "pos": 65
   },
   {
@@ -4519,6 +6078,20 @@
    "albumYear": 2022,
    "deezerId": 1777271657,
    "link": "https://www.deezer.com/track/1777271657",
+   "pos": 65
+  },
+  {
+   "id": "dz-2020003567",
+   "title": "PIĘKNI LUDZIE",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Piotrek Lewandowski"
+   ],
+   "deezerId": 2020003567,
+   "link": "https://www.deezer.com/track/2020003567",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
    "pos": 65
   },
   {
@@ -4569,16 +6142,6 @@
    "pos": 66
   },
   {
-   "id": "dz-2974967391",
-   "title": "Jumpman",
-   "artist": "Bedoes 2115",
-   "album": "Squadshits (Bootleg)",
-   "albumYear": 2016,
-   "deezerId": 2974967391,
-   "link": "https://www.deezer.com/track/2974967391",
-   "pos": 66
-  },
-  {
    "id": "dz-2974997571",
    "title": "Lezore",
    "artist": "Mata",
@@ -4602,6 +6165,49 @@
    "pos": 66
   },
   {
+   "id": "dz-2974997301",
+   "title": "NBP",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997301,
+   "link": "https://www.deezer.com/track/2974997301",
+   "pos": 66
+  },
+  {
+   "id": "dz-2972348581",
+   "title": "Porsche",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Friz",
+    "Raff J.R."
+   ],
+   "deezerId": 2972348581,
+   "link": "https://www.deezer.com/track/2972348581",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "pos": 66
+  },
+  {
+   "id": "dz-2675585942",
+   "title": "SIERRA PAPA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "deezerId": 2675585942,
+   "link": "https://www.deezer.com/track/2675585942",
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "pos": 66
+  },
+  {
    "id": "dz-1861669277",
    "title": "Taka Praca",
    "artist": "Otsochodzi",
@@ -4616,6 +6222,30 @@
    "deezerId": 1861669277,
    "link": "https://www.deezer.com/track/1861669277",
    "pos": 66
+  },
+  {
+   "id": "dz-3173774891",
+   "title": "Chromowane serce",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774891,
+   "link": "https://www.deezer.com/track/3173774891",
+   "pos": 67
+  },
+  {
+   "id": "dz-2974967391",
+   "title": "Jumpman",
+   "artist": "Bedoes 2115",
+   "album": "Squadshits (Bootleg)",
+   "albumYear": 2016,
+   "deezerId": 2974967391,
+   "link": "https://www.deezer.com/track/2974967391",
+   "pos": 67
   },
   {
    "id": "dz-3019700901",
@@ -4652,18 +6282,31 @@
    "pos": 67
   },
   {
-   "id": "dz-2974995531",
-   "title": "Śnieg",
-   "artist": "Bedoes 2115",
+   "id": "dz-2972354691",
+   "title": "Uzi",
+   "artist": "Białas",
    "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
+    "Białas",
+    "Sobel",
+    "Deemz"
    ],
-   "album": "Kwiat polskiej mlodzieży",
-   "albumYear": 2018,
-   "deezerId": 2974995531,
-   "link": "https://www.deezer.com/track/2974995531",
+   "deezerId": 2972354691,
+   "link": "https://www.deezer.com/track/2972354691",
    "pos": 67
+  },
+  {
+   "id": "dz-3309645311",
+   "title": "BALASANA",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "francis"
+   ],
+   "deezerId": 3309645311,
+   "link": "https://www.deezer.com/track/3309645311",
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "pos": 68
   },
   {
    "id": "dz-3670192932",
@@ -4683,17 +6326,17 @@
    "pos": 68
   },
   {
-   "id": "dz-2970195401",
-   "title": "Gang, gang, gang",
-   "artist": "Bedoes 2115",
+   "id": "dz-2972339411",
+   "title": "Intruz",
+   "artist": "White 2115",
    "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
+    "White 2115",
+    "Luna"
    ],
-   "deezerId": 2970195401,
-   "link": "https://www.deezer.com/track/2970195401",
-   "album": "Aby śmierć miała znaczenie",
-   "albumYear": 2017,
+   "deezerId": 2972339411,
+   "link": "https://www.deezer.com/track/2972339411",
+   "album": "Młody Książę",
+   "albumYear": 2019,
    "pos": 68
   },
   {
@@ -4723,6 +6366,20 @@
    "pos": 68
   },
   {
+   "id": "dz-2974995531",
+   "title": "Śnieg",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "album": "Kwiat polskiej mlodzieży",
+   "albumYear": 2018,
+   "deezerId": 2974995531,
+   "link": "https://www.deezer.com/track/2974995531",
+   "pos": 68
+  },
+  {
    "id": "dz-1861669357",
    "title": "Waka Flocka",
    "artist": "Otsochodzi",
@@ -4742,26 +6399,6 @@
    "pos": 68
   },
   {
-   "id": "dz-2972348371",
-   "title": "3 w nocy w Międzyzdrojach",
-   "artist": "SB Maffija",
-   "mains": [
-    "SB Maffija",
-    "Mata",
-    "White 2115",
-    "Wyguś",
-    "WOLA",
-    "slowez",
-    "Mario",
-    "Pedro",
-    "wxrrior",
-    "SHDØW"
-   ],
-   "deezerId": 2972348371,
-   "link": "https://www.deezer.com/track/2972348371",
-   "pos": 69
-  },
-  {
    "id": "dz-3019724251",
    "title": "AHA",
    "artist": "Otsochodzi",
@@ -4773,6 +6410,20 @@
    "albumYear": 2017,
    "deezerId": 3019724251,
    "link": "https://www.deezer.com/track/3019724251",
+   "pos": 69
+  },
+  {
+   "id": "dz-2970195401",
+   "title": "Gang, gang, gang",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "deezerId": 2970195401,
+   "link": "https://www.deezer.com/track/2970195401",
+   "album": "Aby śmierć miała znaczenie",
+   "albumYear": 2017,
    "pos": 69
   },
   {
@@ -4790,6 +6441,20 @@
    "pos": 69
   },
   {
+   "id": "dz-2949455881",
+   "title": "PINKY RINGI",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Magiera"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949455881,
+   "link": "https://www.deezer.com/track/2949455881",
+   "pos": 69
+  },
+  {
    "id": "dz-1296841372",
    "title": "Polityka",
    "artist": "Magiera",
@@ -4803,34 +6468,18 @@
    "pos": 69
   },
   {
-   "id": "dz-2974997381",
-   "title": "Vivienne Westwood :*",
-   "artist": "Bedoes 2115",
+   "id": "dz-3173774941",
+   "title": "Postanowienia noworoczne",
+   "artist": "White 2115",
    "mains": [
-    "Bedoes 2115",
-    "Lanek"
+    "White 2115",
+    "Pedro"
    ],
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
-   "deezerId": 2974997381,
-   "link": "https://www.deezer.com/track/2974997381",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774941,
+   "link": "https://www.deezer.com/track/3173774941",
    "pos": 69
-  },
-  {
-   "id": "dz-2721074472",
-   "title": "EMBASSY / AMBASADA",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "KILLY",
-    "młody klakson",
-    "kittiesloverage",
-    "2115",
-    "francis"
-   ],
-   "deezerId": 2721074472,
-   "link": "https://www.deezer.com/track/2721074472",
-   "pos": 70
   },
   {
    "id": "dz-99081446",
@@ -4840,6 +6489,21 @@
    "albumYear": 2015,
    "deezerId": 99081446,
    "link": "https://www.deezer.com/track/99081446",
+   "pos": 70
+  },
+  {
+   "id": "dz-1331784032",
+   "title": "Nie Teraz",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Young Igi",
+    "PSR"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331784032,
+   "link": "https://www.deezer.com/track/1331784032",
    "pos": 70
   },
   {
@@ -4889,6 +6553,60 @@
    "pos": 70
   },
   {
+   "id": "dz-2975000621",
+   "title": "Skrywam",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000621,
+   "link": "https://www.deezer.com/track/2975000621",
+   "pos": 70
+  },
+  {
+   "id": "dz-2974997381",
+   "title": "Vivienne Westwood :*",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997381,
+   "link": "https://www.deezer.com/track/2974997381",
+   "pos": 70
+  },
+  {
+   "id": "dz-3329668051",
+   "title": "CAŁY BLOK KRZYCZY",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW"
+   ],
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668051,
+   "link": "https://www.deezer.com/track/3329668051",
+   "pos": 71
+  },
+  {
+   "id": "dz-2721074472",
+   "title": "EMBASSY / AMBASADA",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "KILLY",
+    "młody klakson",
+    "kittiesloverage",
+    "2115",
+    "francis"
+   ],
+   "deezerId": 2721074472,
+   "link": "https://www.deezer.com/track/2721074472",
+   "pos": 71
+  },
+  {
    "id": "dz-2974995841",
    "title": "IKEA (intro)",
    "artist": "Mata",
@@ -4899,29 +6617,17 @@
    "pos": 71
   },
   {
-   "id": "dz-775958082",
-   "title": "Koła",
-   "artist": "OKI",
+   "id": "dz-3214480251",
+   "title": "My Dawg",
+   "artist": "White 2115",
    "mains": [
-    "OKI",
-    "Popkiller Młode Wilki"
+    "White 2115",
+    "Pedro"
    ],
-   "deezerId": 775958082,
-   "link": "https://www.deezer.com/track/775958082",
-   "pos": 71
-  },
-  {
-   "id": "dz-2974980051",
-   "title": "NFZ",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
-   "album": "Aby śmierć miała znaczenie",
-   "albumYear": 2017,
-   "deezerId": 2974980051,
-   "link": "https://www.deezer.com/track/2974980051",
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480251,
+   "link": "https://www.deezer.com/track/3214480251",
    "pos": 71
   },
   {
@@ -4952,6 +6658,20 @@
    "pos": 71
   },
   {
+   "id": "dz-2949456091",
+   "title": "ANTISUK",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "albumYear": 2024,
+   "deezerId": 2949456091,
+   "link": "https://www.deezer.com/track/2949456091",
+   "pos": 72
+  },
+  {
    "id": "dz-3019724201",
    "title": "Folder",
    "artist": "Otsochodzi",
@@ -4962,19 +6682,15 @@
    "pos": 72
   },
   {
-   "id": "dz-2969978891",
-   "title": "Hardcore Pleasure",
-   "artist": "Bedoes 2115",
+   "id": "dz-775958082",
+   "title": "Koła",
+   "artist": "OKI",
    "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "Flexxy 2115",
-    "Kuqe 2115"
+    "OKI",
+    "Popkiller Młode Wilki"
    ],
-   "deezerId": 2969978891,
-   "link": "https://www.deezer.com/track/2969978891",
-   "album": "Opowieści z Doliny Smoków",
-   "albumYear": 2019,
+   "deezerId": 775958082,
+   "link": "https://www.deezer.com/track/775958082",
    "pos": 72
   },
   {
@@ -4988,21 +6704,31 @@
    "pos": 72
   },
   {
-   "id": "dz-2827331992",
-   "title": "OD ZERA",
-   "artist": "OKI",
+   "id": "dz-2974980051",
+   "title": "NFZ",
+   "artist": "Bedoes 2115",
    "mains": [
-    "OKI",
-    "Blaki Selektah",
-    "Deemz"
+    "Bedoes 2115",
+    "Kubi Producent"
    ],
-   "album": "ERA47",
-   "albumYear": 2024,
-   "feat": [
-    "The Returners"
+   "album": "Aby śmierć miała znaczenie",
+   "albumYear": 2017,
+   "deezerId": 2974980051,
+   "link": "https://www.deezer.com/track/2974980051",
+   "pos": 72
+  },
+  {
+   "id": "dz-3173774771",
+   "title": "Opuszczony dach",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
    ],
-   "deezerId": 2827331992,
-   "link": "https://www.deezer.com/track/2827331992",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774771,
+   "link": "https://www.deezer.com/track/3173774771",
    "pos": 72
   },
   {
@@ -5032,13 +6758,48 @@
    "pos": 73
   },
   {
-   "id": "dz-2974967381",
-   "title": "Puszki, kartony, butelki",
+   "id": "dz-2975000581",
+   "title": "David",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Chivas",
+    "Mr. Polska"
+   ],
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000581,
+   "link": "https://www.deezer.com/track/2975000581",
+   "pos": 73
+  },
+  {
+   "id": "dz-2969978891",
+   "title": "Hardcore Pleasure",
    "artist": "Bedoes 2115",
-   "album": "Squadshits (Bootleg)",
-   "albumYear": 2016,
-   "deezerId": 2974967381,
-   "link": "https://www.deezer.com/track/2974967381",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "Flexxy 2115",
+    "Kuqe 2115"
+   ],
+   "deezerId": 2969978891,
+   "link": "https://www.deezer.com/track/2969978891",
+   "album": "Opowieści z Doliny Smoków",
+   "albumYear": 2019,
+   "pos": 73
+  },
+  {
+   "id": "dz-1331784002",
+   "title": "Jeden Mały Problem",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "SHDØW"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331784002,
+   "link": "https://www.deezer.com/track/1331784002",
    "pos": 73
   },
   {
@@ -5093,20 +6854,6 @@
    "pos": 74
   },
   {
-   "id": "dz-2975000441",
-   "title": "Gdzie jest Eis? (to dla Was)",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek"
-   ],
-   "album": "Opowieści z Doliny Smoków",
-   "albumYear": 2019,
-   "deezerId": 2975000441,
-   "link": "https://www.deezer.com/track/2975000441",
-   "pos": 74
-  },
-  {
    "id": "dz-1777271617",
    "title": "I To Jest Fakt",
    "artist": "OKI",
@@ -5118,6 +6865,20 @@
    "albumYear": 2022,
    "deezerId": 1777271617,
    "link": "https://www.deezer.com/track/1777271617",
+   "pos": 74
+  },
+  {
+   "id": "dz-2975000551",
+   "title": "Johnny Knoxville",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Felivers"
+   ],
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000551,
+   "link": "https://www.deezer.com/track/2975000551",
    "pos": 74
   },
   {
@@ -5145,17 +6906,55 @@
    "pos": 74
   },
   {
-   "id": "dz-2974980161",
-   "title": "C'est la vie",
+   "id": "dz-1559018212",
+   "title": "Pull Up",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Czarny HIFI"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1559018212,
+   "link": "https://www.deezer.com/track/1559018212",
+   "pos": 74
+  },
+  {
+   "id": "dz-2974967381",
+   "title": "Puszki, kartony, butelki",
+   "artist": "Bedoes 2115",
+   "album": "Squadshits (Bootleg)",
+   "albumYear": 2016,
+   "deezerId": 2974967381,
+   "link": "https://www.deezer.com/track/2974967381",
+   "pos": 74
+  },
+  {
+   "id": "dz-2975000441",
+   "title": "Gdzie jest Eis? (to dla Was)",
    "artist": "Bedoes 2115",
    "mains": [
     "Bedoes 2115",
-    "Kubi Producent"
+    "Lanek"
    ],
-   "album": "Aby śmierć miała znaczenie",
-   "albumYear": 2017,
-   "deezerId": 2974980161,
-   "link": "https://www.deezer.com/track/2974980161",
+   "album": "Opowieści z Doliny Smoków",
+   "albumYear": 2019,
+   "deezerId": 2975000441,
+   "link": "https://www.deezer.com/track/2975000441",
+   "pos": 75
+  },
+  {
+   "id": "dz-4295631162",
+   "title": "JEST WEEKEND DZISIAJ",
+   "artist": "Palar",
+   "mains": [
+    "Palar",
+    "White 2115",
+    "PMBTZ",
+    "Mercury"
+   ],
+   "deezerId": 4295631162,
+   "link": "https://www.deezer.com/track/4295631162",
    "pos": 75
   },
   {
@@ -5171,6 +6970,20 @@
    "albumYear": 2024,
    "deezerId": 2827332002,
    "link": "https://www.deezer.com/track/2827332002",
+   "pos": 75
+  },
+  {
+   "id": "dz-1331783972",
+   "title": "Kapie Deszcz",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "PSR"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331783972,
+   "link": "https://www.deezer.com/track/1331783972",
    "pos": 75
   },
   {
@@ -5243,6 +7056,20 @@
    "pos": 76
   },
   {
+   "id": "dz-2974980161",
+   "title": "C'est la vie",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "album": "Aby śmierć miała znaczenie",
+   "albumYear": 2017,
+   "deezerId": 2974980161,
+   "link": "https://www.deezer.com/track/2974980161",
+   "pos": 76
+  },
+  {
    "id": "dz-99081456",
    "title": "Dawaj Papier",
    "artist": "Otsochodzi",
@@ -5250,6 +7077,16 @@
    "albumYear": 2015,
    "deezerId": 99081456,
    "link": "https://www.deezer.com/track/99081456",
+   "pos": 76
+  },
+  {
+   "id": "dz-2972358601",
+   "title": "GTR",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358601,
+   "link": "https://www.deezer.com/track/2972358601",
    "pos": 76
   },
   {
@@ -5267,44 +7104,40 @@
    "pos": 76
   },
   {
-   "id": "dz-2145443657",
-   "title": "Więcej Życia",
-   "artist": "Kubi Producent",
+   "id": "dz-1331783982",
+   "title": "Puzzle",
+   "artist": "Sobel",
    "mains": [
-    "Kubi Producent",
-    "Bedoes 2115",
-    "Szpaku"
+    "Sobel",
+    "PSR"
    ],
-   "deezerId": 2145443657,
-   "link": "https://www.deezer.com/track/2145443657",
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1331783982,
+   "link": "https://www.deezer.com/track/1331783982",
    "pos": 76
   },
   {
-   "id": "dz-3516999151",
-   "title": "21 Gram",
-   "artist": "Tax Free",
+   "id": "dz-1638417692",
+   "title": "Activa",
+   "artist": "DaChoyce",
    "mains": [
-    "Tax Free",
+    "DaChoyce",
     "Malik Montana",
-    "Kazior",
-    "CUZCO$"
+    "The Plug"
    ],
-   "deezerId": 3516999151,
-   "link": "https://www.deezer.com/track/3516999151",
+   "deezerId": 1638417692,
+   "link": "https://www.deezer.com/track/1638417692",
    "pos": 77
   },
   {
-   "id": "dz-2974997361",
-   "title": "Marseille :*",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek"
-   ],
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
-   "deezerId": 2974997361,
-   "link": "https://www.deezer.com/track/2974997361",
+   "id": "dz-3363303411",
+   "title": "Lovestory",
+   "artist": "White 2115",
+   "deezerId": 3363303411,
+   "link": "https://www.deezer.com/track/3363303411",
+   "album": "ROCKST4R DELUXE",
+   "albumYear": 2025,
    "pos": 77
   },
   {
@@ -5321,6 +7154,20 @@
    "pos": 77
   },
   {
+   "id": "dz-1559018192",
+   "title": "Szczury",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "2K"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1559018192,
+   "link": "https://www.deezer.com/track/1559018192",
+   "pos": 77
+  },
+  {
    "id": "dz-4251733481",
    "title": "umieram",
    "artist": "Mata",
@@ -5328,6 +7175,19 @@
    "albumYear": 2026,
    "deezerId": 4251733481,
    "link": "https://www.deezer.com/track/4251733481",
+   "pos": 77
+  },
+  {
+   "id": "dz-2145443657",
+   "title": "Więcej Życia",
+   "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "Bedoes 2115",
+    "Szpaku"
+   ],
+   "deezerId": 2145443657,
+   "link": "https://www.deezer.com/track/2145443657",
    "pos": 77
   },
   {
@@ -5345,6 +7205,44 @@
    "pos": 77
   },
   {
+   "id": "dz-1559018202",
+   "title": "(Re)Start",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Deemz"
+   ],
+   "album": "PUŁAPKA NA MOTYLE",
+   "albumYear": 2021,
+   "deezerId": 1559018202,
+   "link": "https://www.deezer.com/track/1559018202",
+   "pos": 78
+  },
+  {
+   "id": "dz-3516999151",
+   "title": "21 Gram",
+   "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
+   "deezerId": 3516999151,
+   "link": "https://www.deezer.com/track/3516999151",
+   "pos": 78
+  },
+  {
+   "id": "dz-2972358711",
+   "title": "D.Evil",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358711,
+   "link": "https://www.deezer.com/track/2972358711",
+   "pos": 78
+  },
+  {
    "id": "dz-3019724341",
    "title": "Jeżeli - Remix",
    "artist": "Otsochodzi",
@@ -5355,28 +7253,17 @@
    "pos": 78
   },
   {
-   "id": "dz-4361490611",
-   "title": "Kto ile jest wart",
-   "artist": "Malik Montana",
+   "id": "dz-2974997361",
+   "title": "Marseille :*",
+   "artist": "Bedoes 2115",
    "mains": [
-    "Malik Montana",
-    "CUZCO$",
-    "Szamz"
+    "Bedoes 2115",
+    "Lanek"
    ],
-   "deezerId": 4361490611,
-   "link": "https://www.deezer.com/track/4361490611",
-   "pos": 78
-  },
-  {
-   "id": "dz-2602805632",
-   "title": "NIENAWIDZĘ WARSZAWY!",
-   "artist": "Chivas",
-   "mains": [
-    "Chivas",
-    "Bedoes 2115"
-   ],
-   "deezerId": 2602805632,
-   "link": "https://www.deezer.com/track/2602805632",
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997361,
+   "link": "https://www.deezer.com/track/2974997361",
    "pos": 78
   },
   {
@@ -5403,6 +7290,18 @@
    "deezerId": 2970451691,
    "link": "https://www.deezer.com/track/2970451691",
    "pos": 78
+  },
+  {
+   "id": "dz-2477839611",
+   "title": "1000 lat",
+   "artist": "Waima",
+   "mains": [
+    "Waima",
+    "Sobel"
+   ],
+   "deezerId": 2477839611,
+   "link": "https://www.deezer.com/track/2477839611",
+   "pos": 79
   },
   {
    "id": "dz-3499636801",
@@ -5435,6 +7334,44 @@
    "pos": 79
   },
   {
+   "id": "dz-1402663942",
+   "title": "Fresh",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "White 2115",
+    "donGURALesko"
+   ],
+   "deezerId": 1402663942,
+   "link": "https://www.deezer.com/track/1402663942",
+   "pos": 79
+  },
+  {
+   "id": "dz-4361490611",
+   "title": "Kto ile jest wart",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$",
+    "Szamz"
+   ],
+   "deezerId": 4361490611,
+   "link": "https://www.deezer.com/track/4361490611",
+   "pos": 79
+  },
+  {
+   "id": "dz-2602805632",
+   "title": "NIENAWIDZĘ WARSZAWY!",
+   "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "Bedoes 2115"
+   ],
+   "deezerId": 2602805632,
+   "link": "https://www.deezer.com/track/2602805632",
+   "pos": 79
+  },
+  {
    "id": "dz-99081444",
    "title": "Od początku",
    "artist": "Otsochodzi",
@@ -5443,50 +7380,6 @@
    "deezerId": 99081444,
    "link": "https://www.deezer.com/track/99081444",
    "pos": 79
-  },
-  {
-   "id": "dz-3808634982",
-   "title": "Raffles",
-   "artist": "Tax Free",
-   "mains": [
-    "Tax Free",
-    "Malik Montana",
-    "Kazior",
-    "CUZCO$"
-   ],
-   "deezerId": 3808634982,
-   "link": "https://www.deezer.com/track/3808634982",
-   "pos": 79
-  },
-  {
-   "id": "dz-2150940357",
-   "title": "Sidehoe",
-   "artist": "Żabson",
-   "mains": [
-    "Żabson",
-    "Bedoes 2115"
-   ],
-   "deezerId": 2150940357,
-   "link": "https://www.deezer.com/track/2150940357",
-   "pos": 79
-  },
-  {
-   "id": "dz-2409582995",
-   "title": "Blogerka",
-   "artist": "Milonair",
-   "mains": [
-    "Milonair",
-    "Malik Montana",
-    "Dj.Frodo"
-   ],
-   "feat": [
-    "Olek",
-    "Jongmen",
-    "Peja"
-   ],
-   "deezerId": 2409582995,
-   "link": "https://www.deezer.com/track/2409582995",
-   "pos": 80
   },
   {
    "id": "dz-4075158991",
@@ -5503,16 +7396,17 @@
    "pos": 80
   },
   {
-   "id": "dz-3245104691",
-   "title": "lodowisko",
-   "artist": "Kuqe 2115",
+   "id": "dz-3329668161",
+   "title": "KTO CIĘ TAK ZEPSUŁ.",
+   "artist": "Sobel",
    "mains": [
-    "Kuqe 2115",
-    "Bedoes 2115",
-    "Kubi Producent"
+    "Sobel",
+    "SHDØW"
    ],
-   "deezerId": 3245104691,
-   "link": "https://www.deezer.com/track/3245104691",
+   "album": "NAPISZ JAK BĘDZIESZ",
+   "albumYear": 2025,
+   "deezerId": 3329668161,
+   "link": "https://www.deezer.com/track/3329668161",
    "pos": 80
   },
   {
@@ -5523,6 +7417,40 @@
    "albumYear": 2017,
    "deezerId": 3019724231,
    "link": "https://www.deezer.com/track/3019724231",
+   "pos": 80
+  },
+  {
+   "id": "dz-3808634982",
+   "title": "Raffles",
+   "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
+   "deezerId": 3808634982,
+   "link": "https://www.deezer.com/track/3808634982",
+   "pos": 80
+  },
+  {
+   "id": "dz-2970219091",
+   "title": "Saint Tropez",
+   "artist": "White 2115",
+   "deezerId": 2970219091,
+   "link": "https://www.deezer.com/track/2970219091",
+   "pos": 80
+  },
+  {
+   "id": "dz-2150940357",
+   "title": "Sidehoe",
+   "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Bedoes 2115"
+   ],
+   "deezerId": 2150940357,
+   "link": "https://www.deezer.com/track/2150940357",
    "pos": 80
   },
   {
@@ -5546,6 +7474,24 @@
    "pos": 81
   },
   {
+   "id": "dz-2409582995",
+   "title": "Blogerka",
+   "artist": "Milonair",
+   "mains": [
+    "Milonair",
+    "Malik Montana",
+    "Dj.Frodo"
+   ],
+   "feat": [
+    "Olek",
+    "Jongmen",
+    "Peja"
+   ],
+   "deezerId": 2409582995,
+   "link": "https://www.deezer.com/track/2409582995",
+   "pos": 81
+  },
+  {
    "id": "dz-4075159041",
    "title": "cyprus freestyle",
    "artist": "OKI",
@@ -5560,17 +7506,30 @@
    "pos": 81
   },
   {
-   "id": "dz-2974997341",
-   "title": "Mbappé",
-   "artist": "Bedoes 2115",
+   "id": "dz-3245104691",
+   "title": "lodowisko",
+   "artist": "Kuqe 2115",
    "mains": [
+    "Kuqe 2115",
     "Bedoes 2115",
-    "Lanek"
+    "Kubi Producent"
    ],
-   "album": "Rewolucja Romantyczna",
+   "deezerId": 3245104691,
+   "link": "https://www.deezer.com/track/3245104691",
+   "pos": 81
+  },
+  {
+   "id": "dz-2974995231",
+   "title": "Lombard dusz",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
    "albumYear": 2021,
-   "deezerId": 2974997341,
-   "link": "https://www.deezer.com/track/2974997341",
+   "deezerId": 2974995231,
+   "link": "https://www.deezer.com/track/2974995231",
    "pos": 81
   },
   {
@@ -5587,25 +7546,28 @@
    "pos": 81
   },
   {
-   "id": "dz-1116642112",
-   "title": "Prada",
-   "artist": "Malik Montana",
-   "album": "Haram Masari",
-   "albumYear": 2020,
-   "deezerId": 1116642112,
-   "link": "https://www.deezer.com/track/1116642112",
+   "id": "dz-1163037562",
+   "title": "Raj",
+   "artist": "Czarny HIFI",
+   "mains": [
+    "Czarny HIFI",
+    "Young Igi",
+    "Sobel"
+   ],
+   "deezerId": 1163037562,
+   "link": "https://www.deezer.com/track/1163037562",
    "pos": 81
   },
   {
-   "id": "dz-4035751051",
-   "title": "5 STÓW",
-   "artist": "Malik Montana",
+   "id": "dz-2121799207",
+   "title": "Jak Ty",
+   "artist": "Bober",
    "mains": [
-    "Malik Montana",
-    "FT Kings"
+    "Bober",
+    "Sobel"
    ],
-   "deezerId": 4035751051,
-   "link": "https://www.deezer.com/track/4035751051",
+   "deezerId": 2121799207,
+   "link": "https://www.deezer.com/track/2121799207",
    "pos": 82
   },
   {
@@ -5619,16 +7581,41 @@
    "pos": 82
   },
   {
-   "id": "dz-128890918",
-   "title": "NaNaNa",
+   "id": "dz-2974997341",
+   "title": "Mbappé",
    "artist": "Bedoes 2115",
-   "album": "Squadshits (Bootleg)",
-   "albumYear": 2016,
-   "feat": [
-    "Zui"
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
    ],
-   "deezerId": 128890918,
-   "link": "https://www.deezer.com/track/128890918",
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "deezerId": 2974997341,
+   "link": "https://www.deezer.com/track/2974997341",
+   "pos": 82
+  },
+  {
+   "id": "dz-1116642112",
+   "title": "Prada",
+   "artist": "Malik Montana",
+   "album": "Haram Masari",
+   "albumYear": 2020,
+   "deezerId": 1116642112,
+   "link": "https://www.deezer.com/track/1116642112",
+   "pos": 82
+  },
+  {
+   "id": "dz-2972358751",
+   "title": "Rok",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kuqe 2115"
+   ],
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358751,
+   "link": "https://www.deezer.com/track/2972358751",
    "pos": 82
   },
   {
@@ -5646,35 +7633,29 @@
    "pos": 82
   },
   {
-   "id": "dz-2974967401",
-   "title": "A Ty?",
-   "artist": "Bedoes 2115",
-   "album": "Squadshits (Bootleg)",
-   "albumYear": 2016,
-   "deezerId": 2974967401,
-   "link": "https://www.deezer.com/track/2974967401",
-   "pos": 83
-  },
-  {
-   "id": "dz-2370911965",
-   "title": "Gaz i benzyna",
+   "id": "dz-4035751051",
+   "title": "5 STÓW",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
-    "Diho",
-    "Francuz Mordo",
-    "Kazar",
-    "Nate",
-    "Kazior",
-    "Kronkel Dom",
-    "Josef Bratan",
-    "Alberto",
-    "Palm Money"
+    "FT Kings"
    ],
-   "deezerId": 2370911965,
-   "link": "https://www.deezer.com/track/2370911965",
-   "album": "GM2L Mixtape",
-   "albumYear": 2023,
+   "deezerId": 4035751051,
+   "link": "https://www.deezer.com/track/4035751051",
+   "pos": 83
+  },
+  {
+   "id": "dz-3173774741",
+   "title": "Infinity Pool",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774741,
+   "link": "https://www.deezer.com/track/3173774741",
    "pos": 83
   },
   {
@@ -5690,6 +7671,19 @@
    "albumYear": 2026,
    "deezerId": 4075159061,
    "link": "https://www.deezer.com/track/4075159061",
+   "pos": 83
+  },
+  {
+   "id": "dz-128890918",
+   "title": "NaNaNa",
+   "artist": "Bedoes 2115",
+   "album": "Squadshits (Bootleg)",
+   "albumYear": 2016,
+   "feat": [
+    "Zui"
+   ],
+   "deezerId": 128890918,
+   "link": "https://www.deezer.com/track/128890918",
    "pos": 83
   },
   {
@@ -5721,13 +7715,13 @@
    "pos": 83
   },
   {
-   "id": "dz-1535524872",
-   "title": "3 Telefony",
-   "artist": "Malik Montana",
-   "deezerId": 1535524872,
-   "link": "https://www.deezer.com/track/1535524872",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
+   "id": "dz-2974967401",
+   "title": "A Ty?",
+   "artist": "Bedoes 2115",
+   "album": "Squadshits (Bootleg)",
+   "albumYear": 2016,
+   "deezerId": 2974967401,
+   "link": "https://www.deezer.com/track/2974967401",
    "pos": 84
   },
   {
@@ -5745,18 +7739,25 @@
    "pos": 84
   },
   {
-   "id": "dz-2972339491",
-   "title": "Bukiet Białych Róż (SQUADSHIT #13)",
-   "artist": "Bedoes 2115",
+   "id": "dz-2370911965",
+   "title": "Gaz i benzyna",
+   "artist": "Malik Montana",
    "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "Blu"
+    "Malik Montana",
+    "Diho",
+    "Francuz Mordo",
+    "Kazar",
+    "Nate",
+    "Kazior",
+    "Kronkel Dom",
+    "Josef Bratan",
+    "Alberto",
+    "Palm Money"
    ],
-   "deezerId": 2972339491,
-   "link": "https://www.deezer.com/track/2972339491",
-   "album": "Rewolucja Romantyczna",
-   "albumYear": 2021,
+   "deezerId": 2370911965,
+   "link": "https://www.deezer.com/track/2370911965",
+   "album": "GM2L Mixtape",
+   "albumYear": 2023,
    "pos": 84
   },
   {
@@ -5784,6 +7785,46 @@
    "pos": 84
   },
   {
+   "id": "dz-3173774921",
+   "title": "Rozpięta koszula",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "1olliee"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774921,
+   "link": "https://www.deezer.com/track/3173774921",
+   "pos": 84
+  },
+  {
+   "id": "dz-1535524872",
+   "title": "3 Telefony",
+   "artist": "Malik Montana",
+   "deezerId": 1535524872,
+   "link": "https://www.deezer.com/track/1535524872",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "pos": 85
+  },
+  {
+   "id": "dz-2972339491",
+   "title": "Bukiet Białych Róż (SQUADSHIT #13)",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "Blu"
+   ],
+   "deezerId": 2972339491,
+   "link": "https://www.deezer.com/track/2972339491",
+   "album": "Rewolucja Romantyczna",
+   "albumYear": 2021,
+   "pos": 85
+  },
+  {
    "id": "dz-1417755822",
    "title": "Całe życie uczą mnie kontroli",
    "artist": "Magiera",
@@ -5793,6 +7834,20 @@
    ],
    "deezerId": 1417755822,
    "link": "https://www.deezer.com/track/1417755822",
+   "pos": 85
+  },
+  {
+   "id": "dz-3173774811",
+   "title": "Co ja poradzę",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774811,
+   "link": "https://www.deezer.com/track/3173774811",
    "pos": 85
   },
   {
@@ -5814,6 +7869,34 @@
    "pos": 85
   },
   {
+   "id": "dz-900445462",
+   "title": "Między nami",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "feat": [
+    "DJ Phunk'ill"
+   ],
+   "deezerId": 900445462,
+   "link": "https://www.deezer.com/track/900445462",
+   "pos": 86
+  },
+  {
+   "id": "dz-2727235751",
+   "title": "Offwhite",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "deezerId": 2727235751,
+   "link": "https://www.deezer.com/track/2727235751",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "pos": 86
+  },
+  {
    "id": "dz-2974980141",
    "title": "Papito",
    "artist": "Bedoes 2115",
@@ -5826,61 +7909,6 @@
    "albumYear": 2017,
    "deezerId": 2974980141,
    "link": "https://www.deezer.com/track/2974980141",
-   "pos": 85
-  },
-  {
-   "id": "dz-2972348541",
-   "title": "Pieniądze i sława",
-   "artist": "SB Maffija",
-   "mains": [
-    "SB Maffija",
-    "Mata",
-    "Sobel",
-    "Białas",
-    "Kinny Zimmer",
-    "Pedro"
-   ],
-   "deezerId": 2972348541,
-   "link": "https://www.deezer.com/track/2972348541",
-   "pos": 85
-  },
-  {
-   "id": "dz-3516999161",
-   "title": "Rysiu albo Skelly",
-   "artist": "Tax Free",
-   "mains": [
-    "Tax Free",
-    "Malik Montana",
-    "Kazior",
-    "CUZCO$"
-   ],
-   "deezerId": 3516999161,
-   "link": "https://www.deezer.com/track/3516999161",
-   "pos": 85
-  },
-  {
-   "id": "dz-2970206441",
-   "title": "Filipiny",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
-   "deezerId": 2970206441,
-   "link": "https://www.deezer.com/track/2970206441",
-   "pos": 86
-  },
-  {
-   "id": "dz-900445462",
-   "title": "Między nami",
-   "artist": "Otsochodzi",
-   "album": "2011",
-   "albumYear": 2020,
-   "feat": [
-    "DJ Phunk'ill"
-   ],
-   "deezerId": 900445462,
-   "link": "https://www.deezer.com/track/900445462",
    "pos": 86
   },
   {
@@ -5915,11 +7943,17 @@
    "pos": 86
   },
   {
-   "id": "dz-3277483331",
-   "title": "Sentymenty",
-   "artist": "Malik Montana",
-   "deezerId": 3277483331,
-   "link": "https://www.deezer.com/track/3277483331",
+   "id": "dz-3516999161",
+   "title": "Rysiu albo Skelly",
+   "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
+   "deezerId": 3516999161,
+   "link": "https://www.deezer.com/track/3516999161",
    "pos": 86
   },
   {
@@ -5947,6 +7981,75 @@
    "pos": 87
   },
   {
+   "id": "dz-2970206441",
+   "title": "Filipiny",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "deezerId": 2970206441,
+   "link": "https://www.deezer.com/track/2970206441",
+   "pos": 87
+  },
+  {
+   "id": "dz-2975000531",
+   "title": "Kap kap",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Szpaku"
+   ],
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000531,
+   "link": "https://www.deezer.com/track/2975000531",
+   "pos": 87
+  },
+  {
+   "id": "dz-3277483331",
+   "title": "Sentymenty",
+   "artist": "Malik Montana",
+   "deezerId": 3277483331,
+   "link": "https://www.deezer.com/track/3277483331",
+   "pos": 87
+  },
+  {
+   "id": "dz-2007789227",
+   "title": "Whoop?",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789227,
+   "link": "https://www.deezer.com/track/2007789227",
+   "pos": 87
+  },
+  {
+   "id": "dz-2974996251",
+   "title": "Bulletproof",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996251,
+   "link": "https://www.deezer.com/track/2974996251",
+   "pos": 88
+  },
+  {
+   "id": "dz-2129709327",
+   "title": "DLA ZIOMALI",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Żabson",
+    "zxbrv"
+   ],
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "deezerId": 2129709327,
+   "link": "https://www.deezer.com/track/2129709327",
+   "pos": 88
+  },
+  {
    "id": "dz-2970208771",
    "title": "Doba hotelowa",
    "artist": "SB Maffija",
@@ -5969,7 +8072,7 @@
    ],
    "deezerId": 2970208771,
    "link": "https://www.deezer.com/track/2970208771",
-   "pos": 87
+   "pos": 88
   },
   {
    "id": "dz-2555982342",
@@ -5987,31 +8090,6 @@
    ],
    "deezerId": 2555982342,
    "link": "https://www.deezer.com/track/2555982342",
-   "pos": 87
-  },
-  {
-   "id": "dz-2007789227",
-   "title": "Whoop?",
-   "artist": "OKI",
-   "album": "47universe",
-   "albumYear": 2019,
-   "deezerId": 2007789227,
-   "link": "https://www.deezer.com/track/2007789227",
-   "pos": 87
-  },
-  {
-   "id": "dz-2129709327",
-   "title": "DLA ZIOMALI",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Żabson",
-    "zxbrv"
-   ],
-   "album": "77747mixtape",
-   "albumYear": 2020,
-   "deezerId": 2129709327,
-   "link": "https://www.deezer.com/track/2129709327",
    "pos": 88
   },
   {
@@ -6027,33 +8105,6 @@
    "albumYear": 2026,
    "deezerId": 4251733451,
    "link": "https://www.deezer.com/track/4251733451",
-   "pos": 88
-  },
-  {
-   "id": "dz-2127109037",
-   "title": "pamiętam siebie",
-   "artist": "Kuban",
-   "mains": [
-    "Kuban",
-    "Bedoes 2115",
-    "Favst"
-   ],
-   "deezerId": 2127109037,
-   "link": "https://www.deezer.com/track/2127109037",
-   "pos": 88
-  },
-  {
-   "id": "dz-2172111047",
-   "title": "Spam",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Sobel"
-   ],
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "deezerId": 2172111047,
-   "link": "https://www.deezer.com/track/2172111047",
    "pos": 88
   },
   {
@@ -6074,41 +8125,62 @@
    "pos": 88
   },
   {
-   "id": "dz-2129675927",
-   "title": "Justin Bieber",
-   "artist": "OKI",
-   "album": "47playground",
-   "albumYear": 2020,
-   "deezerId": 2129675927,
-   "link": "https://www.deezer.com/track/2129675927",
-   "pos": 89
-  },
-  {
-   "id": "dz-2974995551",
-   "title": "Tarzan",
-   "artist": "Bedoes 2115",
+   "id": "dz-2974995181",
+   "title": "Korzenie w bagnie",
+   "artist": "Białas",
    "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
+    "Białas",
+    "White 2115"
    ],
-   "album": "Kwiat polskiej mlodzieży",
-   "albumYear": 2018,
-   "deezerId": 2974995551,
-   "link": "https://www.deezer.com/track/2974995551",
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995181,
+   "link": "https://www.deezer.com/track/2974995181",
    "pos": 89
   },
   {
-   "id": "dz-1116642552",
-   "title": "VVSNIKE",
+   "id": "dz-2827331992",
+   "title": "OD ZERA",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Blaki Selektah",
+    "Deemz"
+   ],
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "The Returners"
+   ],
+   "deezerId": 2827331992,
+   "link": "https://www.deezer.com/track/2827331992",
+   "pos": 89
+  },
+  {
+   "id": "dz-2127109037",
+   "title": "pamiętam siebie",
+   "artist": "Kuban",
+   "mains": [
+    "Kuban",
+    "Bedoes 2115",
+    "Favst"
+   ],
+   "deezerId": 2127109037,
+   "link": "https://www.deezer.com/track/2127109037",
+   "pos": 89
+  },
+  {
+   "id": "dz-2172111047",
+   "title": "Spam",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
-    "Lil Toe"
+    "Sobel"
    ],
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642552,
-   "link": "https://www.deezer.com/track/1116642552",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "deezerId": 2172111047,
+   "link": "https://www.deezer.com/track/2172111047",
    "pos": 89
   },
   {
@@ -6144,15 +8216,13 @@
    "pos": 90
   },
   {
-   "id": "dz-4402647831",
-   "title": "Nie zrozumiesz",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "FT Kings"
-   ],
-   "deezerId": 4402647831,
-   "link": "https://www.deezer.com/track/4402647831",
+   "id": "dz-2129675927",
+   "title": "Justin Bieber",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "deezerId": 2129675927,
+   "link": "https://www.deezer.com/track/2129675927",
    "pos": 90
   },
   {
@@ -6164,6 +8234,97 @@
    "album": "2011",
    "albumYear": 2020,
    "pos": 90
+  },
+  {
+   "id": "dz-2727236171",
+   "title": "Spadająca gwiazda",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "deezerId": 2727236171,
+   "link": "https://www.deezer.com/track/2727236171",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "pos": 90
+  },
+  {
+   "id": "dz-2974995551",
+   "title": "Tarzan",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "album": "Kwiat polskiej mlodzieży",
+   "albumYear": 2018,
+   "deezerId": 2974995551,
+   "link": "https://www.deezer.com/track/2974995551",
+   "pos": 90
+  },
+  {
+   "id": "dz-1116642552",
+   "title": "VVSNIKE",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Lil Toe"
+   ],
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642552,
+   "link": "https://www.deezer.com/track/1116642552",
+   "pos": 90
+  },
+  {
+   "id": "dz-2970195371",
+   "title": "</3",
+   "artist": "Mata",
+   "deezerId": 2970195371,
+   "link": "https://www.deezer.com/track/2970195371",
+   "album": "#MATA2040",
+   "albumYear": 2026,
+   "pos": 91
+  },
+  {
+   "id": "dz-3214480201",
+   "title": "Family Guy",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "slowez",
+    "Palar",
+    "1olliee"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480201,
+   "link": "https://www.deezer.com/track/3214480201",
+   "pos": 91
+  },
+  {
+   "id": "dz-4402647831",
+   "title": "Nie zrozumiesz",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FT Kings"
+   ],
+   "deezerId": 4402647831,
+   "link": "https://www.deezer.com/track/4402647831",
+   "pos": 91
+  },
+  {
+   "id": "dz-1861669327",
+   "title": "Robię Taki Rap Od Kilku Lat Na Tarchominie",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669327,
+   "link": "https://www.deezer.com/track/1861669327",
+   "pos": 91
   },
   {
    "id": "dz-2974997291",
@@ -6178,16 +8339,6 @@
    "albumYear": 2021,
    "deezerId": 2974997291,
    "link": "https://www.deezer.com/track/2974997291",
-   "pos": 90
-  },
-  {
-   "id": "dz-2970195371",
-   "title": "</3",
-   "artist": "Mata",
-   "deezerId": 2970195371,
-   "link": "https://www.deezer.com/track/2970195371",
-   "album": "#MATA2040",
-   "albumYear": 2026,
    "pos": 91
   },
   {
@@ -6203,44 +8354,7 @@
    "albumYear": 2021,
    "deezerId": 2974997281,
    "link": "https://www.deezer.com/track/2974997281",
-   "pos": 91
-  },
-  {
-   "id": "dz-2471278251",
-   "title": "MUSZĘ TO WYKRZYCZEĆ",
-   "artist": "Sobel",
-   "mains": [
-    "Sobel",
-    "OKI",
-    "Magiera"
-   ],
-   "deezerId": 2471278251,
-   "link": "https://www.deezer.com/track/2471278251",
-   "pos": 91
-  },
-  {
-   "id": "dz-1861669327",
-   "title": "Robię Taki Rap Od Kilku Lat Na Tarchominie",
-   "artist": "Otsochodzi",
-   "album": "Tarcho Terror",
-   "albumYear": 2022,
-   "deezerId": 1861669327,
-   "link": "https://www.deezer.com/track/1861669327",
-   "pos": 91
-  },
-  {
-   "id": "dz-1670073302",
-   "title": "Rose Moët",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Diho"
-   ],
-   "album": "Naaajak",
-   "albumYear": 2016,
-   "deezerId": 1670073302,
-   "link": "https://www.deezer.com/track/1670073302",
-   "pos": 91
+   "pos": 92
   },
   {
    "id": "dz-3019746301",
@@ -6253,18 +8367,13 @@
    "pos": 92
   },
   {
-   "id": "dz-2974967411",
-   "title": "Mama - Remix",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Solar",
-    "Białas"
-   ],
-   "album": "Squadshits (Bootleg)",
-   "albumYear": 2016,
-   "deezerId": 2974967411,
-   "link": "https://www.deezer.com/track/2974967411",
+   "id": "dz-2974996261",
+   "title": "Najmłodszy Łajcior",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996261,
+   "link": "https://www.deezer.com/track/2974996261",
    "pos": 92
   },
   {
@@ -6281,6 +8390,20 @@
    "pos": 92
   },
   {
+   "id": "dz-1670073302",
+   "title": "Rose Moët",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Diho"
+   ],
+   "album": "Naaajak",
+   "albumYear": 2016,
+   "deezerId": 1670073302,
+   "link": "https://www.deezer.com/track/1670073302",
+   "pos": 92
+  },
+  {
    "id": "dz-4020059251",
    "title": "skepta",
    "artist": "Mata",
@@ -6289,32 +8412,6 @@
    "deezerId": 4020059251,
    "link": "https://www.deezer.com/track/4020059251",
    "pos": 92
-  },
-  {
-   "id": "dz-2945834241",
-   "title": "Tom Ford",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Koneser"
-   ],
-   "deezerId": 2945834241,
-   "link": "https://www.deezer.com/track/2945834241",
-   "pos": 92
-  },
-  {
-   "id": "dz-2974980111",
-   "title": "Aby śmierć miała znaczenie",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
-   "album": "Aby śmierć miała znaczenie",
-   "albumYear": 2017,
-   "deezerId": 2974980111,
-   "link": "https://www.deezer.com/track/2974980111",
-   "pos": 93
   },
   {
    "id": "dz-2727885691",
@@ -6332,6 +8429,33 @@
    "pos": 93
   },
   {
+   "id": "dz-2974967411",
+   "title": "Mama - Remix",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Solar",
+    "Białas"
+   ],
+   "album": "Squadshits (Bootleg)",
+   "albumYear": 2016,
+   "deezerId": 2974967411,
+   "link": "https://www.deezer.com/track/2974967411",
+   "pos": 93
+  },
+  {
+   "id": "dz-2349861365",
+   "title": "nóż motylkowy",
+   "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "White 2115"
+   ],
+   "deezerId": 2349861365,
+   "link": "https://www.deezer.com/track/2349861365",
+   "pos": 93
+  },
+  {
    "id": "dz-2827332022",
    "title": "SEROTONINA",
    "artist": "OKI",
@@ -6343,20 +8467,6 @@
    "albumYear": 2024,
    "deezerId": 2827332022,
    "link": "https://www.deezer.com/track/2827332022",
-   "pos": 93
-  },
-  {
-   "id": "dz-1116642372",
-   "title": "Skorpion",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Haftbefehl"
-   ],
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642372,
-   "link": "https://www.deezer.com/track/1116642372",
    "pos": 93
   },
   {
@@ -6373,6 +8483,32 @@
    "pos": 93
   },
   {
+   "id": "dz-2945834241",
+   "title": "Tom Ford",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Koneser"
+   ],
+   "deezerId": 2945834241,
+   "link": "https://www.deezer.com/track/2945834241",
+   "pos": 93
+  },
+  {
+   "id": "dz-2974980111",
+   "title": "Aby śmierć miała znaczenie",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "album": "Aby śmierć miała znaczenie",
+   "albumYear": 2017,
+   "deezerId": 2974980111,
+   "link": "https://www.deezer.com/track/2974980111",
+   "pos": 94
+  },
+  {
    "id": "dz-4075159011",
    "title": "bro",
    "artist": "OKI",
@@ -6384,34 +8520,6 @@
    "albumYear": 2026,
    "deezerId": 4075159011,
    "link": "https://www.deezer.com/track/4075159011",
-   "pos": 94
-  },
-  {
-   "id": "dz-3076051491",
-   "title": "Choć nie widać na zewnątrz",
-   "artist": "White 2115",
-   "mains": [
-    "White 2115",
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
-   "deezerId": 3076051491,
-   "link": "https://www.deezer.com/track/3076051491",
-   "pos": 94
-  },
-  {
-   "id": "dz-1622140972",
-   "title": "Chodz",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Maxwell",
-    "Olek"
-   ],
-   "deezerId": 1622140972,
-   "link": "https://www.deezer.com/track/1622140972",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
    "pos": 94
   },
   {
@@ -6430,6 +8538,20 @@
    "pos": 94
   },
   {
+   "id": "dz-2974995281",
+   "title": "Jesień w Diamentowym Lesie",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995281,
+   "link": "https://www.deezer.com/track/2974995281",
+   "pos": 94
+  },
+  {
    "id": "dz-1172113522",
    "title": "Lobby",
    "artist": "Otsochodzi",
@@ -6442,17 +8564,18 @@
    "pos": 94
   },
   {
-   "id": "dz-4219750022",
-   "title": "700 koni",
+   "id": "dz-1116642372",
+   "title": "Skorpion",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
-    "Lot808",
-    "CUZCO$"
+    "Haftbefehl"
    ],
-   "deezerId": 4219750022,
-   "link": "https://www.deezer.com/track/4219750022",
-   "pos": 95
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642372,
+   "link": "https://www.deezer.com/track/1116642372",
+   "pos": 94
   },
   {
    "id": "dz-2129709317",
@@ -6466,6 +8589,37 @@
    "albumYear": 2020,
    "deezerId": 2129709317,
    "link": "https://www.deezer.com/track/2129709317",
+   "pos": 95
+  },
+  {
+   "id": "dz-1622140972",
+   "title": "Chodz",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Maxwell",
+    "Olek"
+   ],
+   "deezerId": 1622140972,
+   "link": "https://www.deezer.com/track/1622140972",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "pos": 95
+  },
+  {
+   "id": "dz-3214480241",
+   "title": "Ćmy",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Szpaku",
+    "Pedro",
+    "DKanee"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480241,
+   "link": "https://www.deezer.com/track/3214480241",
    "pos": 95
   },
   {
@@ -6501,11 +8655,26 @@
    "pos": 95
   },
   {
-   "id": "dz-4244456651",
-   "title": "5980",
+   "id": "dz-4219750022",
+   "title": "700 koni",
    "artist": "Malik Montana",
-   "deezerId": 4244456651,
-   "link": "https://www.deezer.com/track/4244456651",
+   "mains": [
+    "Malik Montana",
+    "Lot808",
+    "CUZCO$"
+   ],
+   "deezerId": 4219750022,
+   "link": "https://www.deezer.com/track/4219750022",
+   "pos": 96
+  },
+  {
+   "id": "dz-2972358581",
+   "title": "Flesz",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358581,
+   "link": "https://www.deezer.com/track/2972358581",
    "pos": 96
   },
   {
@@ -6565,6 +8734,14 @@
    "pos": 96
   },
   {
+   "id": "dz-4244456651",
+   "title": "5980",
+   "artist": "Malik Montana",
+   "deezerId": 4244456651,
+   "link": "https://www.deezer.com/track/4244456651",
+   "pos": 97
+  },
+  {
    "id": "dz-2970206501",
    "title": "Kold Nights",
    "artist": "Bedoes 2115",
@@ -6589,19 +8766,6 @@
    "pos": 97
   },
   {
-   "id": "dz-2663070082",
-   "title": "Samolotowy tryb",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Lil Tjay",
-    "Geenaro & Ghana Beats"
-   ],
-   "deezerId": 2663070082,
-   "link": "https://www.deezer.com/track/2663070082",
-   "pos": 97
-  },
-  {
    "id": "dz-1861669377",
    "title": "SMS",
    "artist": "Otsochodzi",
@@ -6613,6 +8777,16 @@
    "albumYear": 2022,
    "deezerId": 1861669377,
    "link": "https://www.deezer.com/track/1861669377",
+   "pos": 97
+  },
+  {
+   "id": "dz-2972343491",
+   "title": "Traplife",
+   "artist": "White 2115",
+   "deezerId": 2972343491,
+   "link": "https://www.deezer.com/track/2972343491",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
    "pos": 97
   },
   {
@@ -6629,14 +8803,6 @@
    "deezerId": 2129709357,
    "link": "https://www.deezer.com/track/2129709357",
    "pos": 97
-  },
-  {
-   "id": "dz-3725827162",
-   "title": "Będzie mi dane",
-   "artist": "Malik Montana",
-   "deezerId": 3725827162,
-   "link": "https://www.deezer.com/track/3725827162",
-   "pos": 98
   },
   {
    "id": "dz-2974997331",
@@ -6671,6 +8837,25 @@
    "pos": 98
   },
   {
+   "id": "dz-2972527991",
+   "title": "Obcy",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "White 2115",
+    "Bryan",
+    "Palar",
+    "Koldi",
+    "slowez",
+    "Kinny Zimmer",
+    "Beteo",
+    "Flory"
+   ],
+   "deezerId": 2972527991,
+   "link": "https://www.deezer.com/track/2972527991",
+   "pos": 98
+  },
+  {
    "id": "dz-1777271867",
    "title": "Od Środy Do Wtorku",
    "artist": "OKI",
@@ -6695,11 +8880,32 @@
    "pos": 98
   },
   {
+   "id": "dz-2663070082",
+   "title": "Samolotowy tryb",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Lil Tjay",
+    "Geenaro & Ghana Beats"
+   ],
+   "deezerId": 2663070082,
+   "link": "https://www.deezer.com/track/2663070082",
+   "pos": 98
+  },
+  {
    "id": "dz-2007894027",
    "title": "Baddest",
    "artist": "OKI",
    "deezerId": 2007894027,
    "link": "https://www.deezer.com/track/2007894027",
+   "pos": 99
+  },
+  {
+   "id": "dz-3725827162",
+   "title": "Będzie mi dane",
+   "artist": "Malik Montana",
+   "deezerId": 3725827162,
+   "link": "https://www.deezer.com/track/3725827162",
    "pos": 99
   },
   {
@@ -6725,13 +8931,17 @@
    "pos": 99
   },
   {
-   "id": "dz-1116642512",
-   "title": "Lyzka",
-   "artist": "Malik Montana",
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642512,
-   "link": "https://www.deezer.com/track/1116642512",
+   "id": "dz-3173774761",
+   "title": "Presja",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774761,
+   "link": "https://www.deezer.com/track/3173774761",
    "pos": 99
   },
   {
@@ -6766,16 +8976,6 @@
    "pos": 100
   },
   {
-   "id": "dz-2129593007",
-   "title": "Cheese",
-   "artist": "Malik Montana",
-   "deezerId": 2129593007,
-   "link": "https://www.deezer.com/track/2129593007",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "pos": 100
-  },
-  {
    "id": "dz-2974980071",
    "title": "Hymn",
    "artist": "Bedoes 2115",
@@ -6792,6 +8992,16 @@
    "pos": 100
   },
   {
+   "id": "dz-1116642512",
+   "title": "Lyzka",
+   "artist": "Malik Montana",
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642512,
+   "link": "https://www.deezer.com/track/1116642512",
+   "pos": 100
+  },
+  {
    "id": "dz-99081454",
    "title": "Ostatnie",
    "artist": "Otsochodzi",
@@ -6799,6 +9009,16 @@
    "albumYear": 2015,
    "deezerId": 99081454,
    "link": "https://www.deezer.com/track/99081454",
+   "pos": 100
+  },
+  {
+   "id": "dz-2974996241",
+   "title": "Pretty Boy",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996241,
+   "link": "https://www.deezer.com/track/2974996241",
    "pos": 100
   },
   {
@@ -6821,16 +9041,11 @@
    "pos": 100
   },
   {
-   "id": "dz-1690694277",
-   "title": "Brudasy With Attitude",
+   "id": "dz-2129593007",
+   "title": "Cheese",
    "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "FRNKIE",
-    "Farid Bang"
-   ],
-   "deezerId": 1690694277,
-   "link": "https://www.deezer.com/track/1690694277",
+   "deezerId": 2129593007,
+   "link": "https://www.deezer.com/track/2129593007",
    "album": "Adwokat Diabla",
    "albumYear": 2023,
    "pos": 101
@@ -6885,6 +9100,20 @@
    "pos": 101
   },
   {
+   "id": "dz-3234108871",
+   "title": "Red Bull 64 Bars",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee",
+    "1olliee"
+   ],
+   "deezerId": 3234108871,
+   "link": "https://www.deezer.com/track/3234108871",
+   "pos": 101
+  },
+  {
    "id": "dz-2970220121",
    "title": "1025",
    "artist": "Bedoes 2115",
@@ -6896,6 +9125,21 @@
    "albumYear": 2014,
    "deezerId": 2970220121,
    "link": "https://www.deezer.com/track/2970220121",
+   "pos": 102
+  },
+  {
+   "id": "dz-1690694277",
+   "title": "Brudasy With Attitude",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE",
+    "Farid Bang"
+   ],
+   "deezerId": 1690694277,
+   "link": "https://www.deezer.com/track/1690694277",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
    "pos": 102
   },
   {
@@ -6924,13 +9168,13 @@
    "pos": 102
   },
   {
-   "id": "dz-1116638932",
-   "title": "WHO YOU MAM",
-   "artist": "Malik Montana",
-   "album": "Tijara",
-   "albumYear": 2018,
-   "deezerId": 1116638932,
-   "link": "https://www.deezer.com/track/1116638932",
+   "id": "dz-2972358591",
+   "title": "Triple S",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358591,
+   "link": "https://www.deezer.com/track/2972358591",
    "pos": 102
   },
   {
@@ -6955,20 +9199,6 @@
    "albumYear": 2026,
    "deezerId": 4251733431,
    "link": "https://www.deezer.com/track/4251733431",
-   "pos": 103
-  },
-  {
-   "id": "dz-1670073232",
-   "title": "Naaajak",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Diho"
-   ],
-   "album": "Naaajak",
-   "albumYear": 2016,
-   "deezerId": 1670073232,
-   "link": "https://www.deezer.com/track/1670073232",
    "pos": 103
   },
   {
@@ -7010,6 +9240,26 @@
    "pos": 103
   },
   {
+   "id": "dz-1116638932",
+   "title": "WHO YOU MAM",
+   "artist": "Malik Montana",
+   "album": "Tijara",
+   "albumYear": 2018,
+   "deezerId": 1116638932,
+   "link": "https://www.deezer.com/track/1116638932",
+   "pos": 103
+  },
+  {
+   "id": "dz-2975000501",
+   "title": "Wschód (Intro)",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000501,
+   "link": "https://www.deezer.com/track/2975000501",
+   "pos": 103
+  },
+  {
    "id": "dz-3179198101",
    "title": "intro",
    "artist": "Mata",
@@ -7034,11 +9284,31 @@
    "pos": 104
   },
   {
-   "id": "dz-4139005921",
-   "title": "OSH TY",
+   "id": "dz-4242834112",
+   "title": "Na dłoni",
+   "artist": "1olliee",
+   "mains": [
+    "1olliee",
+    "kidzlori",
+    "White 2115",
+    "AG"
+   ],
+   "deezerId": 4242834112,
+   "link": "https://www.deezer.com/track/4242834112",
+   "pos": 104
+  },
+  {
+   "id": "dz-1670073232",
+   "title": "Naaajak",
    "artist": "Malik Montana",
-   "deezerId": 4139005921,
-   "link": "https://www.deezer.com/track/4139005921",
+   "mains": [
+    "Malik Montana",
+    "Diho"
+   ],
+   "album": "Naaajak",
+   "albumYear": 2016,
+   "deezerId": 1670073232,
+   "link": "https://www.deezer.com/track/1670073232",
    "pos": 104
   },
   {
@@ -7064,6 +9334,20 @@
    "deezerId": 2007789197,
    "link": "https://www.deezer.com/track/2007789197",
    "pos": 104
+  },
+  {
+   "id": "dz-3173774861",
+   "title": "Dzisiaj",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kaptur"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774861,
+   "link": "https://www.deezer.com/track/3173774861",
+   "pos": 105
   },
   {
    "id": "dz-2007789187",
@@ -7098,13 +9382,11 @@
    "pos": 105
   },
   {
-   "id": "dz-2405435455",
-   "title": "Wyrosłem na blokach",
+   "id": "dz-4139005921",
+   "title": "OSH TY",
    "artist": "Malik Montana",
-   "deezerId": 2405435455,
-   "link": "https://www.deezer.com/track/2405435455",
-   "album": "022 EP",
-   "albumYear": 2018,
+   "deezerId": 4139005921,
+   "link": "https://www.deezer.com/track/4139005921",
    "pos": 105
   },
   {
@@ -7163,18 +9445,13 @@
    "pos": 106
   },
   {
-   "id": "dz-4126779721",
-   "title": "UUU AAA",
-   "artist": "Tax Free",
-   "mains": [
-    "Tax Free",
-    "Malik Montana",
-    "Kazior",
-    "CUZCO$",
-    "Lot808"
-   ],
-   "deezerId": 4126779721,
-   "link": "https://www.deezer.com/track/4126779721",
+   "id": "dz-2972346941",
+   "title": "Sen",
+   "artist": "White 2115",
+   "deezerId": 2972346941,
+   "link": "https://www.deezer.com/track/2972346941",
+   "album": "Rockstar",
+   "albumYear": 2018,
    "pos": 106
   },
   {
@@ -7192,19 +9469,14 @@
    "pos": 106
   },
   {
-   "id": "dz-2555982302",
-   "title": "Biznesmeni z podwórka",
+   "id": "dz-2405435455",
+   "title": "Wyrosłem na blokach",
    "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Kazior",
-    "Alberto"
-   ],
-   "album": "GM2L Mixtape",
-   "albumYear": 2023,
-   "deezerId": 2555982302,
-   "link": "https://www.deezer.com/track/2555982302",
-   "pos": 107
+   "deezerId": 2405435455,
+   "link": "https://www.deezer.com/track/2405435455",
+   "album": "022 EP",
+   "albumYear": 2018,
+   "pos": 106
   },
   {
    "id": "dz-2970451721",
@@ -7214,6 +9486,16 @@
    "albumYear": 2023,
    "deezerId": 2970451721,
    "link": "https://www.deezer.com/track/2970451721",
+   "pos": 107
+  },
+  {
+   "id": "dz-2972343521",
+   "title": "Jaki ojciec taki syn",
+   "artist": "White 2115",
+   "deezerId": 2972343521,
+   "link": "https://www.deezer.com/track/2972343521",
+   "album": "Rockstar",
+   "albumYear": 2018,
    "pos": 107
   },
   {
@@ -7260,6 +9542,21 @@
    "pos": 107
   },
   {
+   "id": "dz-4126779721",
+   "title": "UUU AAA",
+   "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$",
+    "Lot808"
+   ],
+   "deezerId": 4126779721,
+   "link": "https://www.deezer.com/track/4126779721",
+   "pos": 107
+  },
+  {
    "id": "dz-3019728161",
    "title": "A & K",
    "artist": "Otsochodzi",
@@ -7270,18 +9567,18 @@
    "pos": 108
   },
   {
-   "id": "dz-1904149427",
-   "title": "Bryła (Club Edit)",
-   "artist": "Kronkel Dom",
+   "id": "dz-2555982302",
+   "title": "Biznesmeni z podwórka",
+   "artist": "Malik Montana",
    "mains": [
-    "Kronkel Dom",
-    "Bibič",
-    "Malik Montana"
+    "Malik Montana",
+    "Kazior",
+    "Alberto"
    ],
-   "deezerId": 1904149427,
-   "link": "https://www.deezer.com/track/1904149427",
    "album": "GM2L Mixtape",
    "albumYear": 2023,
+   "deezerId": 2555982302,
+   "link": "https://www.deezer.com/track/2555982302",
    "pos": 108
   },
   {
@@ -7336,6 +9633,36 @@
    "pos": 109
   },
   {
+   "id": "dz-2974995261",
+   "title": "Afera",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115",
+    "Lanek"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995261,
+   "link": "https://www.deezer.com/track/2974995261",
+   "pos": 109
+  },
+  {
+   "id": "dz-1904149427",
+   "title": "Bryła (Club Edit)",
+   "artist": "Kronkel Dom",
+   "mains": [
+    "Kronkel Dom",
+    "Bibič",
+    "Malik Montana"
+   ],
+   "deezerId": 1904149427,
+   "link": "https://www.deezer.com/track/1904149427",
+   "album": "GM2L Mixtape",
+   "albumYear": 2023,
+   "pos": 109
+  },
+  {
    "id": "dz-4020059281",
    "title": "CELEBRITY CRUSH",
    "artist": "Mata",
@@ -7343,20 +9670,6 @@
    "albumYear": 2026,
    "deezerId": 4020059281,
    "link": "https://www.deezer.com/track/4020059281",
-   "pos": 109
-  },
-  {
-   "id": "dz-1116639072",
-   "title": "One Night Stand",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Dio Mudara"
-   ],
-   "album": "022 EP",
-   "albumYear": 2018,
-   "deezerId": 1116639072,
-   "link": "https://www.deezer.com/track/1116639072",
    "pos": 109
   },
   {
@@ -7408,19 +9721,6 @@
    "pos": 110
   },
   {
-   "id": "dz-3532529041",
-   "title": "Ja to wiem",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Russ Millions",
-    "Szamz"
-   ],
-   "deezerId": 3532529041,
-   "link": "https://www.deezer.com/track/3532529041",
-   "pos": 110
-  },
-  {
    "id": "dz-1359123762",
    "title": "Jak To Ma Być",
    "artist": "OKI",
@@ -7436,6 +9736,34 @@
    ],
    "deezerId": 1359123762,
    "link": "https://www.deezer.com/track/1359123762",
+   "pos": 110
+  },
+  {
+   "id": "dz-3441862801",
+   "title": "Mamacita",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Skibovicz"
+   ],
+   "album": "ROCKST4R DELUXE",
+   "albumYear": 2025,
+   "deezerId": 3441862801,
+   "link": "https://www.deezer.com/track/3441862801",
+   "pos": 110
+  },
+  {
+   "id": "dz-1116639072",
+   "title": "One Night Stand",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dio Mudara"
+   ],
+   "album": "022 EP",
+   "albumYear": 2018,
+   "deezerId": 1116639072,
+   "link": "https://www.deezer.com/track/1116639072",
    "pos": 110
   },
   {
@@ -7483,19 +9811,26 @@
    "pos": 111
   },
   {
-   "id": "dz-2555982242",
-   "title": "Bocianie gniazda",
-   "artist": "GM2L",
+   "id": "dz-3532529041",
+   "title": "Ja to wiem",
+   "artist": "Malik Montana",
    "mains": [
-    "GM2L",
-    "Kazior",
     "Malik Montana",
-    "Alberto"
+    "Russ Millions",
+    "Szamz"
    ],
-   "album": "GM2L Mixtape",
-   "albumYear": 2023,
-   "deezerId": 2555982242,
-   "link": "https://www.deezer.com/track/2555982242",
+   "deezerId": 3532529041,
+   "link": "https://www.deezer.com/track/3532529041",
+   "pos": 111
+  },
+  {
+   "id": "dz-2974995711",
+   "title": "Kurt Cobain",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995711,
+   "link": "https://www.deezer.com/track/2974995711",
    "pos": 111
   },
   {
@@ -7527,6 +9862,22 @@
    "pos": 111
   },
   {
+   "id": "dz-2555982242",
+   "title": "Bocianie gniazda",
+   "artist": "GM2L",
+   "mains": [
+    "GM2L",
+    "Kazior",
+    "Malik Montana",
+    "Alberto"
+   ],
+   "album": "GM2L Mixtape",
+   "albumYear": 2023,
+   "deezerId": 2555982242,
+   "link": "https://www.deezer.com/track/2555982242",
+   "pos": 112
+  },
+  {
    "id": "dz-2970219031",
    "title": "Brum brum",
    "artist": "SB Maffija",
@@ -7539,17 +9890,17 @@
    "pos": 112
   },
   {
-   "id": "dz-1116642502",
-   "title": "Driposaurus",
-   "artist": "Malik Montana",
+   "id": "dz-2974995211",
+   "title": "Diamentowy Las",
+   "artist": "Białas",
    "mains": [
-    "Malik Montana",
-    "Mr. Polska"
+    "Białas",
+    "White 2115"
    ],
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642502,
-   "link": "https://www.deezer.com/track/1116642502",
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995211,
+   "link": "https://www.deezer.com/track/2974995211",
    "pos": 112
   },
   {
@@ -7596,6 +9947,20 @@
    "pos": 112
   },
   {
+   "id": "dz-1116642502",
+   "title": "Driposaurus",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Mr. Polska"
+   ],
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642502,
+   "link": "https://www.deezer.com/track/1116642502",
+   "pos": 113
+  },
+  {
    "id": "dz-2852107942",
    "title": "JOEY TRIBBIANI",
    "artist": "Mata",
@@ -7620,16 +9985,19 @@
    "pos": 113
   },
   {
-   "id": "dz-1116642162",
-   "title": "Ludzie z gór",
-   "artist": "Malik Montana",
-   "album": "Haram Masari",
-   "albumYear": 2020,
-   "feat": [
-    "Sentino"
+   "id": "dz-3897343171",
+   "title": "NIE WSZYSTKO ZABOLI RAZ",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "Mercury",
+    "PMBTZ"
    ],
-   "deezerId": 1116642162,
-   "link": "https://www.deezer.com/track/1116642162",
+   "deezerId": 3897343171,
+   "link": "https://www.deezer.com/track/3897343171",
+   "album": "CALIFORNIA LOVE EP",
+   "albumYear": 2026,
    "pos": 113
   },
   {
@@ -7672,19 +10040,6 @@
    "pos": 114
   },
   {
-   "id": "dz-2452630705",
-   "title": "Kota",
-   "artist": "Mr. Polska",
-   "mains": [
-    "Mr. Polska",
-    "Malik Montana",
-    "Abel de Jong"
-   ],
-   "deezerId": 2452630705,
-   "link": "https://www.deezer.com/track/2452630705",
-   "pos": 114
-  },
-  {
    "id": "dz-2970206491",
    "title": "Lost",
    "artist": "Bedoes 2115",
@@ -7697,6 +10052,33 @@
    "albumYear": 2019,
    "deezerId": 2970206491,
    "link": "https://www.deezer.com/track/2970206491",
+   "pos": 114
+  },
+  {
+   "id": "dz-1116642162",
+   "title": "Ludzie z gór",
+   "artist": "Malik Montana",
+   "album": "Haram Masari",
+   "albumYear": 2020,
+   "feat": [
+    "Sentino"
+   ],
+   "deezerId": 1116642162,
+   "link": "https://www.deezer.com/track/1116642162",
+   "pos": 114
+  },
+  {
+   "id": "dz-2974995241",
+   "title": "Spacer po lecie",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995241,
+   "link": "https://www.deezer.com/track/2974995241",
    "pos": 114
   },
   {
@@ -7724,6 +10106,20 @@
    "pos": 114
   },
   {
+   "id": "dz-3173774901",
+   "title": "392",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774901,
+   "link": "https://www.deezer.com/track/3173774901",
+   "pos": 115
+  },
+  {
    "id": "dz-2015518627",
    "title": "Cześć, Oki",
    "artist": "OKI",
@@ -7738,6 +10134,19 @@
    "pos": 115
   },
   {
+   "id": "dz-2452630705",
+   "title": "Kota",
+   "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Malik Montana",
+    "Abel de Jong"
+   ],
+   "deezerId": 2452630705,
+   "link": "https://www.deezer.com/track/2452630705",
+   "pos": 115
+  },
+  {
    "id": "dz-128890916",
    "title": "Mama",
    "artist": "Bedoes 2115",
@@ -7748,18 +10157,6 @@
    ],
    "deezerId": 128890916,
    "link": "https://www.deezer.com/track/128890916",
-   "pos": 115
-  },
-  {
-   "id": "dz-2059117417",
-   "title": "Na surfera",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "MALTY 2BZ"
-   ],
-   "deezerId": 2059117417,
-   "link": "https://www.deezer.com/track/2059117417",
    "pos": 115
   },
   {
@@ -7803,6 +10200,20 @@
    "pos": 116
   },
   {
+   "id": "dz-3214480291",
+   "title": "Co ze mną nie tak",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "VVSimon"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480291,
+   "link": "https://www.deezer.com/track/3214480291",
+   "pos": 116
+  },
+  {
    "id": "dz-4020059441",
    "title": "DZIĘKUJĘ.",
    "artist": "Mata",
@@ -7813,16 +10224,15 @@
    "pos": 116
   },
   {
-   "id": "dz-3911142771",
-   "title": "Wartość Akcji",
-   "artist": "Hellfield",
+   "id": "dz-2059117417",
+   "title": "Na surfera",
+   "artist": "Malik Montana",
    "mains": [
-    "Hellfield",
     "Malik Montana",
-    "Crackhouse"
+    "MALTY 2BZ"
    ],
-   "deezerId": 3911142771,
-   "link": "https://www.deezer.com/track/3911142771",
+   "deezerId": 2059117417,
+   "link": "https://www.deezer.com/track/2059117417",
    "pos": 116
   },
   {
@@ -7861,13 +10271,13 @@
    "pos": 117
   },
   {
-   "id": "dz-2172110787",
-   "title": "One Take",
-   "artist": "Malik Montana",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "deezerId": 2172110787,
-   "link": "https://www.deezer.com/track/2172110787",
+   "id": "dz-2975000641",
+   "title": "Hel",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000641,
+   "link": "https://www.deezer.com/track/2975000641",
    "pos": 117
   },
   {
@@ -7899,6 +10309,19 @@
    "pos": 117
   },
   {
+   "id": "dz-3911142771",
+   "title": "Wartość Akcji",
+   "artist": "Hellfield",
+   "mains": [
+    "Hellfield",
+    "Malik Montana",
+    "Crackhouse"
+   ],
+   "deezerId": 3911142771,
+   "link": "https://www.deezer.com/track/3911142771",
+   "pos": 117
+  },
+  {
    "id": "dz-2970451731",
    "title": "5 MALIN REMIX (bonus track)",
    "artist": "Mata",
@@ -7923,13 +10346,13 @@
    "pos": 118
   },
   {
-   "id": "dz-2563611562",
-   "title": "Rockstar",
+   "id": "dz-2172110787",
+   "title": "One Take",
    "artist": "Malik Montana",
-   "deezerId": 2563611562,
-   "link": "https://www.deezer.com/track/2563611562",
-   "album": "Export/Import",
-   "albumYear": 2024,
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "deezerId": 2172110787,
+   "link": "https://www.deezer.com/track/2172110787",
    "pos": 118
   },
   {
@@ -7944,6 +10367,16 @@
    "albumYear": 2020,
    "deezerId": 2129709447,
    "link": "https://www.deezer.com/track/2129709447",
+   "pos": 118
+  },
+  {
+   "id": "dz-2975000631",
+   "title": "Zachód (Outro)",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000631,
+   "link": "https://www.deezer.com/track/2975000631",
    "pos": 118
   },
   {
@@ -7983,18 +10416,32 @@
    "pos": 119
   },
   {
-   "id": "dz-4273842492",
-   "title": "Siatki Pomarańczy",
-   "artist": "Tax Free",
+   "id": "dz-2172111017",
+   "title": "Lobby",
+   "artist": "Malik Montana",
    "mains": [
-    "Tax Free",
     "Malik Montana",
-    "Kazior",
-    "CUZCO$",
-    "Dj.Frodo"
+    "Dopebwoy",
+    "Pezet"
    ],
-   "deezerId": 4273842492,
-   "link": "https://www.deezer.com/track/4273842492",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "deezerId": 2172111017,
+   "link": "https://www.deezer.com/track/2172111017",
+   "pos": 119
+  },
+  {
+   "id": "dz-2974995201",
+   "title": "Mutanci",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995201,
+   "link": "https://www.deezer.com/track/2974995201",
    "pos": 119
   },
   {
@@ -8026,19 +10473,6 @@
    "pos": 120
   },
   {
-   "id": "dz-2405435445",
-   "title": "Jagodzianki",
-   "artist": "Abel de Jong",
-   "mains": [
-    "Abel de Jong",
-    "Mr. Polska",
-    "Malik Montana"
-   ],
-   "deezerId": 2405435445,
-   "link": "https://www.deezer.com/track/2405435445",
-   "pos": 120
-  },
-  {
    "id": "dz-2129675897",
    "title": "Ktoś czeka",
    "artist": "OKI",
@@ -8046,6 +10480,24 @@
    "albumYear": 2020,
    "deezerId": 2129675897,
    "link": "https://www.deezer.com/track/2129675897",
+   "pos": 120
+  },
+  {
+   "id": "dz-2970219101",
+   "title": "Nic na pokaz",
+   "artist": "White 2115",
+   "deezerId": 2970219101,
+   "link": "https://www.deezer.com/track/2970219101",
+   "pos": 120
+  },
+  {
+   "id": "dz-2563611562",
+   "title": "Rockstar",
+   "artist": "Malik Montana",
+   "deezerId": 2563611562,
+   "link": "https://www.deezer.com/track/2563611562",
+   "album": "Export/Import",
+   "albumYear": 2024,
    "pos": 120
   },
   {
@@ -8069,6 +10521,20 @@
    "deezerId": 3019747911,
    "link": "https://www.deezer.com/track/3019747911",
    "pos": 120
+  },
+  {
+   "id": "dz-2972343531",
+   "title": "+48",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Jan-rapowanie"
+   ],
+   "deezerId": 2972343531,
+   "link": "https://www.deezer.com/track/2972343531",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "pos": 121
   },
   {
    "id": "dz-900445472",
@@ -8106,18 +10572,18 @@
    "pos": 121
   },
   {
-   "id": "dz-3899780931",
-   "title": "Vito Van",
-   "artist": "Malik Montana",
+   "id": "dz-4273842492",
+   "title": "Siatki Pomarańczy",
+   "artist": "Tax Free",
    "mains": [
+    "Tax Free",
     "Malik Montana",
-    "Mohamed Ramadan",
-    "ORIO"
+    "Kazior",
+    "CUZCO$",
+    "Dj.Frodo"
    ],
-   "deezerId": 3899780931,
-   "link": "https://www.deezer.com/track/3899780931",
-   "album": "GIFT",
-   "albumYear": 2026,
+   "deezerId": 4273842492,
+   "link": "https://www.deezer.com/track/4273842492",
    "pos": 121
   },
   {
@@ -8155,13 +10621,30 @@
    "pos": 122
   },
   {
-   "id": "dz-2172110927",
-   "title": "Psalm23",
-   "artist": "Malik Montana",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "deezerId": 2172110927,
-   "link": "https://www.deezer.com/track/2172110927",
+   "id": "dz-2405435445",
+   "title": "Jagodzianki",
+   "artist": "Abel de Jong",
+   "mains": [
+    "Abel de Jong",
+    "Mr. Polska",
+    "Malik Montana"
+   ],
+   "deezerId": 2405435445,
+   "link": "https://www.deezer.com/track/2405435445",
+   "pos": 122
+  },
+  {
+   "id": "dz-2974995291",
+   "title": "Różowy śnieg",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995291,
+   "link": "https://www.deezer.com/track/2974995291",
    "pos": 122
   },
   {
@@ -8180,16 +10663,16 @@
    "pos": 122
   },
   {
-   "id": "dz-1638417692",
-   "title": "Activa",
-   "artist": "DaChoyce",
+   "id": "dz-2970195541",
+   "title": "HESTIA",
+   "artist": "Adi Nowak",
    "mains": [
-    "DaChoyce",
-    "Malik Montana",
-    "The Plug"
+    "Adi Nowak",
+    "White 2115",
+    "Zalucki"
    ],
-   "deezerId": 1638417692,
-   "link": "https://www.deezer.com/track/1638417692",
+   "deezerId": 2970195541,
+   "link": "https://www.deezer.com/track/2970195541",
    "pos": 123
   },
   {
@@ -8217,6 +10700,21 @@
    "pos": 123
   },
   {
+   "id": "dz-3899780931",
+   "title": "Vito Van",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Mohamed Ramadan",
+    "ORIO"
+   ],
+   "deezerId": 3899780931,
+   "link": "https://www.deezer.com/track/3899780931",
+   "album": "GIFT",
+   "albumYear": 2026,
+   "pos": 123
+  },
+  {
    "id": "dz-2015518687",
    "title": "Wstyd",
    "artist": "OKI",
@@ -8232,16 +10730,6 @@
    "pos": 123
   },
   {
-   "id": "dz-1116638922",
-   "title": "6.3 AMG",
-   "artist": "Malik Montana",
-   "album": "Tijara",
-   "albumYear": 2018,
-   "deezerId": 1116638922,
-   "link": "https://www.deezer.com/track/1116638922",
-   "pos": 124
-  },
-  {
    "id": "dz-2974997541",
    "title": "Halellujah (Cover)",
    "artist": "Mata",
@@ -8249,6 +10737,18 @@
    "albumYear": 2020,
    "deezerId": 2974997541,
    "link": "https://www.deezer.com/track/2974997541",
+   "pos": 124
+  },
+  {
+   "id": "dz-2775307901",
+   "title": "Najmłodszy Książę",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "deezerId": 2775307901,
+   "link": "https://www.deezer.com/track/2775307901",
    "pos": 124
   },
   {
@@ -8277,13 +10777,23 @@
    "pos": 124
   },
   {
-   "id": "dz-2101696947",
-   "title": "Adwokat Diabła Intro",
+   "id": "dz-2172110927",
+   "title": "Psalm23",
    "artist": "Malik Montana",
-   "deezerId": 2101696947,
-   "link": "https://www.deezer.com/track/2101696947",
    "album": "Adwokat Diabla",
    "albumYear": 2023,
+   "deezerId": 2172110927,
+   "link": "https://www.deezer.com/track/2172110927",
+   "pos": 124
+  },
+  {
+   "id": "dz-1116638922",
+   "title": "6.3 AMG",
+   "artist": "Malik Montana",
+   "album": "Tijara",
+   "albumYear": 2018,
+   "deezerId": 1116638922,
+   "link": "https://www.deezer.com/track/1116638922",
    "pos": 125
   },
   {
@@ -8302,6 +10812,21 @@
    "pos": 125
   },
   {
+   "id": "dz-3173774781",
+   "title": "Kaptur",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "Pedro"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774781,
+   "link": "https://www.deezer.com/track/3173774781",
+   "pos": 125
+  },
+  {
    "id": "dz-4020059541",
    "title": "W KLUBIE (pilot - 18.03.2021)",
    "artist": "Mata",
@@ -8312,21 +10837,29 @@
    "pos": 125
   },
   {
-   "id": "dz-2555982362",
-   "title": "Dupa w dół",
-   "artist": "GM2L",
-   "mains": [
-    "GM2L",
-    "Malik Montana",
-    "Szamz",
-    "Alberto",
-    "Nate",
-    "Worek"
-   ],
-   "album": "GM2L Mixtape",
+   "id": "dz-2101696947",
+   "title": "Adwokat Diabła Intro",
+   "artist": "Malik Montana",
+   "deezerId": 2101696947,
+   "link": "https://www.deezer.com/track/2101696947",
+   "album": "Adwokat Diabla",
    "albumYear": 2023,
-   "deezerId": 2555982362,
-   "link": "https://www.deezer.com/track/2555982362",
+   "pos": 126
+  },
+  {
+   "id": "dz-3441862821",
+   "title": "Chcę właśnie to",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Kuqe 2115",
+    "Pedro",
+    "1olliee"
+   ],
+   "album": "ROCKST4R DELUXE",
+   "albumYear": 2025,
+   "deezerId": 3441862821,
+   "link": "https://www.deezer.com/track/3441862821",
    "pos": 126
   },
   {
@@ -8367,6 +10900,21 @@
    "pos": 126
   },
   {
+   "id": "dz-2972358701",
+   "title": "AMG",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Malik Montana",
+    "Pablo 2115"
+   ],
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358701,
+   "link": "https://www.deezer.com/track/2972358701",
+   "pos": 127
+  },
+  {
    "id": "dz-4020059311",
    "title": "DEMBÉLÉ",
    "artist": "Mata",
@@ -8377,11 +10925,21 @@
    "pos": 127
   },
   {
-   "id": "dz-2405444835",
-   "title": "Trajkotka",
-   "artist": "Malik Montana",
-   "deezerId": 2405444835,
-   "link": "https://www.deezer.com/track/2405444835",
+   "id": "dz-2555982362",
+   "title": "Dupa w dół",
+   "artist": "GM2L",
+   "mains": [
+    "GM2L",
+    "Malik Montana",
+    "Szamz",
+    "Alberto",
+    "Nate",
+    "Worek"
+   ],
+   "album": "GM2L Mixtape",
+   "albumYear": 2023,
+   "deezerId": 2555982362,
+   "link": "https://www.deezer.com/track/2555982362",
    "pos": 127
   },
   {
@@ -8432,16 +10990,16 @@
    "pos": 128
   },
   {
-   "id": "dz-2172110847",
-   "title": "Ostre Pestki",
-   "artist": "Malik Montana",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "feat": [
-    "NLE Choppa"
+   "id": "dz-3717828452",
+   "title": "Happy New Year Freestyle",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "slowez"
    ],
-   "deezerId": 2172110847,
-   "link": "https://www.deezer.com/track/2172110847",
+   "deezerId": 3717828452,
+   "link": "https://www.deezer.com/track/3717828452",
    "pos": 128
   },
   {
@@ -8455,18 +11013,12 @@
    "pos": 128
   },
   {
-   "id": "dz-1116642442",
-   "title": "DRUECK",
+   "id": "dz-2405444835",
+   "title": "Trajkotka",
    "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Maaf"
-   ],
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642442,
-   "link": "https://www.deezer.com/track/1116642442",
-   "pos": 129
+   "deezerId": 2405444835,
+   "link": "https://www.deezer.com/track/2405444835",
+   "pos": 128
   },
   {
    "id": "dz-2007789167",
@@ -8508,16 +11060,46 @@
    "pos": 129
   },
   {
-   "id": "dz-3951659271",
-   "title": "FREAK",
+   "id": "dz-3915738311",
+   "title": "LOT",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "VVSimon",
+    "PMBTZ",
+    "Mercury"
+   ],
+   "album": "CALIFORNIA LOVE EP",
+   "albumYear": 2026,
+   "deezerId": 3915738311,
+   "link": "https://www.deezer.com/track/3915738311",
+   "pos": 129
+  },
+  {
+   "id": "dz-2172110847",
+   "title": "Ostre Pestki",
+   "artist": "Malik Montana",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "feat": [
+    "NLE Choppa"
+   ],
+   "deezerId": 2172110847,
+   "link": "https://www.deezer.com/track/2172110847",
+   "pos": 129
+  },
+  {
+   "id": "dz-1116642442",
+   "title": "DRUECK",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
-    "Young Leosia",
-    "FRNKIE"
+    "Maaf"
    ],
-   "deezerId": 3951659271,
-   "link": "https://www.deezer.com/track/3951659271",
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642442,
+   "link": "https://www.deezer.com/track/1116642442",
    "pos": 130
   },
   {
@@ -8551,6 +11133,20 @@
    "pos": 130
   },
   {
+   "id": "dz-2974995811",
+   "title": "Sos mula",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Białas"
+   ],
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995811,
+   "link": "https://www.deezer.com/track/2974995811",
+   "pos": 130
+  },
+  {
    "id": "dz-2129675917",
    "title": "Dysze",
    "artist": "OKI",
@@ -8558,6 +11154,19 @@
    "albumYear": 2020,
    "deezerId": 2129675917,
    "link": "https://www.deezer.com/track/2129675917",
+   "pos": 131
+  },
+  {
+   "id": "dz-3951659271",
+   "title": "FREAK",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Young Leosia",
+    "FRNKIE"
+   ],
+   "deezerId": 3951659271,
+   "link": "https://www.deezer.com/track/3951659271",
    "pos": 131
   },
   {
@@ -8573,6 +11182,21 @@
    "pos": 131
   },
   {
+   "id": "dz-3173774851",
+   "title": "RODEO!",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774851,
+   "link": "https://www.deezer.com/track/3173774851",
+   "pos": 131
+  },
+  {
    "id": "dz-2168393387",
    "title": "Na jedna karte",
    "artist": "Malik Montana",
@@ -8584,19 +11208,20 @@
    "link": "https://www.deezer.com/track/2168393387",
    "album": "Adwokat Diabla",
    "albumYear": 2023,
-   "pos": 131
+   "pos": 132
   },
   {
-   "id": "dz-2244373137",
-   "title": "Nie ma sprawy",
-   "artist": "Diho",
+   "id": "dz-2975000611",
+   "title": "Parę K",
+   "artist": "White 2115",
    "mains": [
-    "Diho",
-    "Malik Montana",
-    "Kaz Bałagane"
+    "White 2115",
+    "Białas"
    ],
-   "deezerId": 2244373137,
-   "link": "https://www.deezer.com/track/2244373137",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000611,
+   "link": "https://www.deezer.com/track/2975000611",
    "pos": 132
   },
   {
@@ -8624,6 +11249,29 @@
    "pos": 132
   },
   {
+   "id": "dz-2974995781",
+   "title": "Jim Morrison",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995781,
+   "link": "https://www.deezer.com/track/2974995781",
+   "pos": 133
+  },
+  {
+   "id": "dz-2244373137",
+   "title": "Nie ma sprawy",
+   "artist": "Diho",
+   "mains": [
+    "Diho",
+    "Malik Montana",
+    "Kaz Bałagane"
+   ],
+   "deezerId": 2244373137,
+   "link": "https://www.deezer.com/track/2244373137",
+   "pos": 133
+  },
+  {
    "id": "dz-2015518707",
    "title": "Tjt",
    "artist": "OKI",
@@ -8635,19 +11283,6 @@
    "albumYear": 2018,
    "deezerId": 2015518707,
    "link": "https://www.deezer.com/track/2015518707",
-   "pos": 133
-  },
-  {
-   "id": "dz-3073423071",
-   "title": "TRENINGOWY DRES",
-   "artist": "Francuz Mordo",
-   "mains": [
-    "Francuz Mordo",
-    "Malik Montana",
-    "Sebz Beats"
-   ],
-   "deezerId": 3073423071,
-   "link": "https://www.deezer.com/track/3073423071",
    "pos": 133
   },
   {
@@ -8671,20 +11306,6 @@
    "pos": 134
   },
   {
-   "id": "dz-1670073262",
-   "title": "Miliony kraść",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Diho"
-   ],
-   "album": "Naaajak",
-   "albumYear": 2016,
-   "deezerId": 1670073262,
-   "link": "https://www.deezer.com/track/1670073262",
-   "pos": 134
-  },
-  {
    "id": "dz-2007789207",
    "title": "Pokolenie 98",
    "artist": "OKI",
@@ -8692,6 +11313,34 @@
    "albumYear": 2019,
    "deezerId": 2007789207,
    "link": "https://www.deezer.com/track/2007789207",
+   "pos": 134
+  },
+  {
+   "id": "dz-3214480221",
+   "title": "Stara fura",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480221,
+   "link": "https://www.deezer.com/track/3214480221",
+   "pos": 134
+  },
+  {
+   "id": "dz-3073423071",
+   "title": "TRENINGOWY DRES",
+   "artist": "Francuz Mordo",
+   "mains": [
+    "Francuz Mordo",
+    "Malik Montana",
+    "Sebz Beats"
+   ],
+   "deezerId": 3073423071,
+   "link": "https://www.deezer.com/track/3073423071",
    "pos": 134
   },
   {
@@ -8705,16 +11354,27 @@
    "pos": 135
   },
   {
-   "id": "dz-2031788347",
-   "title": "Na raz",
+   "id": "dz-2972358661",
+   "title": "DMC",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358661,
+   "link": "https://www.deezer.com/track/2972358661",
+   "pos": 135
+  },
+  {
+   "id": "dz-1670073262",
+   "title": "Miliony kraść",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
-    "Kazior",
-    "SRNO"
+    "Diho"
    ],
-   "deezerId": 2031788347,
-   "link": "https://www.deezer.com/track/2031788347",
+   "album": "Naaajak",
+   "albumYear": 2016,
+   "deezerId": 1670073262,
+   "link": "https://www.deezer.com/track/1670073262",
    "pos": 135
   },
   {
@@ -8756,13 +11416,26 @@
    "pos": 136
   },
   {
-   "id": "dz-1859641497",
-   "title": "Wjazd",
+   "id": "dz-2031788347",
+   "title": "Na raz",
    "artist": "Malik Montana",
-   "deezerId": 1859641497,
-   "link": "https://www.deezer.com/track/1859641497",
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
+   "mains": [
+    "Malik Montana",
+    "Kazior",
+    "SRNO"
+   ],
+   "deezerId": 2031788347,
+   "link": "https://www.deezer.com/track/2031788347",
+   "pos": 136
+  },
+  {
+   "id": "dz-2974996281",
+   "title": "Sąsiedzi",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996281,
+   "link": "https://www.deezer.com/track/2974996281",
    "pos": 136
   },
   {
@@ -8780,6 +11453,56 @@
    "pos": 137
   },
   {
+   "id": "dz-3019735511",
+   "title": "Kwestia Nastawienia",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735511,
+   "link": "https://www.deezer.com/track/3019735511",
+   "pos": 137
+  },
+  {
+   "id": "dz-3214480261",
+   "title": "Pull Up",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Viki Gabor",
+    "Pedro",
+    "SHYY BEATS"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480261,
+   "link": "https://www.deezer.com/track/3214480261",
+   "pos": 137
+  },
+  {
+   "id": "dz-1859641497",
+   "title": "Wjazd",
+   "artist": "Malik Montana",
+   "deezerId": 1859641497,
+   "link": "https://www.deezer.com/track/1859641497",
+   "album": "Adwokat Diabla",
+   "albumYear": 2023,
+   "pos": 137
+  },
+  {
+   "id": "dz-2974996271",
+   "title": "Buch na dwóch",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Białas"
+   ],
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996271,
+   "link": "https://www.deezer.com/track/2974996271",
+   "pos": 138
+  },
+  {
    "id": "dz-2555982352",
    "title": "Karuzela",
    "artist": "GM2L",
@@ -8795,29 +11518,6 @@
    "albumYear": 2023,
    "deezerId": 2555982352,
    "link": "https://www.deezer.com/track/2555982352",
-   "pos": 137
-  },
-  {
-   "id": "dz-3019735511",
-   "title": "Kwestia Nastawienia",
-   "artist": "Otsochodzi",
-   "album": "Slam",
-   "albumYear": 2016,
-   "deezerId": 3019735511,
-   "link": "https://www.deezer.com/track/3019735511",
-   "pos": 137
-  },
-  {
-   "id": "dz-2409578115",
-   "title": "Mitoman",
-   "artist": "Niza",
-   "mains": [
-    "Niza",
-    "KD-Beatz",
-    "Malik Montana"
-   ],
-   "deezerId": 2409578115,
-   "link": "https://www.deezer.com/track/2409578115",
    "pos": 138
   },
   {
@@ -8831,17 +11531,30 @@
    "pos": 138
   },
   {
-   "id": "dz-1116642432",
-   "title": "KHUDA",
-   "artist": "Malik Montana",
+   "id": "dz-2409578115",
+   "title": "Mitoman",
+   "artist": "Niza",
    "mains": [
-    "Malik Montana",
-    "Bedoes 2115"
+    "Niza",
+    "KD-Beatz",
+    "Malik Montana"
    ],
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642432,
-   "link": "https://www.deezer.com/track/1116642432",
+   "deezerId": 2409578115,
+   "link": "https://www.deezer.com/track/2409578115",
+   "pos": 139
+  },
+  {
+   "id": "dz-2843970692",
+   "title": "Nawiedzony dom",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "deezerId": 2843970692,
+   "link": "https://www.deezer.com/track/2843970692",
+   "album": "ROCKST4R",
+   "albumYear": 2025,
    "pos": 139
   },
   {
@@ -8863,16 +11576,6 @@
    "pos": 139
   },
   {
-   "id": "dz-1116642522",
-   "title": "AHA",
-   "artist": "Malik Montana",
-   "album": "Import / Export",
-   "albumYear": 2019,
-   "deezerId": 1116642522,
-   "link": "https://www.deezer.com/track/1116642522",
-   "pos": 140
-  },
-  {
    "id": "dz-1861669237",
    "title": "Intro 2021",
    "artist": "Otsochodzi",
@@ -8881,6 +11584,45 @@
    "deezerId": 1861669237,
    "link": "https://www.deezer.com/track/1861669237",
    "pos": 140
+  },
+  {
+   "id": "dz-1116642432",
+   "title": "KHUDA",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Bedoes 2115"
+   ],
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642432,
+   "link": "https://www.deezer.com/track/1116642432",
+   "pos": 140
+  },
+  {
+   "id": "dz-3214480191",
+   "title": "W dół",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro",
+    "DKanee"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480191,
+   "link": "https://www.deezer.com/track/3214480191",
+   "pos": 140
+  },
+  {
+   "id": "dz-1116642522",
+   "title": "AHA",
+   "artist": "Malik Montana",
+   "album": "Import / Export",
+   "albumYear": 2019,
+   "deezerId": 1116642522,
+   "link": "https://www.deezer.com/track/1116642522",
+   "pos": 141
   },
   {
    "id": "dz-2293768875",
@@ -8895,6 +11637,30 @@
    "pos": 141
   },
   {
+   "id": "dz-2972358691",
+   "title": "Nie Chcę",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358691,
+   "link": "https://www.deezer.com/track/2972358691",
+   "pos": 141
+  },
+  {
+   "id": "dz-3214480181",
+   "title": "Czas na mnie",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Mercury"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480181,
+   "link": "https://www.deezer.com/track/3214480181",
+   "pos": 142
+  },
+  {
    "id": "dz-2563695462",
    "title": "Spaceship",
    "artist": "Malik Montana",
@@ -8906,7 +11672,7 @@
    "link": "https://www.deezer.com/track/2563695462",
    "album": "Export/Import",
    "albumYear": 2024,
-   "pos": 141
+   "pos": 142
   },
   {
    "id": "dz-3019724301",
@@ -8916,16 +11682,6 @@
    "albumYear": 2017,
    "deezerId": 3019724301,
    "link": "https://www.deezer.com/track/3019724301",
-   "pos": 142
-  },
-  {
-   "id": "dz-3899829981",
-   "title": "Tango",
-   "artist": "Malik Montana",
-   "album": "GIFT",
-   "albumYear": 2026,
-   "deezerId": 3899829981,
-   "link": "https://www.deezer.com/track/3899829981",
    "pos": 142
   },
   {
@@ -8944,6 +11700,26 @@
    "pos": 143
   },
   {
+   "id": "dz-3899829981",
+   "title": "Tango",
+   "artist": "Malik Montana",
+   "album": "GIFT",
+   "albumYear": 2026,
+   "deezerId": 3899829981,
+   "link": "https://www.deezer.com/track/3899829981",
+   "pos": 143
+  },
+  {
+   "id": "dz-3441862851",
+   "title": "Wieczny student",
+   "artist": "White 2115",
+   "album": "ROCKST4R DELUXE",
+   "albumYear": 2025,
+   "deezerId": 3441862851,
+   "link": "https://www.deezer.com/track/3441862851",
+   "pos": 143
+  },
+  {
    "id": "dz-2584589432",
    "title": "Niebezpiecznie",
    "artist": "Malik Montana",
@@ -8955,7 +11731,21 @@
    "link": "https://www.deezer.com/track/2584589432",
    "album": "Export/Import",
    "albumYear": 2024,
-   "pos": 143
+   "pos": 144
+  },
+  {
+   "id": "dz-3173774871",
+   "title": "Ze łzami Ci do twarzy",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "1olliee"
+   ],
+   "album": "ROCKST4R",
+   "albumYear": 2025,
+   "deezerId": 3173774871,
+   "link": "https://www.deezer.com/track/3173774871",
+   "pos": 144
   },
   {
    "id": "dz-1116642562",
@@ -8969,7 +11759,17 @@
    "albumYear": 2019,
    "deezerId": 1116642562,
    "link": "https://www.deezer.com/track/1116642562",
-   "pos": 144
+   "pos": 145
+  },
+  {
+   "id": "dz-2972358621",
+   "title": "Młody Książę",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358621,
+   "link": "https://www.deezer.com/track/2972358621",
+   "pos": 145
   },
   {
    "id": "dz-1986112037",
@@ -8982,7 +11782,21 @@
    ],
    "deezerId": 1986112037,
    "link": "https://www.deezer.com/track/1986112037",
-   "pos": 145
+   "pos": 146
+  },
+  {
+   "id": "dz-3214480171",
+   "title": "Intro",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Pedro"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480171,
+   "link": "https://www.deezer.com/track/3214480171",
+   "pos": 146
   },
   {
    "id": "dz-1116642122",
@@ -8995,7 +11809,32 @@
    ],
    "deezerId": 1116642122,
    "link": "https://www.deezer.com/track/1116642122",
-   "pos": 146
+   "pos": 147
+  },
+  {
+   "id": "dz-3401239691",
+   "title": "RELAX",
+   "artist": "Asster",
+   "mains": [
+    "Asster",
+    "lohleq",
+    "White 2115"
+   ],
+   "deezerId": 3401239691,
+   "link": "https://www.deezer.com/track/3401239691",
+   "pos": 147
+  },
+  {
+   "id": "dz-2970220911",
+   "title": "Kimś",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Young Multi"
+   ],
+   "deezerId": 2970220911,
+   "link": "https://www.deezer.com/track/2970220911",
+   "pos": 148
   },
   {
    "id": "dz-1116638982",
@@ -9008,7 +11847,17 @@
    ],
    "deezerId": 1116638982,
    "link": "https://www.deezer.com/track/1116638982",
-   "pos": 147
+   "pos": 148
+  },
+  {
+   "id": "dz-2975000651",
+   "title": "2020",
+   "artist": "White 2115",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
+   "deezerId": 2975000651,
+   "link": "https://www.deezer.com/track/2975000651",
+   "pos": 149
   },
   {
    "id": "dz-2747553061",
@@ -9020,7 +11869,22 @@
    ],
    "deezerId": 2747553061,
    "link": "https://www.deezer.com/track/2747553061",
-   "pos": 148
+   "pos": 149
+  },
+  {
+   "id": "dz-2974995271",
+   "title": "Czysty diament",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115",
+    "Lanek"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995271,
+   "link": "https://www.deezer.com/track/2974995271",
+   "pos": 150
   },
   {
    "id": "dz-3899829991",
@@ -9030,7 +11894,7 @@
    "albumYear": 2026,
    "deezerId": 3899829991,
    "link": "https://www.deezer.com/track/3899829991",
-   "pos": 149
+   "pos": 150
   },
   {
    "id": "dz-1116638892",
@@ -9040,7 +11904,29 @@
    "albumYear": 2018,
    "deezerId": 1116638892,
    "link": "https://www.deezer.com/track/1116638892",
-   "pos": 150
+   "pos": 151
+  },
+  {
+   "id": "dz-3089786751",
+   "title": "LONDON EYE",
+   "artist": "slowez",
+   "mains": [
+    "slowez",
+    "White 2115",
+    "Polak GBP",
+    "Pedro"
+   ],
+   "deezerId": 3089786751,
+   "link": "https://www.deezer.com/track/3089786751",
+   "pos": 151
+  },
+  {
+   "id": "dz-2970214761",
+   "title": "Nie ma boga",
+   "artist": "White 2115",
+   "deezerId": 2970214761,
+   "link": "https://www.deezer.com/track/2970214761",
+   "pos": 152
   },
   {
    "id": "dz-3899829961",
@@ -9050,7 +11936,7 @@
    "albumYear": 2026,
    "deezerId": 3899829961,
    "link": "https://www.deezer.com/track/3899829961",
-   "pos": 151
+   "pos": 152
   },
   {
    "id": "dz-1473432082",
@@ -9060,7 +11946,27 @@
    "link": "https://www.deezer.com/track/1473432082",
    "album": "Adwokat Diabla",
    "albumYear": 2023,
-   "pos": 152
+   "pos": 153
+  },
+  {
+   "id": "dz-2974996301",
+   "title": "Śliczny chłopiec",
+   "artist": "White 2115",
+   "album": "Pretty Boy",
+   "albumYear": 2022,
+   "deezerId": 2974996301,
+   "link": "https://www.deezer.com/track/2974996301",
+   "pos": 153
+  },
+  {
+   "id": "dz-2972358681",
+   "title": "Na Zawsze",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358681,
+   "link": "https://www.deezer.com/track/2972358681",
+   "pos": 154
   },
   {
    "id": "dz-2172110817",
@@ -9074,7 +11980,17 @@
    "albumYear": 2023,
    "deezerId": 2172110817,
    "link": "https://www.deezer.com/track/2172110817",
-   "pos": 153
+   "pos": 154
+  },
+  {
+   "id": "dz-2974995831",
+   "title": "Legenda",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995831,
+   "link": "https://www.deezer.com/track/2974995831",
+   "pos": 155
   },
   {
    "id": "dz-1116642392",
@@ -9088,7 +12004,7 @@
    "albumYear": 2019,
    "deezerId": 1116642392,
    "link": "https://www.deezer.com/track/1116642392",
-   "pos": 154
+   "pos": 155
   },
   {
    "id": "dz-1116642592",
@@ -9098,7 +12014,21 @@
    "albumYear": 2019,
    "deezerId": 1116642592,
    "link": "https://www.deezer.com/track/1116642592",
-   "pos": 155
+   "pos": 156
+  },
+  {
+   "id": "dz-2974995221",
+   "title": "Pierwszy słońca blask",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995221,
+   "link": "https://www.deezer.com/track/2974995221",
+   "pos": 156
   },
   {
    "id": "dz-2121975167",
@@ -9112,7 +12042,17 @@
    "link": "https://www.deezer.com/track/2121975167",
    "album": "Adwokat Diabla",
    "albumYear": 2023,
-   "pos": 156
+   "pos": 157
+  },
+  {
+   "id": "dz-2972358741",
+   "title": "Wampir",
+   "artist": "White 2115",
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358741,
+   "link": "https://www.deezer.com/track/2972358741",
+   "pos": 157
   },
   {
    "id": "dz-1116642472",
@@ -9126,21 +12066,14 @@
    "albumYear": 2019,
    "deezerId": 1116642472,
    "link": "https://www.deezer.com/track/1116642472",
-   "pos": 157
+   "pos": 158
   },
   {
-   "id": "dz-2172111017",
-   "title": "Lobby",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Dopebwoy",
-    "Pezet"
-   ],
-   "album": "Adwokat Diabla",
-   "albumYear": 2023,
-   "deezerId": 2172111017,
-   "link": "https://www.deezer.com/track/2172111017",
+   "id": "dz-2970219111",
+   "title": "Pół życia",
+   "artist": "White 2115",
+   "deezerId": 2970219111,
+   "link": "https://www.deezer.com/track/2970219111",
    "pos": 158
   },
   {
@@ -9153,6 +12086,16 @@
    ],
    "deezerId": 1091416372,
    "link": "https://www.deezer.com/track/1091416372",
+   "pos": 159
+  },
+  {
+   "id": "dz-2972348391",
+   "title": "Krzyki na blokach",
+   "artist": "White 2115",
+   "deezerId": 2972348391,
+   "link": "https://www.deezer.com/track/2972348391",
+   "album": "Rockstar: Do zachodu słońca",
+   "albumYear": 2020,
    "pos": 159
   },
   {
@@ -9171,6 +12114,14 @@
    "pos": 160
   },
   {
+   "id": "dz-2970207801",
+   "title": "Traproom",
+   "artist": "White 2115",
+   "deezerId": 2970207801,
+   "link": "https://www.deezer.com/track/2970207801",
+   "pos": 160
+  },
+  {
    "id": "dz-1116638952",
    "title": "BABY SAME PRZYJDA",
    "artist": "Malik Montana",
@@ -9178,6 +12129,21 @@
    "albumYear": 2018,
    "deezerId": 1116638952,
    "link": "https://www.deezer.com/track/1116638952",
+   "pos": 161
+  },
+  {
+   "id": "dz-2974995191",
+   "title": "Nie lubię ku",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115",
+    "Lanek"
+   ],
+   "album": "Diamentowy Las",
+   "albumYear": 2021,
+   "deezerId": 2974995191,
+   "link": "https://www.deezer.com/track/2974995191",
    "pos": 161
   },
   {
@@ -9196,6 +12162,16 @@
    "pos": 162
   },
   {
+   "id": "dz-2974995701",
+   "title": "Balmain",
+   "artist": "White 2115",
+   "album": "Rockstar",
+   "albumYear": 2018,
+   "deezerId": 2974995701,
+   "link": "https://www.deezer.com/track/2974995701",
+   "pos": 163
+  },
+  {
    "id": "dz-2172110897",
    "title": "Pressure Makes Diamonds",
    "artist": "Malik Montana",
@@ -9209,6 +12185,19 @@
    "deezerId": 2172110897,
    "link": "https://www.deezer.com/track/2172110897",
    "pos": 163
+  },
+  {
+   "id": "dz-2972343151",
+   "title": "Botoks",
+   "artist": "Białas",
+   "mains": [
+    "Białas",
+    "White 2115",
+    "Wroobel"
+   ],
+   "deezerId": 2972343151,
+   "link": "https://www.deezer.com/track/2972343151",
+   "pos": 164
   },
   {
    "id": "dz-1981331747",
@@ -9226,6 +12215,18 @@
    "pos": 164
   },
   {
+   "id": "dz-2970220941",
+   "title": "Mr. Deeds",
+   "artist": "Moli",
+   "mains": [
+    "Moli",
+    "White 2115"
+   ],
+   "deezerId": 2970220941,
+   "link": "https://www.deezer.com/track/2970220941",
+   "pos": 165
+  },
+  {
    "id": "dz-2405435485",
    "title": "Robię Yeah",
    "artist": "K Koke",
@@ -9238,6 +12239,20 @@
    "pos": 165
   },
   {
+   "id": "dz-3214480211",
+   "title": "Ciągnie Cię do mnie",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Beteo"
+   ],
+   "album": "BENTLEY MUSIC MIXTAPE",
+   "albumYear": 2025,
+   "deezerId": 3214480211,
+   "link": "https://www.deezer.com/track/3214480211",
+   "pos": 166
+  },
+  {
    "id": "dz-1116642482",
    "title": "Za pasem",
    "artist": "Malik Montana",
@@ -9248,6 +12263,20 @@
    "pos": 166
   },
   {
+   "id": "dz-2972358731",
+   "title": "M550i",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PlanBe"
+   ],
+   "album": "Młody Książę",
+   "albumYear": 2019,
+   "deezerId": 2972358731,
+   "link": "https://www.deezer.com/track/2972358731",
+   "pos": 167
+  },
+  {
    "id": "dz-1116638912",
    "title": "MUFASA",
    "artist": "Malik Montana",
@@ -9256,6 +12285,19 @@
    "deezerId": 1116638912,
    "link": "https://www.deezer.com/track/1116638912",
    "pos": 167
+  },
+  {
+   "id": "dz-2791687752",
+   "title": "Dzwoni telefonik",
+   "artist": "Dobry Dzieciak",
+   "mains": [
+    "Dobry Dzieciak",
+    "White 2115",
+    "WOWO"
+   ],
+   "deezerId": 2791687752,
+   "link": "https://www.deezer.com/track/2791687752",
+   "pos": 168
   },
   {
    "id": "dz-2059117407",
@@ -9281,6 +12323,19 @@
    "albumYear": 2023,
    "deezerId": 2172110947,
    "link": "https://www.deezer.com/track/2172110947",
+   "pos": 169
+  },
+  {
+   "id": "dz-3717828442",
+   "title": "Happy New Year Freestyle 2",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Palar",
+    "slowez"
+   ],
+   "deezerId": 3717828442,
+   "link": "https://www.deezer.com/track/3717828442",
    "pos": 169
   },
   {
