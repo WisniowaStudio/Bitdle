@@ -61,6 +61,8 @@ async function findArtist(name) {
 
 const tracks = new Map(); // klucz: główny wykonawca|tytuł
 const artists = [];
+const artistIds = {};
+const albumIds = {};
 
 async function addTrack(t, ctx, base) {
   if (t.readable === false || !t.preview) return;
@@ -98,13 +100,16 @@ async function addTrack(t, ctx, base) {
 for (const name of cfg.artists) {
   const a = await findArtist(name);
   artists.push(a.name);
+  artistIds[a.name] = a.id;
   // albumy od najstarszych, żeby utwór przypisać do oryginalnego wydania, a nie do deluxe
   const albums = (await all(`/artist/${a.id}/albums`))
     .filter((al) => al.record_type !== 'compile')
     .sort((x, y) => (x.release_date || '').localeCompare(y.release_date || ''));
   for (const al of albums) {
     const year = Number((al.release_date || '').slice(0, 4)) || undefined;
-    const ctx = al.record_type === 'single' ? {} : { album: al.title.replace(/\s*\((deluxe|bonus)[^)]*\)/i, '').trim(), year };
+    const title = al.title.replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/i, '').trim();
+    const ctx = al.record_type === 'single' ? {} : { album: title, year };
+    if (ctx.album && !albumIds[title]) albumIds[title] = al.id;
     for (const t of await all(`/album/${al.id}/tracks`)) await addTrack(t, ctx, a.name);
   }
   // topka: tu są featy u innych wykonawców (bez albumu – trafiają do „Featy”)
@@ -135,6 +140,8 @@ const out = {
   artists,
   top: TOP,
   albumYears,
+  artistIds,
+  albumIds,
   tracks: list,
 };
 writeFileSync(new URL('../data/tracks.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');

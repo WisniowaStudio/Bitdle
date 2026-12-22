@@ -49,11 +49,15 @@ export interface WersEntry {
 }
 
 export interface Library {
+  updated?: string;
   /** Wykonawcy z listy bazowej (karty w wyborze). */
   artists: string[];
   /** Progi poziomów: pos < easy → łatwy, pos < mid → średni, reszta → trudny. */
   top: { easy: number; mid: number };
   albumYears: Record<string, number>;
+  /** id Deezera – zdjęcia i okładki ładujemy wprost z api.deezer.com/…/image, bez zapisywania. */
+  artistIds?: Record<string, number>;
+  albumIds?: Record<string, number>;
   tracks: Track[];
 }
 
