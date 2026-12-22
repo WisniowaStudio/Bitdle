@@ -487,6 +487,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
               <RevealCard info={info} win={win} tries={tries.length} onResult={() => setModal('result')} next={revealNext} />
             ) : (
               <GuessBar
+                key={`${mode}:${kind}:${item.title}`}
                 wers={kind === 'wers'}
                 disabled={done}
                 skipLabel={skipLabel}
