@@ -1,23 +1,27 @@
+import type { ReactNode } from 'react';
 import s from './TopBar.module.css';
 
 interface Props {
+  /** Ogień z serią obok logo. */
+  children?: ReactNode;
   onRules: () => void;
   onStats: () => void;
   onTheme: () => void;
 }
 
-export default function TopBar({ onRules, onStats, onTheme }: Props) {
+export default function TopBar({ children, onRules, onStats, onTheme }: Props) {
   return (
     <header className={s.top}>
       <div className={s.logo} aria-label="bitdle">
         <span className="disp">bitdle</span>
         <i className={s.dot} aria-hidden="true" />
       </div>
+      {children}
       <nav className={s.nav}>
         <button type="button" className={s.tl} onClick={onRules}>
           zasady
         </button>
-        <button type="button" className={s.tl} onClick={onStats}>
+        <button type="button" className={`${s.tl} ${s.st}`} onClick={onStats}>
           wyniki
         </button>
         <button type="button" className={s.ib} onClick={onTheme} aria-label="Przełącz motyw" title="Motyw">

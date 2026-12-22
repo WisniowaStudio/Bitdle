@@ -8,11 +8,12 @@ import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
 import { poolFor, type DailyPicks } from '@/lib/pick';
-import { store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
+import { liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
 import { closeEnough, hash, norm, num, plural } from '@/lib/text';
 import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
+import Flame, { type FlameFx } from './Flame';
 import { DailyBar, EndlessBar, type LevelMark } from './Levels';
 import PickButton from './PickButton';
 import AudioClue from './game/AudioClue';
@@ -59,6 +60,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const [streak, setStreak] = useState(0);
   const [over, setOver] = useState(false);
   const [msg, setMsg] = useState('');
+  const [flameFx, setFlameFx] = useState<FlameFx | null>(null);
   const [finale, setFinale] = useState<FinaleInfo | null>(null);
   const [toast, setToast] = useState('');
   const [shakeKey, setShakeKey] = useState(0);
@@ -170,6 +172,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     setModal((m) => (m === 'result' || m === 'confirm' ? null : m));
     setMsg('');
     setStreak(0);
+    setFlameFx(null);
     setOver(false);
     used.current.clear();
     loadId.current++;
@@ -267,17 +270,26 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const gridOf = (t: Try[], n = max): GridCell[] => Array.from({ length: n }, (_, i) => t[i]?.r || '');
 
-  const updateStats = (k: Kind, won: boolean, firstOfDay: boolean) => {
+  /** Ogień: bucha, gdy seria rośnie, gaśnie, gdy przepada. */
+  const burn = (before: number, after: number) => {
+    const type = after > before ? 'up' : before > 0 && !after ? 'out' : null;
+    if (type) setFlameFx((f) => ({ type, id: (f?.id || 0) + 1 }));
+  };
+
+  /** Codzienna seria = dni z rzędu z co najmniej jednym trafieniem. Gaśnie, gdy cały dzień jest przegrany. */
+  const updateStats = (k: Kind, won: boolean, firstOfDay: boolean, dayLost: boolean) => {
     const key = 'stats:' + k;
-    const st = store.get<Stats>(key, EMPTY_STATS);
+    const st = { ...store.get<Stats>(key, EMPTY_STATS) };
+    const before = liveStreak(st, today, day.yesterday);
     if (firstOfDay) st.played++;
     if (won && st.last !== today) {
       st.wins++;
       st.streak = st.last === day.yesterday ? st.streak + 1 : 1;
       st.max = Math.max(st.max, st.streak);
       st.last = today;
-    } else if (!won && k !== 'wers') st.streak = 0;
+    } else if (dayLost && st.last !== today) st.streak = 0;
     store.set(key, st);
+    burn(before, liveStreak(st, today, day.yesterday));
   };
 
   /** Napisy do animacji końca rundy. */
@@ -307,6 +319,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (mode === 'endless') {
       const ns = nextStreak;
       setStreak(ns);
+      burn(streak, won ? ns : 0);
       if (!won) setOver(true);
       if (ns > store.get<number>(bestKey, 0)) store.set(bestKey, ns);
     } else if (kind === 'wers') {
@@ -314,10 +327,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       const rows = [...res, row];
       store.set(wkey, { res: rows });
       setRes(rows);
-      updateStats('wers', won || rows.some((x) => x.pts > 0), rows.length === 1);
+      const anyWin = rows.some((x) => x.pts > 0);
+      updateStats('wers', anyWin, rows.length === 1, rows.length >= 3 && !anyWin);
     } else {
       store.set(dkey(kind, dlvl), { done: true, win: won, tries: t } satisfies DailyResult);
-      updateStats(kind, won, true);
+      const lost = LEVELS.every((l) => {
+        const d = store.get<DailyResult | null>(dkey(kind, l), null);
+        return d?.done && !d.win;
+      });
+      updateStats(kind, won, true, lost);
     }
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
       resultTimer.current = setTimeout(() => setModal('result'), 350);
@@ -432,7 +450,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       win,
       triesText: `Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
       grid: g,
-      streak: dailyStats.streak,
+      streak: liveStreak(dailyStats, today, day.yesterday),
       best: dailyStats.max || 0,
       next: nextLevel ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, level: nextLevel } : undefined,
     };
@@ -510,7 +528,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     const st = store.get<Stats>('stats:' + k, EMPTY_STATS);
     let best = 0;
     for (const l of ['easy', 'mid', 'hard', 'mix']) best = Math.max(best, store.get<number>(`bestS:${k}:${l}`, 0));
-    return { played: st.played, streak: st.streak, max: st.max || 0, endlessBest: best };
+    return { played: st.played, streak: liveStreak(st, today, day.yesterday), max: st.max || 0, endlessBest: best };
   };
 
   const pickThumbs = (() => {
@@ -541,9 +559,18 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, onClick: () => setDlvl(nextLevel) }
           : undefined;
 
+  const flameCount = mode === 'endless' ? (over ? 0 : streak) : liveStreak(dailyStats, today, day.yesterday);
+  const flameState = !flameCount ? 'out' : mode === 'daily' && dailyStats.last !== today ? 'wait' : 'lit';
+  const flameLabel =
+    mode === 'endless'
+      ? `Aktualna seria: ${flameCount}`
+      : `${KIND_LABEL[kind]}, seria: ${flameCount} ${plural(flameCount, 'dzień', 'dni', 'dni')}${flameState === 'wait' ? '. Traf dziś, żeby nie zgasła' : ''}`;
+
   return (
     <div className={s.app} style={{ '--lv': LEVEL_COLOR[finaleLevel], '--on-lv': finaleLevel === 'hard' || finaleLevel === 'mix' ? '#f2f0ea' : '#151515' } as CSSProperties}>
-      <TopBar onRules={() => setModal('rules')} onStats={() => setModal('stats')} onTheme={toggleTheme} />
+      <TopBar onRules={() => setModal('rules')} onStats={() => setModal('stats')} onTheme={toggleTheme}>
+        <Flame count={flameCount} state={flameState} label={flameLabel} fx={flameFx} onClick={() => setModal('stats')} />
+      </TopBar>
       <ModeSwitch mode={mode} onChange={setMode} />
       <KindTabs kind={kind} onChange={setKind} />
 
@@ -558,7 +585,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
             text={pickText}
             onClick={() => setModal('pick')}
           />
-          <EndlessBar streak={streak} best={store.get<number>(bestKey, 0)} current={lvl} onPick={setLvl} />
+          <EndlessBar best={store.get<number>(bestKey, 0)} current={lvl} onPick={setLvl} />
         </>
       )}
 

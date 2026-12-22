@@ -42,4 +42,8 @@ export interface Stats {
   last: string;
 }
 
+/** Seria, która wciąż trwa: ostatnie trafienie dziś albo wczoraj. */
+export const liveStreak = (st: Stats, today: string, yesterday: string): number =>
+  st.last === today || st.last === yesterday ? st.streak : 0;
+
 export const EMPTY_STATS: Stats = { played: 0, wins: 0, streak: 0, max: 0, last: '' };

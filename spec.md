@@ -32,6 +32,7 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
 - Utwór za utworem. **Jedno życie** – jedna przegrana runda kończy grę.
 - Poziomy: **Łatwy, Średni, Trudny, Mix**. **Mix = losowo ze wszystkich poziomów** (bez rosnącej trudności).
 - Utwory nie powtarzają się, dopóki pula się nie wyczerpie.
+- Aktualna seria: ogień z liczbą obok logo. W codziennej to dni z rzędu z co najmniej jednym trafieniem w danym rodzaju (kontur = dziś jeszcze nic nie trafione), w Bez końca bieżąca seria.
 - Statystyki: tylko **seria** i **rekord** (najlepsza seria na danym poziomie). **Bez punktów.**
 - Wybór **wykonawców / albumów / singli / featów** (patrz 6) – tylko tutaj.
 - Zmiana wyboru zaczyna nową serię.
@@ -119,7 +120,7 @@ Papier, tusz, wąska wysoka typografia. Jedyny kolor na ekranie to kolor poziomu
 2. **„CODZIENNA  BEZ KOŃCA”**: dwa duże słowa (Big Shoulders 900, wersaliki, rozmiar `clamp(26px, 9vw, 46px)`), aktywne w kolorze tuszu, nieaktywne jasnoszare.
 3. **Zakładki** „Audio · Tekst · Dokończ wers”: zwykły tekst, aktywna podkreślona grubą kreską.
 4. (Bez końca) **prostokąt wyboru wykonawców**: czarne kwadraciki z inicjałami, „Wykonawcy · 12 utworów”, wybór (np. „Wszyscy”), przycisk „Zmień”.
-5. **Linijka info + poziomy**: po lewej „Utwór dnia #1 · 21 grudnia” albo „Seria 0 · rekord 0”, po prawej przyciski poziomów (na telefonie pod spodem). Aktywny poziom: czarne tło + kwadracik koloru.
+5. **Linijka info + poziomy**: po lewej „Utwór dnia #1 · 21 grudnia” albo „Rekord 0”, po prawej przyciski poziomów (na telefonie pod spodem). Aktywny poziom: czarne tło + kwadracik koloru.
 6. **Gra** (bez ramki karty):
    - Audio: duża liczba długości fragmentu (np. „0,1 sekundy”) z trójkątnym znacznikiem nad falką (styl Songless), **falka dźwięku** (~56 słupków, wzór zależny od utworu; zablokowana część jasna, odblokowana czarna, odtwarzana w kolorze poziomu; podziałki w miejscach progów; „0 s … 15 s”), pod nią duży okrągły przycisk play z pierścieniem postępu w kolorze poziomu (w czasie grania ikona pauzy).
    - Tekst: duży cytat w cudzysłowie „…”, nowe słowo wskakuje animacją; pasek kresek postępu.

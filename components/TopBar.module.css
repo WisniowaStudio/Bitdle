@@ -99,3 +99,20 @@
     display: block;
   }
 }
+
+@media (max-width: 380px) {
+  .nav {
+    gap: 0;
+  }
+  .tl {
+    padding: 0 6px;
+    font-size: 13px;
+  }
+}
+
+/* najwęższe telefony: wyniki otwiera ogień */
+@media (max-width: 340px) {
+  .st {
+    display: none;
+  }
+}

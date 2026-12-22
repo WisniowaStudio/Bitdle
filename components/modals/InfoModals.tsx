@@ -27,6 +27,11 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
           odsłania podpowiedź w luce: najpierw liczbę słów, potem liczbę liter, potem pierwsze litery. Literówki i brak
           polskich znaków są wybaczane.
         </p>
+        <h3>Ogień</h3>
+        <p>
+          Liczba przy ogniu to twoja seria. W codziennej to dni z rzędu, w które trafiasz co najmniej raz, osobno dla każdego
+          trybu. Sam kontur płomienia znaczy, że dziś jeszcze nic nie trafiłeś. W Bez końca to utwory z rzędu.
+        </p>
         <h3>Trudność</h3>
         <p>Zależy od popularności utworu: łatwy to największe hity.</p>
         <h3>Bez końca</h3>

@@ -47,14 +47,12 @@ export function DailyBar({
   );
 }
 
-/** Bez końca: „Seria 0 · rekord 0” + Łatwy/Średni/Trudny/Mix. */
+/** Bez końca: „Rekord 0” (aktualna seria jest przy ogniu w górnym pasku) + Łatwy/Średni/Trudny/Mix. */
 export function EndlessBar({
-  streak,
   best,
   current,
   onPick,
 }: {
-  streak: number;
   best: number;
   current: EndlessLevel;
   onPick: (l: EndlessLevel) => void;
@@ -63,7 +61,7 @@ export function EndlessBar({
     <div className={s.bar}>
       <div className={s.info}>
         <span>
-          Seria <b>{streak}</b> · rekord <b>{best}</b>
+          Rekord <b>{best}</b>
         </span>
       </div>
       <div className={s.levels}>
