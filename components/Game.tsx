@@ -178,7 +178,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         const last = rows[rows.length - 1];
         const base = { tries: last.tr || [], done: true, win: !!last.pts };
         if (LYRICS_ON) return dailyLyrics('wers', 'hard', base);
-        const it = WERSY.find((w) => w.title === last.t) || dailyItem('wers', 'hard', 2);
+        const today3 = dailyItem('wers', 'hard', 2);
+        const it = today3?.title === last.t ? today3 : WERSY.find((w) => w.title === last.t) || today3;
         setRound({ item: it, tries: last.tr || [], done: true, win: !!last.pts });
       } else if (LYRICS_ON) {
         dailyLyrics('wers', LEVELS[rows.length], { tries: sv.cur || [], done: false, win: false });

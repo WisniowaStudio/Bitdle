@@ -20,8 +20,12 @@ export interface DailyPicks {
   wers: (number | null)[];
 }
 
-const pickIndex = <T extends { title: string; pos?: number }>(src: T[], lvl: Level, seed: string): number | null => {
-  const p = poolFor(src, lvl);
+const pickIndex = <T extends { title: string; pos?: number }>(src: T[], lvl: Level, seed: string, taken: (number | null)[] = []): number | null => {
+  // przy małej liczbie wpisów: najpierw poziom, potem cokolwiek, byle bez powtórki tego samego dnia
+  const free = (l: T[]) => l.filter((x) => !taken.includes(src.indexOf(x)));
+  const own = free(poolFor(src, lvl));
+  const rest = own.length ? own : free(src);
+  const p = rest.length ? rest : src;
   if (!p.length) return null;
   return src.indexOf(p[hash(seed) % p.length]);
 };
@@ -33,8 +37,9 @@ export function dailyPicks(date: string): DailyPicks {
   for (const l of LEVELS) {
     const ai = pickIndex(LIB.tracks, l, date + 'audio' + l);
     audio[l] = ai === null ? null : LIB.tracks[ai].id;
-    tekst[l] = pickIndex(TEKST, l, date + 'tekst' + l);
+    tekst[l] = pickIndex(TEKST, l, date + 'tekst' + l, Object.values(tekst));
   }
-  const wers = LEVELS.map((l) => pickIndex(WERSY, l, date + 'w' + l));
+  const wers: (number | null)[] = [];
+  for (const l of LEVELS) wers.push(pickIndex(WERSY, l, date + 'w' + l, wers));
   return { date, audio, tekst, wers };
 }

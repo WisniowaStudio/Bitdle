@@ -1,0 +1,23 @@
+.wrap { max-width: 540px; margin: 0 auto; padding: 28px 20px 64px; }
+.wrap h1, .wrap h2 { font: 900 44px/1 var(--font-disp); text-transform: uppercase; margin: 0 0 8px; }
+.wrap h2 { font-size: 28px; margin-top: 36px; }
+.hint { color: var(--mute); font-size: 14px; margin: 0 0 20px; }
+.wrap label { display: block; font-weight: 600; margin: 18px 0 6px; }
+.wrap input, .wrap textarea { width: 100%; font: inherit; color: inherit; background: var(--bg); border: 2px solid var(--ink); border-radius: 4px; padding: 12px; }
+.wrap textarea { resize: vertical; display: block; }
+.tabs, .gap, .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tabs button, .gap button { border: 1px solid var(--line); }
+.tabs button[aria-pressed='true'], .gap button[aria-pressed='true'], .main { background: var(--ink); color: var(--bg); }
+.gap { margin-top: 12px; }
+.gap span { width: 100%; font-size: 14px; }
+.found { border: 2px solid var(--ink); border-top: 0; }
+.found button { width: 100%; display: flex; justify-content: space-between; gap: 12px; align-items: center; text-align: left; border-radius: 0; border-top: 1px solid var(--line); }
+.found small { color: var(--mute); }
+.status { min-height: 24px; margin: 12px 0; font-size: 14px; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; gap: 12px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 10px 0; }
+.list div { min-width: 0; overflow-wrap: anywhere; }
+.list b, .list span { display: block; }
+.list span { font-size: 14px; color: var(--mute); }
+.steps { padding-left: 20px; }
+.row a { font-weight: 600; padding: 10px; }
