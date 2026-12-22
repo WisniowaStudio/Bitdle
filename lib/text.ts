@@ -62,7 +62,7 @@ export const hash = (s: string): number => {
 };
 
 /** Napis za trafienie: inny dla każdej próby, od najlepszego do ledwo udanego. */
-const PRAISE = ['Legenda', 'Kozak', 'Mocno', 'Nieźle', 'Ledwo', 'Na styk'] as const;
+const PRAISE = ['Legenda', 'Sztos', 'Klasa', 'Nieźle', 'Ledwo', 'Na styk'] as const;
 
 /** Pierwsza próba = pierwszy napis, ostatnia = ostatni; przy innej liczbie prób niż 6 środek się rozkłada. */
 export function praise(n: number, max: number): string {
