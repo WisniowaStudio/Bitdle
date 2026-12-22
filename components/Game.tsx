@@ -300,7 +300,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         ? { win: false, lines: ['Koniec', 'serii'], sub: `seria ${ns}` }
         : { win: false, lines: ['Tym', 'razem', 'nie'] };
     const n = t.length;
-    const lines = n === 1 ? ['Od', 'strzału'] : [praise(n, max)];
+    const lines = [praise(n, max)];
     return {
       win: true,
       lines,
