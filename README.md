@@ -48,6 +48,16 @@ GitHub Pages nie ma serwera, więc utwór dnia liczy się w przeglądarce, ze st
 
 Nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
 
+## Teksty (Tekst i Dokończ wers)
+
+Oba tryby biorą krótkie fragmenty z API [Musixmatch](https://developer.musixmatch.com). Bez klucza pokazują „Teksty wkrótce”.
+
+1. Załóż konto na developer.musixmatch.com i skopiuj klucz API. Sprawdź warunki planu: darmowy jest do użytku niekomercyjnego.
+2. W repo: **Settings → Secrets and variables → Actions → New repository secret**, nazwa `MUSIXMATCH_KEY`.
+3. **Actions → GitHub Pages → Run workflow**.
+
+Strona jest statyczna, więc klucz da się podejrzeć w jej kodzie. Używaj tylko darmowego klucza, bez podpiętej karty. Lokalnie: `NEXT_PUBLIC_MUSIXMATCH_KEY=...` w `.env.local`.
+
 ## Struktura
 
 - `app/`: strony (Next.js, App Router)
@@ -62,4 +72,4 @@ Nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
 
 - Zero utworów, w których Taco Hemingway jest głównym wykonawcą. Featy zostają.
 - Teksty w grze to krótkie fragmenty. Prawa do tekstów i nagrań należą do artystów i wytwórni.
-- Tryby Tekst i Dokończ wers ruszą po dodaniu tekstów do `data/teksty.json`. Teksty muszą pochodzić ze źródła z licencją (np. API dostawcy tekstów), dlatego na razie lista jest pusta.
+- Teksty pochodzą z API Musixmatch i nie są nigdzie zapisywane w repo.

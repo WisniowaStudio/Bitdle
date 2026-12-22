@@ -5,6 +5,7 @@ import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_
 import { albumOf, featOf, LIB, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
+import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { poolFor, type DailyPicks } from '@/lib/pick';
 import { store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
 import { closeEnough, hash, norm, num, plural } from '@/lib/text';
@@ -25,7 +26,7 @@ import ResultModal, { type GridCell, type ResultView } from './modals/ResultModa
 import PickerModal from './modals/PickerModal';
 import s from './Game.module.css';
 
-type Item = (Track | TekstEntry | WersEntry) & { title: string; artist: string };
+type Item = (Track | TekstEntry | WersEntry) & { title: string; artist: string; copyright?: string; pixel?: string };
 type ModalName = null | 'rules' | 'stats' | 'confirm' | 'result' | 'pick';
 
 interface Round {
@@ -58,6 +59,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const [toast, setToast] = useState('');
   const [shakeKey, setShakeKey] = useState(0);
   const [dz, setDz] = useState<{ id: number; data: DeezerTrack | null; err?: boolean } | null>(null);
+  const [load, setLoad] = useState<'' | 'loading' | 'error'>('');
+  const loadId = useRef(0);
   const used = useRef(new Set<string>());
   const resultTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
@@ -69,7 +72,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const allowed = useMemo(() => allowedBy(filt), [sig]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const sourceFor = useCallback(
-    (k: Kind): Item[] => ((k === 'audio' ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
+    (k: Kind): Item[] => ((k === 'audio' || LYRICS_ON ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
     [allowed],
   );
 
@@ -77,7 +80,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const wkey = `d:${today}:wers`;
   const bestKey = `bestS:${kind}:${lvl}${sig ? ':' + hash(sig) : ''}`;
 
-  const { item, tries, done, win } = round;
+  const { tries, done, win } = round;
+  // tuż po zmianie zakładki w stanie jest jeszcze utwór z poprzedniej – nie rysujemy go w nowej
+  const fits = round.item && (kind === 'wers' ? 'answer' in round.item : kind === 'tekst' ? 'text' in round.item : 'id' in round.item);
+  const item = fits ? round.item : null;
   const words = kind === 'tekst' && item && 'text' in item ? item.text.split(/\s+/) : [];
   const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : STEPS.length;
   const step = done ? STEPS.length - 1 : Math.min(tries.length, STEPS.length - 1);
@@ -98,6 +104,30 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     [picks],
   );
 
+  /** Tekst i Dokończ wers z Musixmatch: runda pojawia się, gdy przyjdzie tekst. */
+  const loadLyrics = useCallback((k: 'tekst' | 'wers', list: Track[], seed: string, base: Omit<Round, 'item'>) => {
+    const id = ++loadId.current;
+    setRound(EMPTY_ROUND);
+    setLoad('loading');
+    lyricRound(k, list, seed).then(
+      (it) => {
+        if (id !== loadId.current) return;
+        setLoad('');
+        if (it) used.current.add(it.title);
+        setRound({ ...base, item: it as Item | null });
+      },
+      () => id === loadId.current && setLoad('error'),
+    );
+  }, []);
+
+  const dailyLyrics = useCallback(
+    (k: 'tekst' | 'wers', l: Level, base: Omit<Round, 'item'>) => {
+      const seed = `${today}${k}${l}`;
+      loadLyrics(k, seededOrder(poolFor(LIB.tracks, l), seed), seed, base);
+    },
+    [today, loadLyrics],
+  );
+
   const randomItem = useCallback((): Item | null => {
     const p = poolFor(sourceFor(kind), lvl);
     if (!p.length) return null;
@@ -115,8 +145,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     clearTimeout(resultTimer.current);
     setModal(null);
     setMsg('');
+    if (LYRICS_ON && kind !== 'audio') {
+      const p = poolFor(sourceFor(kind) as Track[], lvl);
+      const free = p.filter((x) => !used.current.has(x.title));
+      if (!free.length) p.forEach((x) => used.current.delete(x.title));
+      const seed = String(Math.random());
+      loadLyrics(kind, seededOrder(free.length ? free : p, seed), seed, EMPTY_ROUND);
+      return;
+    }
     setRound({ ...EMPTY_ROUND, item: randomItem() });
-  }, [randomItem]);
+  }, [randomItem, kind, lvl, sourceFor, loadLyrics]);
 
   const start = useCallback(() => {
     clearTimeout(resultTimer.current);
@@ -125,6 +163,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     setStreak(0);
     setOver(false);
     used.current.clear();
+    loadId.current++;
+    setLoad('');
     if (mode === 'endless') {
       setRes([]);
       newRound();
@@ -136,8 +176,12 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       setRes(rows);
       if (rows.length >= 3) {
         const last = rows[rows.length - 1];
+        const base = { tries: last.tr || [], done: true, win: !!last.pts };
+        if (LYRICS_ON) return dailyLyrics('wers', 'hard', base);
         const it = WERSY.find((w) => w.title === last.t) || dailyItem('wers', 'hard', 2);
         setRound({ item: it, tries: last.tr || [], done: true, win: !!last.pts });
+      } else if (LYRICS_ON) {
+        dailyLyrics('wers', LEVELS[rows.length], { tries: sv.cur || [], done: false, win: false });
       } else {
         setRound({ item: dailyItem('wers', LEVELS[rows.length], rows.length), tries: sv.cur || [], done: false, win: false });
       }
@@ -145,8 +189,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     }
     setRes([]);
     const sv = store.get<DailyResult | null>(dkey(kind, dlvl), null);
+    if (LYRICS_ON && kind === 'tekst')
+      return dailyLyrics('tekst', dlvl, { tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win });
     setRound({ item: dailyItem(kind, dlvl), tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win });
-  }, [mode, kind, dlvl, wkey, dailyItem, newRound]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [mode, kind, dlvl, wkey, dailyItem, dailyLyrics, newRound]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // nowa gra po zmianie trybu, rodzaju, poziomu albo wyboru wykonawców
   useEffect(() => {
@@ -348,6 +394,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (kind === 'wers' && res.length < 3) {
       setModal(null);
       setMsg('');
+      if (LYRICS_ON) return dailyLyrics('wers', LEVELS[res.length], EMPTY_ROUND);
       setRound({ ...EMPTY_ROUND, item: dailyItem('wers', LEVELS[res.length], res.length) });
       return;
     }
@@ -418,7 +465,11 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const pickText = !filter ? 'Wszyscy' : pickThumbs.map((t) => t.name).join(', ') || 'Nikt';
 
   const emptyText =
-    kind === 'audio'
+    load === 'loading'
+      ? { h: 'Ładuję tekst…', p: '' }
+      : load === 'error'
+        ? { h: 'Nie udało się pobrać tekstu', p: 'Sprawdź internet i spróbuj ponownie.' }
+        : kind === 'audio' || LYRICS_ON
       ? { h: 'Brak utworów', p: 'W tym wyborze nie ma żadnego utworu. Zmień wykonawców albo albumy.' }
       : { h: 'Teksty wkrótce', p: 'Ten tryb ruszy, gdy dodamy teksty z prawami do wykorzystania. Na razie zagraj w Audio.' };
 
@@ -469,7 +520,12 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         {!item ? (
           <div className={s.stage}>
             <p className={s.empty}>{emptyText.h}</p>
-            <p className={s.emptySub}>{emptyText.p}</p>
+            {emptyText.p && <p className={s.emptySub}>{emptyText.p}</p>}
+            {load === 'error' && (
+              <button type="button" className={s.retry} onClick={start}>
+                Spróbuj ponownie
+              </button>
+            )}
           </div>
         ) : (
           <>
@@ -503,6 +559,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
             <History tries={tries} max={max} done={done} audio={kind === 'audio'} />
           </>
+        )}
+
+        {kind !== 'audio' && item?.copyright && (
+          <div className={s.src}>
+            <span>{done ? item.copyright : 'Teksty: Musixmatch. Pełna nota o prawach pojawi się po rundzie.'}</span>
+            {/* statystyki wyświetleń wymagane przez Musixmatch */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            {item.pixel && <img src={item.pixel} alt="" width={1} height={1} />}
+          </div>
         )}
 
         {kind === 'audio' && (

@@ -74,3 +74,9 @@
     opacity: 0;
   }
 }
+
+.retry {
+  margin-top: 16px;
+  background: var(--ink);
+  color: var(--bg);
+}
