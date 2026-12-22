@@ -1,13 +1,14 @@
-// Buduje data/tracks.json z prawdziwych topek wykonawców na Deezerze.
+// Buduje data/tracks.json z Deezera: cała dyskografia wykonawców (albumy, EP-ki, single)
+// plus ich topka (tam są featy u innych). Trudność = miejsce w rankingu popularności Deezera.
 // Uruchamiane w GitHub Actions (workflow „Baza utworów”) albo lokalnie: node scripts/build-db.mjs
-// Zapisujemy tylko dane o utworach (tytuł, wykonawca, album, id Deezera). Okładek i podglądów
-// nie przechowujemy – gra pobiera je z Deezera w przeglądarce, bo linki do podglądów wygasają.
+// Zapisujemy tylko dane o utworach. Okładek i podglądów nie przechowujemy – gra pobiera je
+// z Deezera w przeglądarce, bo linki do podglądów wygasają.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const API = 'https://api.deezer.com';
 const cfg = JSON.parse(readFileSync(new URL('../config/artists.json', import.meta.url), 'utf8'));
-const TOP = { easy: 10, mid: 25 };
-const LIMIT = 50;
+/** pos < easy → łatwy, pos < mid → średni, reszta → trudny (pos liczony osobno dla każdego wykonawcy). */
+const TOP = { easy: 15, mid: 40 };
 
 const norm = (s) =>
   (s || '')
@@ -23,87 +24,113 @@ const norm = (s) =>
 const banned = new Set(cfg.banned.map(norm));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+let calls = 0;
 async function get(path) {
-  for (let i = 0; i < 4; i++) {
-    const res = await fetch(API + path);
-    const j = await res.json().catch(() => null);
+  for (let i = 0; i < 5; i++) {
+    if (++calls % 8 === 0) await sleep(1000); // limit Deezera: 50 zapytań / 5 s
+    const res = await fetch(API + path).catch(() => null);
+    const j = res ? await res.json().catch(() => null) : null;
     if (j && !j.error) return j;
-    await sleep(1500 * (i + 1));
+    await sleep(2000 * (i + 1));
   }
   throw new Error('Deezer nie odpowiada: ' + path);
 }
 
-/** „Tytuł (feat. X)” → „Tytuł”. Inne dopiski (np. remix) zostają. */
-const cleanTitle = (t) => t.replace(/\s*[([](feat|ft)\.?\s[^)\]]*[)\]]/gi, '').trim();
+async function all(path) {
+  const out = [];
+  let next = path + (path.includes('?') ? '&' : '?') + 'limit=100';
+  while (next) {
+    const j = await get(next.replace(API, ''));
+    out.push(...(j.data || []));
+    next = j.next || null;
+  }
+  return out;
+}
+
+/** „Tytuł (feat. X)” → „Tytuł”. */
+const cleanTitle = (t) => t.replace(/\s*[([](feat|ft)\.?\s[^)\]]*[)\]]/gi, '').replace(/\s+/g, ' ').trim();
+/** Wersje, których nie chcemy w grze. */
+const SKIP = /\b(instrumental|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b/i;
 
 async function findArtist(name) {
   const r = await get(`/search/artist?q=${encodeURIComponent(name)}&limit=10`);
-  const hit = r.data.find((a) => norm(a.name) === norm(name)) || r.data[0];
+  const hit = r.data.find((a) => norm(a.name) === norm(name));
   if (!hit) throw new Error('Nie znaleziono wykonawcy: ' + name);
   return hit;
 }
 
-const albums = new Map();
-async function albumInfo(id) {
-  if (!albums.has(id)) {
-    await sleep(120);
-    const a = await get(`/album/${id}`);
-    albums.set(id, { type: a.record_type, year: Number((a.release_date || '').slice(0, 4)) || undefined, title: a.title });
-  }
-  return albums.get(id);
-}
-
-const tracks = new Map();
+const tracks = new Map(); // klucz: główny wykonawca|tytuł
 const artists = [];
+
+async function addTrack(t, ctx, base) {
+  if (t.readable === false || !t.preview) return;
+  if (t.duration && t.duration < 45) return; // skity, wstawki
+  const title = cleanTitle(t.title_short || t.title);
+  if (SKIP.test(t.title) || SKIP.test(t.title_version || '')) return;
+  const full = await get(`/track/${t.id}`); // contributors są tylko w pełnym utworze
+  const main = full.artist?.name || t.artist?.name || '';
+  if (banned.has(norm(main))) return; // zasada Taco: główny wykonawca wykluczony, featy zostają
+  const key = norm(main) + '|' + norm(title);
+  const feat = [...new Set((full.contributors || []).map((c) => c.name))].filter(
+    (n) => norm(n) !== norm(main) && !banned.has(norm(n)),
+  );
+  if (norm(main) !== norm(base) && !feat.some((f) => norm(f) === norm(base))) feat.push(base);
+  const rank = full.rank || t.rank || 0;
+  const prev = tracks.get(key);
+  if (prev) {
+    prev.rank = Math.max(prev.rank, rank);
+    prev.sources.add(base);
+    return;
+  }
+  tracks.set(key, {
+    id: 'dz-' + t.id,
+    title,
+    artist: main,
+    ...(ctx.album ? { album: ctx.album, albumYear: ctx.year } : {}),
+    ...(feat.length ? { feat } : {}),
+    deezerId: t.id,
+    link: full.link || t.link,
+    rank,
+    sources: new Set([base]),
+  });
+}
 
 for (const name of cfg.artists) {
   const a = await findArtist(name);
   artists.push(a.name);
-  const top = await get(`/artist/${a.id}/top?limit=${LIMIT}`);
-  let pos = 0;
-  const seen = new Set();
-  for (const t of top.data) {
-    const main = t.artist?.name || '';
-    if (banned.has(norm(main))) continue; // zasada Taco: główny wykonawca wykluczony
-    const title = cleanTitle(t.title_short || t.title);
-    const key = norm(main) + '|' + norm(title);
-    if (seen.has(key)) continue; // wersje explicit / clean tego samego utworu
-    seen.add(key);
-
-    const feat = (t.contributors || [])
-      .map((c) => c.name)
-      .filter((n) => norm(n) !== norm(main) && !banned.has(norm(n)));
-    // utwór z topki wykonawcy, w którym nie jest głównym – zawsze liczy się jako jego feat
-    if (norm(main) !== norm(a.name) && !feat.some((f) => norm(f) === norm(a.name))) feat.push(a.name);
-
-    const al = t.album?.id ? await albumInfo(t.album.id) : null;
-    const isAlbum = al && al.type !== 'single';
-    const prev = tracks.get(key);
-    if (prev) {
-      prev.pos = Math.min(prev.pos, pos);
-    } else {
-      tracks.set(key, {
-        id: 'dz-' + t.id,
-        title,
-        artist: main,
-        ...(isAlbum ? { album: al.title, albumYear: al.year } : {}),
-        ...(feat.length ? { feat: [...new Set(feat)] } : {}),
-        pos,
-        deezerId: t.id,
-        link: t.link,
-      });
-    }
-    pos++;
+  // albumy od najstarszych, żeby utwór przypisać do oryginalnego wydania, a nie do deluxe
+  const albums = (await all(`/artist/${a.id}/albums`))
+    .filter((al) => al.record_type !== 'compile')
+    .sort((x, y) => (x.release_date || '').localeCompare(y.release_date || ''));
+  for (const al of albums) {
+    const year = Number((al.release_date || '').slice(0, 4)) || undefined;
+    const ctx = al.record_type === 'single' ? {} : { album: al.title.replace(/\s*\((deluxe|bonus)[^)]*\)/i, '').trim(), year };
+    for (const t of await all(`/album/${al.id}/tracks`)) await addTrack(t, ctx, a.name);
   }
-  console.log(`${a.name}: ${pos} utworów`);
+  // topka: tu są featy u innych wykonawców (bez albumu – trafiają do „Featy”)
+  for (const t of await all(`/artist/${a.id}/top`)) await addTrack(t, {}, a.name);
+  console.log(`${a.name}: ${albums.length} wydań, razem ${tracks.size} utworów`);
 }
 
-const list = [...tracks.values()].sort((x, y) => x.pos - y.pos || x.title.localeCompare(y.title, 'pl'));
+// pos = miejsce w rankingu popularności u danego wykonawcy (najlepsze z jego list)
+const pos = new Map();
+for (const name of artists) {
+  const mine = [...tracks.values()].filter((t) => t.sources.has(name)).sort((x, y) => y.rank - x.rank);
+  mine.forEach((t, i) => pos.set(t, Math.min(pos.get(t) ?? Infinity, i)));
+}
+
+const list = [...tracks.values()]
+  .map((t) => {
+    const { rank, sources, ...rest } = t; // eslint-disable-line no-unused-vars
+    return { ...rest, pos: pos.get(t) ?? 999 };
+  })
+  .sort((x, y) => x.pos - y.pos || x.title.localeCompare(y.title, 'pl'));
+
 const albumYears = {};
 for (const t of list) if (t.album && t.albumYear) albumYears[t.album] = t.albumYear;
 
 const out = {
-  _info: 'Generowane przez scripts/build-db.mjs z topek Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.',
+  _info: 'Generowane przez scripts/build-db.mjs z Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.',
   updated: new Date().toISOString().slice(0, 10),
   artists,
   top: TOP,
@@ -111,4 +138,4 @@ const out = {
   tracks: list,
 };
 writeFileSync(new URL('../data/tracks.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
-console.log(`Zapisano ${list.length} utworów.`);
+console.log(`Zapisano ${list.length} utworów (zapytań: ${calls}).`);
