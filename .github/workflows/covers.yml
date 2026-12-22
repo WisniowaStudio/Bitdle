@@ -1,0 +1,42 @@
+name: Okładki
+
+# Pobiera listę wydań z Deezera i zapisuje data/covers.json (tryb Okładka).
+# Uruchamiaj ręcznie (Actions → Okładki → Run workflow) po zmianie listy wykonawców.
+# Uwaga: nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/build-covers.mjs
+      - config/artists.json
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: db
+  cancel-in-progress: false
+
+jobs:
+  db:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node scripts/build-covers.mjs
+      - name: Zapisz zmiany
+        run: |
+          git add -N data/covers.json; if git diff --quiet data/covers.json; then echo "Bez zmian"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/covers.json
+          git commit -m "Okładki z Deezera"
+          git pull --rebase origin main
+          git push
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
