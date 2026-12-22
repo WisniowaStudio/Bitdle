@@ -1,5 +1,6 @@
 import { praise } from '@/lib/text';
 import Cover from '../Cover';
+import Fit from '../Fit';
 import s from './RevealCard.module.css';
 
 export interface RevealInfo {
@@ -27,7 +28,7 @@ export default function RevealCard({ info, win, tries, max, onResult, next }: Pr
       <Cover title={info.title} src={info.cover} size="lg" />
       <div className={s.rt}>
         <small className={win ? s.w : s.l}>{win ? `${praise(tries, max)} · ${tries}. próba` : 'Tym razem nie'}</small>
-        <b className="disp">{info.title}</b>
+        <Fit className="disp">{info.title}</Fit>
         <span>
           {info.artist}
           {info.feat.length > 0 && ` ft. ${info.feat.join(', ')}`}

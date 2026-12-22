@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { plural, praise } from '@/lib/text';
 import Cover from '../Cover';
+import Fit from '../Fit';
 import type { RevealInfo } from '../game/RevealCard';
 import Modal, { CloseX } from './Modal';
 import s from './Modal.module.css';
@@ -40,7 +41,7 @@ function Head({ info }: { info: RevealInfo }) {
     <div className={s.cov}>
       <Cover title={info.title} src={info.cover} size="sm" />
       <div>
-        <h2>{info.title}</h2>
+        <Fit as="h2">{info.title}</Fit>
         <p className={s.k}>
           {info.artist}
           {info.feat.length > 0 && ` ft. ${info.feat.join(', ')}`}

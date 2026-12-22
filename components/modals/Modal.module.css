@@ -85,6 +85,19 @@
 
 .cov > div:last-child {
   flex: 1;
+  min-width: 0;
+}
+
+/* wąski telefon: więcej miejsca na tytuł */
+@media (max-width: 370px) {
+  .cov {
+    gap: 10px;
+    margin-right: 40px;
+  }
+  .cov > div:first-child {
+    width: 60px;
+    height: 60px;
+  }
 }
 
 .sheet .cov .k {

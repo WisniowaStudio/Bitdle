@@ -5,6 +5,7 @@ import { collage } from '@/lib/covers';
 import { LIB } from '@/lib/data';
 import { akey, allKeys, allowedBy, artistImage, groups } from '@/lib/filter';
 import { initials, plural } from '@/lib/text';
+import Fit from '../Fit';
 import Pic from '../Pic';
 import Modal, { CloseX } from './Modal';
 import m from './Modal.module.css';
@@ -73,7 +74,7 @@ export default function PickerModal({ filter, onClose, onSave }: Props) {
   if (!open) {
     head = (
       <>
-        <h2>Wybierz wykonawców</h2>
+        <Fit as="h2">Wybierz wykonawców</Fit>
         <p className={m.k}>Kliknij kartę, żeby zaznaczyć wykonawcę, a strzałkę, żeby wybrać jego albumy.</p>
       </>
     );
@@ -116,7 +117,7 @@ export default function PickerModal({ filter, onClose, onSave }: Props) {
           </svg>
           Wykonawcy
         </button>
-        <h2>{open}</h2>
+        <Fit as="h2">{open}</Fit>
         <p className={m.k}>Wybierz albumy, single i featy.</p>
       </>
     );

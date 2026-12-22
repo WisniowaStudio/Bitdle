@@ -260,3 +260,16 @@
   min-width: 120px;
   height: 50px;
 }
+
+/* bardzo wąski telefon: nazwy wykonawców w całości */
+@media (max-width: 350px) {
+  .tf {
+    gap: 0;
+  }
+  .tf b {
+    font-size: 11.5px;
+  }
+  .go {
+    width: 32px;
+  }
+}
