@@ -120,6 +120,17 @@
   border: 1.5px dashed var(--line);
 }
 
+.cover.mosaic {
+  grid-template: 1fr 1fr / 1fr 1fr;
+  place-items: stretch;
+}
+
+.piece {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
 .at .cover {
   margin-bottom: 0;
 }

@@ -36,3 +36,24 @@ export const dailyCover = (date: string, l: Level): CoverItem | null => {
   const p = coverPool(COVERS, l);
   return p.length ? p[hash(date + 'okladka' + l) % p.length] : null;
 };
+
+/**
+ * Mozaika na kafelek „Single” albo „Featy”: cztery popularne okładki, każda z innego roku
+ * (single z jednej płyty mają często tę samą grafikę), a w featach także od innych wykonawców.
+ */
+export function collage(artist: string, album: 'Single' | 'Featy'): string[] {
+  const n = norm(artist);
+  const list = COVERS.filter((c) => c.type === 'single' && c.artists.some((a) => norm(a) === n) && (norm(c.artist) === n) === (album === 'Single'));
+  const out: CoverItem[] = [];
+  const add = (ok: (c: CoverItem) => boolean) => {
+    for (const c of list) if (out.length < 4 && !out.includes(c) && ok(c)) out.push(c);
+  };
+  const newYear = (c: CoverItem) => !out.some((o) => o.year === c.year);
+  if (album === 'Featy') add((c) => newYear(c) && !out.some((o) => o.artist === c.artist));
+  add(newYear);
+  add(() => true);
+  // mniej niż cztery: dwie okładki idą w szachownicę, trzy powtarzają pierwszą na końcu
+  const [a, b, c, d] = out;
+  const four = d ? out : c ? [a, b, c, a] : b ? [a, b, b, a] : a ? [a] : [];
+  return four.map((x) => `https://api.deezer.com/album/${x.cover}/image?size=medium`);
+}

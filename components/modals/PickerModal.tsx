@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { collage } from '@/lib/covers';
 import { LIB } from '@/lib/data';
 import { akey, allKeys, allowedBy, artistImage, groups } from '@/lib/filter';
 import { initials, plural } from '@/lib/text';
@@ -30,6 +31,21 @@ function Img({ src, alt, className }: { src?: string; alt: string; className: st
       ) : (
         alt
       )}
+    </span>
+  );
+}
+
+/** Single i Featy: mozaika z okładek zamiast jednej ikonki. */
+function Collage({ artist, album }: { artist: string; album: 'Single' | 'Featy' }) {
+  const srcs = useMemo(() => collage(artist, album), [artist, album]);
+  const letter = album === 'Featy' ? 'ft.' : 'S';
+  if (!srcs.length) return <span className={`${s.cover} ${s.spec}`}>{letter}</span>;
+  if (srcs.length === 1) return <Img src={srcs[0]} alt={letter} className={s.cover} />;
+  return (
+    <span className={`${s.cover} ${s.mosaic}`}>
+      {srcs.map((src, i) => (
+        <Img key={i} src={src} alt="" className={s.piece} />
+      ))}
     </span>
   );
 }
@@ -115,12 +131,11 @@ export default function PickerModal({ filter, onClose, onSave }: Props) {
     tiles = (g.get(open) || []).map((x) => {
       const k = akey(open, x.album);
       const on = sel.has(k);
-      const spec = x.album === 'Single' || x.album === 'Featy';
       const sub = x.album === 'Featy' ? 'gościnnie · ' : x.album === 'Single' ? 'poza albumami · ' : x.year ? `${x.year} · ` : '';
       return (
         <button key={k} type="button" className={`${s.tile} ${on ? s.on : ''}`} aria-pressed={on} onClick={() => toggle([k], !on)}>
-          {spec ? (
-            <span className={`${s.cover} ${s.spec}`}>{x.album === 'Featy' ? 'ft.' : 'S'}</span>
+          {x.album === 'Single' || x.album === 'Featy' ? (
+            <Collage artist={open} album={x.album} />
           ) : (
             <Img src={x.image} alt={initials(x.album)} className={s.cover} />
           )}
