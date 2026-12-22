@@ -8,6 +8,9 @@ export const WERS_TRIES = 4;
 export const LEVELS: Level[] = ['easy', 'mid', 'hard'];
 export const ENDLESS_LEVELS: EndlessLevel[] = ['easy', 'mid', 'hard', 'mix'];
 
+/** Bez końca: tyle utworów na poziomie musi być, żeby nie powtarzały się w kółko. */
+export const MIN_POOL = 12;
+
 export const LEVEL_COLOR: Record<EndlessLevel, string> = {
   easy: '#16a34a',
   mid: '#eab308',

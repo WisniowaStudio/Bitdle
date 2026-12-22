@@ -78,12 +78,14 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
 
 ## 4. Trudność
 
-**Trudność = popularność utworu.** Pozycja w topce wykonawcy:
-- Łatwy: top 10,
-- Średni: miejsca 11–25,
-- Trudny: dalsze (do 50).
+**Trudność = popularność utworu na Deezerze, liczona wspólnie dla wszystkich wykonawców.**
+- Łatwy: 12% najpopularniejszych (ok. 190 utworów),
+- Średni: kolejne 28% (ok. 435),
+- Trudny: reszta.
 
-Tekst i wersy dziedziczą poziom po utworze, z którego pochodzą. (W prototypie z 12 utworami demo progi są 3/6/reszta.)
+Bardziej znany wykonawca ma więc więcej łatwych utworów. Gdy w Bez końca wybrani wykonawcy mają na poziomie mniej niż 12 utworów, dobieramy najbliższe popularnością.
+
+Tekst i wersy dziedziczą poziom po utworze, z którego pochodzą.
 
 ---
 

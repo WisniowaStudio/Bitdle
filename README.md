@@ -30,7 +30,7 @@ Za darmo, bez konta i bez instalowania, na telefonie i na komputerze.
 
 **Bez końca:** gra na jednym życiu, aż do pierwszego pudła. Sam wybierasz wykonawców, a nawet pojedyncze albumy, single i featy.
 
-Im popularniejszy numer, tym łatwiejszy poziom.
+Im popularniejszy numer, tym łatwiejszy poziom. Ranking jest wspólny dla wszystkich, więc najbardziej znani mają najwięcej łatwych utworów.
 
 ## Wykonawcy
 

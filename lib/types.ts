@@ -26,7 +26,7 @@ export interface Track {
   mains?: string[];
   /** Cudzy album, z którego jest feat (do pokazania, nie do wyboru). */
   from?: string;
-  /** Miejsce w topce wykonawcy (0 = najpopularniejszy). */
+  /** Miejsce we wspólnym rankingu wszystkich utworów (0 = najpopularniejszy). */
   pos: number;
   deezerId?: number;
   cover?: string;

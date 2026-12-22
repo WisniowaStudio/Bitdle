@@ -46,13 +46,10 @@ export function sameSong(a: Named, b: Named): boolean {
 export const levelOfPos = (pos: number): Level =>
   pos < LIB.top.easy ? 'easy' : pos < LIB.top.mid ? 'mid' : 'hard';
 
-/** Poziom: dopasowanie do utworu z bazy → pos z wpisu → „trudny”. */
-export const levelOf = (x: Named & { pos?: number }): Level => {
-  const t = trackFor(x);
-  if (t) return levelOfPos(t.pos);
-  if (typeof x.pos === 'number') return levelOfPos(x.pos);
-  return 'hard';
-};
+/** Miejsce w rankingu: z utworu w bazie → z wpisu → na końcu. */
+export const posOf = (x: Named & { pos?: number }): number => trackFor(x)?.pos ?? x.pos ?? LIB.tracks.length;
+
+export const levelOf = (x: Named & { pos?: number }): Level => levelOfPos(posOf(x));
 
 export const albumOf = (x: Named): string => {
   const t = trackFor(x);

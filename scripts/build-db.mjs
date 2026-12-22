@@ -1,13 +1,14 @@
 // Buduje data/tracks.json z Deezera: cała dyskografia wykonawców (albumy, EP-ki, single)
-// plus ich topka (tam są featy u innych). Trudność = miejsce w rankingu popularności Deezera.
+// plus ich topka (tam są featy u innych). Trudność = popularność na Deezerze,
+// liczona wspólnie dla wszystkich: kto jest bardziej znany, ma więcej łatwych utworów.
 // Uruchamiane w GitHub Actions (workflow „Baza utworów”) albo lokalnie: node scripts/build-db.mjs
 // Zapisujemy tylko dane o utworach. Okładek i podglądów nie przechowujemy – gra pobiera je
 // z Deezera w przeglądarce, bo linki do podglądów wygasają.
 import { writeFileSync } from 'node:fs';
 import { albumTitle, all, banned, baseArtists, cleanTitle, credits, get, has, norm, ours, stats, titleKey, yearOf } from './deezer.mjs';
 
-/** pos < easy → łatwy, pos < mid → średni, reszta → trudny (pos liczony osobno dla każdego wykonawcy). */
-const TOP = { easy: 15, mid: 40 };
+/** Jaka część wspólnego rankingu to poziom łatwy, a jaka średni. Reszta jest trudna. */
+const SHARE = { easy: 0.12, mid: 0.28 };
 
 /** Wersje, których nie chcemy w grze. */
 const SKIP = /\b(instrumental|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b|skit|[([]live\b/i;
@@ -97,19 +98,14 @@ for (const a of base) {
   console.log(`${a.name}: ${albums.length} wydań, razem ${tracks.size} utworów`);
 }
 
-// pos = miejsce w rankingu popularności u danego wykonawcy (najlepsze z jego list)
-const pos = new Map();
-for (const name of artists) {
-  const mine = [...tracks.values()].filter((t) => t.sources.has(name)).sort((x, y) => y.rank - x.rank);
-  mine.forEach((t, i) => pos.set(t, Math.min(pos.get(t) ?? Infinity, i)));
-}
-
-const list = [...tracks.values()]
-  .map((t) => {
-    const { rank, sources, ...rest } = t; // eslint-disable-line no-unused-vars
-    return { ...rest, pos: pos.get(t) ?? 999 };
-  })
-  .sort((x, y) => x.pos - y.pos || x.title.localeCompare(y.title, 'pl'));
+// pos = miejsce we wspólnym rankingu popularności wszystkich utworów (0 = najpopularniejszy)
+const ranked = [...tracks.values()].sort((x, y) => y.rank - x.rank || x.title.localeCompare(y.title, 'pl'));
+const TOP = { easy: Math.round(ranked.length * SHARE.easy), mid: Math.round(ranked.length * (SHARE.easy + SHARE.mid)) };
+const list = ranked.map((t, pos) => {
+  const { rank, sources, ...rest } = t; // eslint-disable-line no-unused-vars
+  return { ...rest, pos };
+});
+console.log(`Popularność na granicach: łatwy do ${ranked[TOP.easy - 1].rank}, średni do ${ranked[TOP.mid - 1].rank}, najwyższa ${ranked[0].rank}`);
 
 const albumYears = {};
 for (const t of list) if (t.album && t.albumYear) albumYears[t.album] = t.albumYear;

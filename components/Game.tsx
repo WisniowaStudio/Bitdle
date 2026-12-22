@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
-import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
+import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, MIN_POOL, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
 import { albumOf, credit, featOf, LIB, mainsOf, sameSong, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { albumImage, allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
@@ -140,7 +140,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   );
 
   const randomItem = useCallback((): Item | null => {
-    const p: Item[] = kind === 'okladka' ? coverPool(sourceFor(kind) as CoverItem[], lvl) : poolFor(sourceFor(kind), lvl);
+    const p: Item[] = kind === 'okladka' ? coverPool(sourceFor(kind) as CoverItem[], lvl) : poolFor(sourceFor(kind), lvl, MIN_POOL);
     if (!p.length) return null;
     let free = p.filter((x) => !used.current.has(x.title));
     if (!free.length) {
@@ -158,7 +158,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     setModal(null);
     setMsg('');
     if (LYRICS_ON && (kind === 'tekst' || kind === 'wers')) {
-      const p = poolFor(sourceFor(kind) as Track[], lvl);
+      const p = poolFor(sourceFor(kind) as Track[], lvl, MIN_POOL);
       const free = p.filter((x) => !used.current.has(x.title));
       if (!free.length) p.forEach((x) => used.current.delete(x.title));
       const seed = String(Math.random());

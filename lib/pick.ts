@@ -1,14 +1,25 @@
 import { plannedTrack } from './calendar';
 import { LEVELS } from './constants';
-import { levelOf, LIB, TEKST, WERSY } from './data';
+import { levelOf, LIB, posOf, TEKST, WERSY } from './data';
 import { hash } from './text';
 import type { EndlessLevel, Level } from './types';
 
-/** Pula na poziom; Mix = wszystko. Pusty poziom → cała pula (jak w prototypie). */
-export function poolFor<T extends { title: string; pos?: number }>(src: T[], lvl: EndlessLevel): T[] {
+/**
+ * Pula na poziom; Mix = wszystko. Popularność liczymy wspólnie dla całej gry, więc mniej znany wykonawca
+ * może mieć na poziomie tylko parę utworów. Wtedy dobieramy do `min` najbliższe popularnością.
+ */
+export function poolFor<T extends { title: string; pos?: number }>(src: T[], lvl: EndlessLevel, min = 1): T[] {
   if (lvl === 'mix') return src;
   const p = src.filter((x) => levelOf(x) === lvl);
-  return p.length ? p : src;
+  if (p.length >= min) return p;
+  const { easy, mid } = LIB.top;
+  // odległość od przedziału poziomu we wspólnym rankingu
+  const away = (x: T) => {
+    const n = posOf(x);
+    return lvl === 'easy' ? n - easy : lvl === 'hard' ? mid - n : n < easy ? easy - n : n - mid;
+  };
+  const near = src.filter((x) => !p.includes(x)).sort((a, b) => away(a) - away(b));
+  return [...p, ...near.slice(0, min - p.length)];
 }
 
 export interface DailyPicks {
