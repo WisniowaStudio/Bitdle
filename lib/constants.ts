@@ -31,6 +31,7 @@ export const LEVEL_LOWER: Record<EndlessLevel, string> = {
 
 export const KIND_LABEL: Record<Kind, string> = {
   audio: 'Audio',
+  okladka: 'Okładka',
   tekst: 'Tekst',
   wers: 'Dokończ wers',
 };

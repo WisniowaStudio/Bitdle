@@ -6,15 +6,17 @@ import { albumOf, featOf, LIB, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
+import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
 import { poolFor, type DailyPicks } from '@/lib/pick';
 import { store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
 import { closeEnough, hash, norm, num, plural } from '@/lib/text';
-import type { DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
+import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
 import { DailyBar, EndlessBar, type LevelMark } from './Levels';
 import PickButton from './PickButton';
 import AudioClue from './game/AudioClue';
+import CoverClue from './game/CoverClue';
 import TekstClue from './game/TekstClue';
 import WersClue from './game/WersClue';
 import GuessBar, { type Candidate } from './game/GuessBar';
@@ -26,7 +28,7 @@ import ResultModal, { type GridCell, type ResultView } from './modals/ResultModa
 import PickerModal from './modals/PickerModal';
 import s from './Game.module.css';
 
-type Item = (Track | TekstEntry | WersEntry) & { title: string; artist: string; copyright?: string; pixel?: string };
+type Item = (Track | CoverItem | TekstEntry | WersEntry) & { title: string; artist: string; copyright?: string; pixel?: string };
 type ModalName = null | 'rules' | 'stats' | 'confirm' | 'result' | 'pick';
 
 interface Round {
@@ -72,8 +74,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const allowed = useMemo(() => allowedBy(filt), [sig]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const sourceFor = useCallback(
-    (k: Kind): Item[] => ((k === 'audio' || LYRICS_ON ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
-    [allowed],
+    (k: Kind): Item[] => k === 'okladka' ? COVERS.filter(coverAllowed(filt)) : ((k === 'audio' || LYRICS_ON ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
+    [allowed], // eslint-disable-line react-hooks/exhaustive-deps
   );
 
   const dkey = (k: Kind, l: Level) => `d:${today}:${k}:${l}`;
@@ -82,10 +84,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const { tries, done, win } = round;
   // tuż po zmianie zakładki w stanie jest jeszcze utwór z poprzedniej – nie rysujemy go w nowej
-  const fits = round.item && (kind === 'wers' ? 'answer' in round.item : kind === 'tekst' ? 'text' in round.item : 'id' in round.item);
+  const fits = round.item && (kind === 'okladka' ? 'cover' in round.item && 'artists' in round.item : kind === 'wers' ? 'answer' in round.item : kind === 'tekst' ? 'text' in round.item : 'id' in round.item);
   const item = fits ? round.item : null;
   const words = kind === 'tekst' && item && 'text' in item ? item.text.split(/\s+/) : [];
-  const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : STEPS.length;
+  const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : kind === 'okladka' ? GRIDS.length : STEPS.length;
   const step = done ? STEPS.length - 1 : Math.min(tries.length, STEPS.length - 1);
   const stage = Math.min(res.length, 2);
   const curLevel: EndlessLevel = mode === 'daily' ? (kind === 'wers' ? LEVELS[stage] : dlvl) : lvl;
@@ -94,6 +96,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const dailyItem = useCallback(
     (k: Kind, l: Level, wersIdx = 0): Item | null => {
       if (k === 'audio') return LIB.tracks.find((t) => t.id === picks.audio[l]) || null;
+      if (k === 'okladka') return dailyCover(today, l);
       if (k === 'tekst') {
         const i = picks.tekst[l];
         return i === null ? null : TEKST[i] || null;
@@ -101,7 +104,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       const i = picks.wers[wersIdx];
       return i === null || i === undefined ? null : WERSY[i] || null;
     },
-    [picks],
+    [picks, today],
   );
 
   /** Tekst i Dokończ wers z Musixmatch: runda pojawia się, gdy przyjdzie tekst. */
@@ -129,7 +132,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   );
 
   const randomItem = useCallback((): Item | null => {
-    const p = poolFor(sourceFor(kind), lvl);
+    const p: Item[] = kind === 'okladka' ? coverPool(sourceFor(kind) as CoverItem[], lvl) : poolFor(sourceFor(kind), lvl);
     if (!p.length) return null;
     let free = p.filter((x) => !used.current.has(x.title));
     if (!free.length) {
@@ -145,7 +148,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     clearTimeout(resultTimer.current);
     setModal(null);
     setMsg('');
-    if (LYRICS_ON && kind !== 'audio') {
+    if (LYRICS_ON && (kind === 'tekst' || kind === 'wers')) {
       const p = poolFor(sourceFor(kind) as Track[], lvl);
       const free = p.filter((x) => !used.current.has(x.title));
       if (!free.length) p.forEach((x) => used.current.delete(x.title));
@@ -201,7 +204,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   }, [mode, kind, dlvl, lvl, sig]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /* ---------- Deezer: podgląd, okładka, link ---------- */
-  const dzId = item ? (('deezerId' in item && item.deezerId) || trackFor(item)?.deezerId) : undefined;
+  const cov = kind === 'okladka' ? (item as CoverItem | null) : null;
+  const dzId = item && !cov ? (('deezerId' in item && item.deezerId) || trackFor(item)?.deezerId) : undefined;
   useEffect(() => {
     if (!dzId) return setDz(null);
     let live = true;
@@ -301,7 +305,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       else store.set(dkey(kind, dlvl), { done: false, win: false, tries: next } satisfies DailyResult);
     }
     if (t.r === 'wrong' || t.r === 'half') setShakeKey((k) => k + 1);
-    if (t.r === 'half') flash('Dobry wykonawca, inny utwór');
+    if (t.r === 'half') flash(kind === 'okladka' ? 'Dobry wykonawca, inne wydanie' : 'Dobry wykonawca, inny utwór');
   };
 
   const answerPool = useMemo<Candidate[]>(() => {
@@ -316,6 +320,12 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       .map((t) => ({ title: t.title, artist: t.artist }));
   }, []);
 
+  const coverAnswers = useMemo<Candidate[]>(
+    () => COVERS.map((c) => ({ title: c.title, artist: c.artist })).sort((a, b) => a.title.localeCompare(b.title, 'pl')),
+    [],
+  );
+  const guessPool = kind === 'okladka' ? coverAnswers : answerPool;
+
   const onGuess = (text: string, selected: Candidate | null): boolean => {
     if (done || !item) return false;
     if (kind === 'wers') {
@@ -328,10 +338,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (!c) {
       const n = norm(text);
       c =
-        answerPool.find((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n) || null;
+        guessPool.find((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n) || null;
     }
     if (!c) {
-      setMsg('Wybierz utwór z listy.');
+      setMsg(kind === 'okladka' ? 'Wybierz wydanie z listy.' : 'Wybierz utwór z listy.');
       return false;
     }
     setMsg('');
@@ -349,7 +359,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   };
 
   /* ---------- wynik ---------- */
-  const info: RevealInfo | null = item
+  const info: RevealInfo | null = cov
+    ? {
+        title: cov.title,
+        artist: cov.artist,
+        feat: [],
+        album: `${cov.type === 'single' ? 'Singiel' : 'Album'}${cov.year ? ` ${cov.year}` : ''}`,
+        cover: coverUrl(cov),
+        link: `https://www.deezer.com/album/${cov.cover}`,
+      }
+    : item
     ? {
         title: item.title,
         artist: item.artist,
@@ -434,6 +453,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     <>
       Pomiń<small>+{num(+(STEPS[step + 1] - STEPS[step]).toFixed(1))} s</small>
     </>
+  ) : kind === 'okladka' ? (
+    <>
+      Pomiń<small>ostrzej</small>
+    </>
   ) : kind === 'tekst' ? (
     <>
       Pomiń<small>+1 słowo</small>
@@ -470,8 +493,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       ? { h: 'Ładuję tekst…', p: '' }
       : load === 'error'
         ? { h: 'Nie udało się pobrać tekstu', p: 'Sprawdź internet i spróbuj ponownie.' }
-        : kind === 'audio' || LYRICS_ON
-      ? { h: 'Brak utworów', p: 'W tym wyborze nie ma żadnego utworu. Zmień wykonawców albo albumy.' }
+        : kind === 'audio' || kind === 'okladka' || LYRICS_ON
+      ? { h: 'Pusto', p: 'W tym wyborze nic nie ma. Zmień wykonawców albo albumy.' }
       : { h: 'Teksty wkrótce', p: 'Ten tryb ruszy, gdy dodamy teksty z prawami do wykorzystania. Na razie zagraj w Audio.' };
 
   const revealNext =
@@ -497,7 +520,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
             thumbs={pickThumbs.slice(0, 4)}
             sub={(() => {
               const n = sourceFor(kind).length;
-              return `Wykonawcy · ${n} ${plural(n, 'utwór', 'utwory', 'utworów')}`;
+              return `Wykonawcy · ${n} ${kind === 'okladka' ? plural(n, 'okładka', 'okładki', 'okładek') : plural(n, 'utwór', 'utwory', 'utworów')}`;
             })()}
             text={pickText}
             onClick={() => setModal('pick')}
@@ -534,6 +557,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
               {kind === 'audio' && (
                 <AudioClue step={step} seed={item.title} playing={player.playing} onPlay={onPlay} progressRef={player.progressRef} />
               )}
+              {cov && (
+                <CoverClue
+                  key={cov.cover}
+                  src={coverUrl(cov)}
+                  tries={tries.length}
+                  done={done}
+                  onError={() => setMsg('Nie udało się wczytać okładki. Sprawdź internet i odśwież stronę.')}
+                />
+              )}
               {kind === 'tekst' && <TekstClue words={words} max={max} tries={tries.length} done={done} />}
               {kind === 'wers' && (
                 <WersClue line={(item as WersEntry).line} answer={(item as WersEntry).answer} tries={tries.length} done={done} win={win} />
@@ -548,7 +580,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
                 wers={kind === 'wers'}
                 disabled={done}
                 skipLabel={skipLabel}
-                pool={answerPool}
+                pool={guessPool}
+                placeholder={kind === 'okladka' ? 'Album, singiel albo ksywa…' : undefined}
                 onGuess={onGuess}
                 onSkip={onSkip}
                 shakeKey={shakeKey}
@@ -571,6 +604,12 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           </div>
         )}
 
+        {kind === 'okladka' && (
+          <div className={s.src}>
+            <span>Okładki z Deezera.</span>
+          </div>
+        )}
+
         {kind === 'audio' && (
           <div className={s.src}>
             <span>Fragmenty z podglądów Deezera.</span>
@@ -582,7 +621,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
       {modal === 'rules' && <RulesModal onClose={() => setModal(null)} />}
       {modal === 'stats' && (
-        <StatsModal stats={{ audio: statsFor('audio'), tekst: statsFor('tekst'), wers: statsFor('wers') }} onClose={() => setModal(null)} />
+        <StatsModal stats={{ audio: statsFor('audio'), okladka: statsFor('okladka'), tekst: statsFor('tekst'), wers: statsFor('wers') }} onClose={() => setModal(null)} />
       )}
       {modal === 'confirm' && (
         <ConfirmModal

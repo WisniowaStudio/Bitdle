@@ -14,6 +14,11 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
           Słuchasz fragmentu utworu: najpierw <b>0,1 s</b>, potem 0,5, 1, 2, 5 i 15 s. Każde pominięcie albo pomyłka
           wydłuża fragment. Żółty znaczy dobry wykonawca, zły utwór.
         </p>
+        <h3>Okładka</h3>
+        <p>
+          Zgadujesz album albo singiel po rozpikselowanej okładce. Masz 6 prób, a każde pudło albo pominięcie ją wyostrza.
+          Trudność zależy od popularności wydania.
+        </p>
         <h3>Tekst</h3>
         <p>Fragment tekstu odsłania się słowo po słowie, maksymalnie {TEKST_LIMIT} słów. Zgadnij tytuł jak najszybciej.</p>
         <h3>Dokończ wers</h3>

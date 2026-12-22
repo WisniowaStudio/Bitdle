@@ -1,5 +1,5 @@
 export type Mode = 'daily' | 'endless';
-export type Kind = 'audio' | 'tekst' | 'wers';
+export type Kind = 'audio' | 'okladka' | 'tekst' | 'wers';
 export type Level = 'easy' | 'mid' | 'hard';
 export type EndlessLevel = Level | 'mix';
 
@@ -46,6 +46,18 @@ export interface WersEntry {
   answer: string;
   next: string;
   pos?: number;
+}
+
+/** Wydanie do trybu Okładka. */
+export interface CoverItem {
+  /** id wydania na Deezerze */
+  cover: number;
+  title: string;
+  artist: string;
+  /** Wykonawcy z listy bazowej, którzy są na wydaniu. */
+  artists: string[];
+  type: 'album' | 'single';
+  year?: number;
 }
 
 export interface Library {

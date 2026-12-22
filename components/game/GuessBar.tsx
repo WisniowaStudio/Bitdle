@@ -15,6 +15,7 @@ interface Props {
   disabled: boolean;
   skipLabel: ReactNode;
   pool: Candidate[];
+  placeholder?: string;
   /** Zwraca true, jeśli odpowiedź została przyjęta (pole się czyści). */
   onGuess: (text: string, selected: Candidate | null) => boolean;
   onSkip: () => void;
@@ -35,7 +36,7 @@ function Highlight({ text, q }: { text: string; q: string }) {
   );
 }
 
-export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onSkip, shakeKey }: Props) {
+export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder, onGuess, onSkip, shakeKey }: Props) {
   const [value, setValue] = useState('');
   const [sug, setSug] = useState<Candidate[]>([]);
   const [open, setOpen] = useState(false);
@@ -146,7 +147,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
           autoCorrect="off"
           spellCheck={false}
           enterKeyHint={wers ? 'done' : 'send'}
-          placeholder={wers ? 'Brakujące słowa…' : 'Tytuł albo ksywa…'}
+          placeholder={wers ? 'Brakujące słowa…' : placeholder || 'Tytuł albo ksywa…'}
           aria-label="Twoja odpowiedź"
           role={wers ? undefined : 'combobox'}
           aria-expanded={wers ? undefined : open}

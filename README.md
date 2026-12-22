@@ -48,6 +48,10 @@ GitHub Pages nie ma serwera, więc utwór dnia liczy się w przeglądarce, ze st
 
 Nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
 
+## Okładki
+
+Tryb Okładka bierze listę wydań z `data/covers.json` (skrypt `scripts/build-covers.mjs`, workflow **Okładki**). Same obrazy ładują się z Deezera w przeglądarce.
+
 ## Teksty (Tekst i Dokończ wers)
 
 Najprościej: formularz **/dodaj/** na stronie gry (https://wisniowastudio.github.io/Bitdle/dodaj/) składa gotowy `data/teksty.json` z krótkich fragmentów wpisanych ręcznie.
