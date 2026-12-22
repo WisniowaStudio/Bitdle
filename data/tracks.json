@@ -1,84 +1,361 @@
 {
- "_info": "Generowane przez scripts/build-db.mjs z topek Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.",
+ "_info": "Generowane przez scripts/build-db.mjs z Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.",
  "updated": "2026-12-22",
  "artists": [
   "Otsochodzi",
   "OKI"
  ],
  "top": {
-  "easy": 10,
-  "mid": 25
+  "easy": 15,
+  "mid": 40
  },
  "albumYears": {
+  "7": 2015,
+  "2011": 2020,
   "3347": 2025,
+  "RIOTT": 2026,
+  "PRODUKT47": 2022,
   "TTHE GRIND": 2024,
-  "OIO": 2021,
-  "FIT": 2020,
+  "REKLAMACJA'47: CD2": 2026,
+  "ERA47": 2024,
   "Nowy Kolor": 2017,
-  "TTHE GRIND (DELUXE)": 2025,
-  "W ZWIĄZKU Z MUZYKĄ": 2024
+  "OIO": 2021,
+  "REKLAMACJA'47: CD1": 2026,
+  "77747mixtape": 2020,
+  "REKLAMACJA'47": 2026,
+  "Tarcho Terror": 2022,
+  "Miłość": 2019,
+  "Slam": 2016,
+  "47universe": 2019,
+  "47playground": 2020,
+  "Oki & Nearr": 2018
+ },
+ "artistIds": {
+  "Otsochodzi": 7858492,
+  "OKI": 12552
+ },
+ "albumIds": {
+  "7": 10140236,
+  "2011": 135715312,
+  "3347": 812870281,
+  "Slam": 649072591,
+  "Nowy Kolor": 649068521,
+  "Miłość": 649072761,
+  "OIO": 226776462,
+  "Tarcho Terror": 345208037,
+  "TTHE GRIND": 566303541,
+  "RIOTT": 1078533702,
+  "Oki & Nearr": 375422867,
+  "47universe": 373956657,
+  "47playground": 402056137,
+  "77747mixtape": 402062317,
+  "PRODUKT47": 324315667,
+  "ERA47": 595102332,
+  "REKLAMACJA'47: CD1": 951424051,
+  "REKLAMACJA'47: CD2": 989344481,
+  "REKLAMACJA'47": 1001527111
  },
  "tracks": [
   {
-   "id": "dz-2727885681",
-   "title": "Piegi",
+   "id": "dz-4285581342",
+   "title": "NIENAWIDZĘ WARSZAWY",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4285581342,
+   "link": "https://www.deezer.com/track/4285581342",
+   "pos": 0
+  },
+  {
+   "id": "dz-1777271847",
+   "title": "Sonic Skit",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Bodhi"
+   ],
+   "deezerId": 1777271847,
+   "link": "https://www.deezer.com/track/1777271847",
+   "pos": 0
+  },
+  {
+   "id": "dz-2727885641",
+   "title": "„Tak to leciało!”",
    "artist": "Otsochodzi",
    "album": "TTHE GRIND",
    "albumYear": 2024,
    "feat": [
-    "lohleq",
-    "@atutowy"
+    "lohleq"
    ],
-   "pos": 0,
-   "deezerId": 2727885681,
-   "link": "https://www.deezer.com/track/2727885681"
+   "deezerId": 2727885641,
+   "link": "https://www.deezer.com/track/2727885641",
+   "pos": 1
   },
   {
-   "id": "dz-2113099027",
-   "title": "SIRI",
+   "id": "dz-4039877381",
+   "title": "jeszcze raz?",
    "artist": "OKI",
+   "album": "REKLAMACJA'47: CD2",
+   "albumYear": 2026,
    "feat": [
-    "Gedz",
-    "Magiera"
+    "Ewa Farna",
+    "Young Igi",
+    "Otsochodzi",
+    "bvdy47",
+    "lohleq"
    ],
-   "pos": 0,
-   "deezerId": 2113099027,
-   "link": "https://www.deezer.com/track/2113099027"
+   "deezerId": 4039877381,
+   "link": "https://www.deezer.com/track/4039877381",
+   "pos": 1
   },
   {
-   "id": "dz-1256061462",
-   "title": "Moonwalk",
+   "id": "dz-1296522712",
+   "title": "Przypadkiem",
    "artist": "OKI",
    "feat": [
     "Young Igi",
     "Otsochodzi",
     "OIO",
-    "@atutowy"
+    "Michał Anioł"
    ],
-   "pos": 1,
-   "deezerId": 1256061462,
-   "link": "https://www.deezer.com/track/1256061462"
+   "deezerId": 1296522712,
+   "link": "https://www.deezer.com/track/1296522712",
+   "pos": 2
   },
   {
-   "id": "dz-3532262331",
-   "title": "ĆWIERĆWIEKU",
-   "artist": "Mata",
-   "album": "3347",
-   "albumYear": 2025,
+   "id": "dz-1748235617",
+   "title": "Jakie To Uczucie?",
+   "artist": "OKI",
+   "feat": [
+    "Nolyrics Beats"
+   ],
+   "deezerId": 1748235617,
+   "link": "https://www.deezer.com/track/1748235617",
+   "pos": 3
+  },
+  {
+   "id": "dz-1349088012",
+   "title": "Worki W Tłum",
+   "artist": "OKI",
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO"
+   ],
+   "deezerId": 1349088012,
+   "link": "https://www.deezer.com/track/1349088012",
+   "pos": 3
+  },
+  {
+   "id": "dz-2345897665",
+   "title": "Pogo",
+   "artist": "Kizo",
    "feat": [
     "OKI"
    ],
-   "pos": 2,
-   "deezerId": 3532262331,
-   "link": "https://www.deezer.com/track/3532262331"
+   "deezerId": 2345897665,
+   "link": "https://www.deezer.com/track/2345897665",
+   "pos": 4
   },
   {
-   "id": "dz-3019740901",
-   "title": "Nowy Kolor",
+   "id": "dz-4181767112",
+   "title": "WIĘCEJ NIEBA",
    "artist": "Otsochodzi",
-   "pos": 2,
-   "deezerId": 3019740901,
-   "link": "https://www.deezer.com/track/3019740901"
+   "feat": [
+    "OKI",
+    "lohleq"
+   ],
+   "deezerId": 4181767112,
+   "link": "https://www.deezer.com/track/4181767112",
+   "pos": 4
+  },
+  {
+   "id": "dz-1817971547",
+   "title": "Luty",
+   "artist": "Otsochodzi",
+   "deezerId": 1817971547,
+   "link": "https://www.deezer.com/track/1817971547",
+   "pos": 5
+  },
+  {
+   "id": "dz-2827332032",
+   "title": "QUAD STUDIO FREESTYLE",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 2827332032,
+   "link": "https://www.deezer.com/track/2827332032",
+   "pos": 5
+  },
+  {
+   "id": "dz-3019724261",
+   "title": "Nie / nie",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724261,
+   "link": "https://www.deezer.com/track/3019724261",
+   "pos": 6
+  },
+  {
+   "id": "dz-2727885721",
+   "title": "Biały Mat",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq",
+    "Hubi"
+   ],
+   "deezerId": 2727885721,
+   "link": "https://www.deezer.com/track/2727885721",
+   "pos": 7
+  },
+  {
+   "id": "dz-1709007317",
+   "title": "Jeżyk!",
+   "artist": "OKI",
+   "feat": [
+    "Nolyrics Beats"
+   ],
+   "deezerId": 1709007317,
+   "link": "https://www.deezer.com/track/1709007317",
+   "pos": 8
+  },
+  {
+   "id": "dz-1359123812",
+   "title": "MVP",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "Catchup",
+    "Sem0r",
+    "Phunk'ill"
+   ],
+   "deezerId": 1359123812,
+   "link": "https://www.deezer.com/track/1359123812",
+   "pos": 8
+  },
+  {
+   "id": "dz-1357440292",
+   "title": "Amerykańskie Teledyski",
+   "artist": "OKI",
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "Kubi Producent"
+   ],
+   "deezerId": 1357440292,
+   "link": "https://www.deezer.com/track/1357440292",
+   "pos": 9
+  },
+  {
+   "id": "dz-4388818091",
+   "title": "GATSBY",
+   "artist": "SVM!R",
+   "feat": [
+    "OKI"
+   ],
+   "deezerId": 4388818091,
+   "link": "https://www.deezer.com/track/4388818091",
+   "pos": 9
+  },
+  {
+   "id": "dz-4285581372",
+   "title": "SŁOWA BOLĄ",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "AG",
+    "lohleq"
+   ],
+   "deezerId": 4285581372,
+   "link": "https://www.deezer.com/track/4285581372",
+   "pos": 10
+  },
+  {
+   "id": "dz-3577954161",
+   "title": "NAWETT JAK",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq",
+    "@atutowy"
+   ],
+   "deezerId": 3577954161,
+   "link": "https://www.deezer.com/track/3577954161",
+   "pos": 11
+  },
+  {
+   "id": "dz-2471278241",
+   "title": "SEXTAPE",
+   "artist": "Sobel",
+   "feat": [
+    "OKI",
+    "Deemz",
+    "Magiera",
+    "PSR"
+   ],
+   "deezerId": 2471278241,
+   "link": "https://www.deezer.com/track/2471278241",
+   "pos": 11
+  },
+  {
+   "id": "dz-4285581322",
+   "title": "juttro zaczyna się tu sezon",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq",
+    "Krystyna Pronko",
+    "Kuban",
+    "Cichoń"
+   ],
+   "deezerId": 4285581322,
+   "link": "https://www.deezer.com/track/4285581322",
+   "pos": 12
+  },
+  {
+   "id": "dz-3931899621",
+   "title": "shoota!!!",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD1",
+   "albumYear": 2026,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 3931899621,
+   "link": "https://www.deezer.com/track/3931899621",
+   "pos": 12
+  },
+  {
+   "id": "dz-4285581382",
+   "title": "HALO?",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq",
+    "Hanz",
+    "Sem0r",
+    "Wini"
+   ],
+   "deezerId": 4285581382,
+   "link": "https://www.deezer.com/track/4285581382",
+   "pos": 13
   },
   {
    "id": "dz-3207118181",
@@ -88,35 +365,480 @@
     "Sobel",
     "bvdy47"
    ],
-   "pos": 3,
    "deezerId": 3207118181,
-   "link": "https://www.deezer.com/track/3207118181"
+   "link": "https://www.deezer.com/track/3207118181",
+   "pos": 13
   },
   {
-   "id": "dz-1359123802",
-   "title": "Worki W Tłum",
+   "id": "dz-1777271857",
+   "title": "ADHD",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "PSR"
+   ],
+   "deezerId": 1777271857,
+   "link": "https://www.deezer.com/track/1777271857",
+   "pos": 14
+  },
+  {
+   "id": "dz-4140732061",
+   "title": "za tten rap",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq",
+    "The Returners"
+   ],
+   "deezerId": 4140732061,
+   "link": "https://www.deezer.com/track/4140732061",
+   "pos": 14
+  },
+  {
+   "id": "dz-2463666875",
+   "title": "JEREMY SOCHAN",
+   "artist": "OKI",
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 2463666875,
+   "link": "https://www.deezer.com/track/2463666875",
+   "pos": 15
+  },
+  {
+   "id": "dz-4285581352",
+   "title": "OBJEŻDŻAMY BLOK",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq",
+    "Piotr Schulz"
+   ],
+   "deezerId": 4285581352,
+   "link": "https://www.deezer.com/track/4285581352",
+   "pos": 15
+  },
+  {
+   "id": "dz-3195683031",
+   "title": "300 BANIEK",
+   "artist": "Otsochodzi",
+   "feat": [
+    "OKI",
+    "lohleq"
+   ],
+   "deezerId": 3195683031,
+   "link": "https://www.deezer.com/track/3195683031",
+   "pos": 16
+  },
+  {
+   "id": "dz-2045964507",
+   "title": "club2020",
+   "artist": "club2020",
+   "feat": [
+    "OKI",
+    "Otsochodzi",
+    "Catchup",
+    "Young Igi"
+   ],
+   "deezerId": 2045964507,
+   "link": "https://www.deezer.com/track/2045964507",
+   "pos": 17
+  },
+  {
+   "id": "dz-2107341287",
+   "title": "Malibu Barbie",
+   "artist": "club2020",
+   "feat": [
+    "OKI",
+    "Otsochodzi",
+    "Young Leosia",
+    "Dwa Sławy",
+    "GRUBY MIELZKY"
+   ],
+   "deezerId": 2107341287,
+   "link": "https://www.deezer.com/track/2107341287",
+   "pos": 17
+  },
+  {
+   "id": "dz-2764908581",
+   "title": "ILE LAT?",
+   "artist": "OKI",
+   "feat": [
+    "Sobel",
+    "@atutowy"
+   ],
+   "deezerId": 2764908581,
+   "link": "https://www.deezer.com/track/2764908581",
+   "pos": 18
+  },
+  {
+   "id": "dz-900445452",
+   "title": "Mów",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445452,
+   "link": "https://www.deezer.com/track/900445452",
+   "pos": 18
+  },
+  {
+   "id": "dz-3019740901",
+   "title": "Nowy Kolor",
+   "artist": "Otsochodzi",
+   "deezerId": 3019740901,
+   "link": "https://www.deezer.com/track/3019740901",
+   "pos": 19
+  },
+  {
+   "id": "dz-2129709377",
+   "title": "SIRI",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Gedz",
+    "Magiera"
+   ],
+   "deezerId": 2129709377,
+   "link": "https://www.deezer.com/track/2129709377",
+   "pos": 19
+  },
+  {
+   "id": "dz-4075159181",
+   "title": "bravo!",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4075159181,
+   "link": "https://www.deezer.com/track/4075159181",
+   "pos": 20
+  },
+  {
+   "id": "dz-4140732051",
+   "title": "NIC NIE MIJA",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4140732051,
+   "link": "https://www.deezer.com/track/4140732051",
+   "pos": 20
+  },
+  {
+   "id": "dz-3310952801",
+   "title": "BRAND NEW SQ8",
+   "artist": "OKI",
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 3310952801,
+   "link": "https://www.deezer.com/track/3310952801",
+   "pos": 21
+  },
+  {
+   "id": "dz-4237144112",
+   "title": "GIŃ ZA MNIE",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4237144112,
+   "link": "https://www.deezer.com/track/4237144112",
+   "pos": 21
+  },
+  {
+   "id": "dz-3401685571",
+   "title": "1DAY IN LA",
+   "artist": "francis",
+   "feat": [
+    "bambi",
+    "OKI"
+   ],
+   "deezerId": 3401685571,
+   "link": "https://www.deezer.com/track/3401685571",
+   "pos": 22
+  },
+  {
+   "id": "dz-1359123852",
+   "title": "Trendsetting",
    "artist": "OKI",
    "album": "OIO",
    "albumYear": 2021,
    "feat": [
     "Young Igi",
     "Otsochodzi",
-    "OIO"
+    "OIO",
+    "@atutowy"
    ],
-   "pos": 3,
-   "deezerId": 1359123802,
-   "link": "https://www.deezer.com/track/1359123802"
+   "deezerId": 1359123852,
+   "link": "https://www.deezer.com/track/1359123852",
+   "pos": 22
   },
   {
-   "id": "dz-1039221692",
-   "title": "Reksiu",
-   "artist": "Margaret",
+   "id": "dz-1767550117",
+   "title": "Pieniądze, Dziewczyny, Zwrotki",
+   "artist": "OKI",
    "feat": [
-    "Otsochodzi"
+    "@atutowy"
    ],
-   "pos": 4,
-   "deezerId": 1039221692,
-   "link": "https://www.deezer.com/track/1039221692"
+   "deezerId": 1767550117,
+   "link": "https://www.deezer.com/track/1767550117",
+   "pos": 23
+  },
+  {
+   "id": "dz-3019745241",
+   "title": "Worldwide",
+   "artist": "Otsochodzi",
+   "deezerId": 3019745241,
+   "link": "https://www.deezer.com/track/3019745241",
+   "pos": 23
+  },
+  {
+   "id": "dz-3532262351",
+   "title": "BEZ NIKOGO OBOK",
+   "artist": "Mata",
+   "album": "3347",
+   "albumYear": 2025,
+   "feat": [
+    "OKI"
+   ],
+   "deezerId": 3532262351,
+   "link": "https://www.deezer.com/track/3532262351",
+   "pos": 24
+  },
+  {
+   "id": "dz-3019700651",
+   "title": "Euforia",
+   "artist": "Otsochodzi",
+   "deezerId": 3019700651,
+   "link": "https://www.deezer.com/track/3019700651",
+   "pos": 24
+  },
+  {
+   "id": "dz-2816258922",
+   "title": "AGENT47",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2816258922,
+   "link": "https://www.deezer.com/track/2816258922",
+   "pos": 25
+  },
+  {
+   "id": "dz-2652422172",
+   "title": "New York Freestyle",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq",
+    "Kusha",
+    "Suwal"
+   ],
+   "deezerId": 2652422172,
+   "link": "https://www.deezer.com/track/2652422172",
+   "pos": 25
+  },
+  {
+   "id": "dz-2727885621",
+   "title": "Kiedyś Cię Znajdę",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "Reni Jusis",
+    "lohleq",
+    "Kusha"
+   ],
+   "deezerId": 2727885621,
+   "link": "https://www.deezer.com/track/2727885621",
+   "pos": 26
+  },
+  {
+   "id": "dz-4409932551",
+   "title": "JEST OKEJ!",
+   "artist": "Frosti",
+   "feat": [
+    "OKI",
+    "Blaki Selektah"
+   ],
+   "deezerId": 4409932551,
+   "link": "https://www.deezer.com/track/4409932551",
+   "pos": 27
+  },
+  {
+   "id": "dz-1792339237",
+   "title": "KFC",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Serafin"
+   ],
+   "deezerId": 1792339237,
+   "link": "https://www.deezer.com/track/1792339237",
+   "pos": 27
+  },
+  {
+   "id": "dz-1359123792",
+   "title": "Morze Łez",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123792,
+   "link": "https://www.deezer.com/track/1359123792",
+   "pos": 28
+  },
+  {
+   "id": "dz-4039877391",
+   "title": "bby blue",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD2",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4039877391,
+   "link": "https://www.deezer.com/track/4039877391",
+   "pos": 29
+  },
+  {
+   "id": "dz-4285581312",
+   "title": "CHCĘ CIĘ CAŁOWAĆ I SŁUCHAĆ KING KRULE",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "Seweryn",
+    "lohleq"
+   ],
+   "deezerId": 4285581312,
+   "link": "https://www.deezer.com/track/4285581312",
+   "pos": 29
+  },
+  {
+   "id": "dz-3124405621",
+   "title": "WSZYSTKO MIJA",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq",
+    "Lonzo"
+   ],
+   "deezerId": 3124405621,
+   "link": "https://www.deezer.com/track/3124405621",
+   "pos": 30
+  },
+  {
+   "id": "dz-2827331952",
+   "title": "ŻYCIE TO ZA MAŁO",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2827331952,
+   "link": "https://www.deezer.com/track/2827331952",
+   "pos": 30
+  },
+  {
+   "id": "dz-2727885731",
+   "title": "Czarne Chmury",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "Young Igi",
+    "lohleq"
+   ],
+   "deezerId": 2727885731,
+   "link": "https://www.deezer.com/track/2727885731",
+   "pos": 31
+  },
+  {
+   "id": "dz-2789559722",
+   "title": "NA ZAWSZE MAŁOLAT",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2789559722,
+   "link": "https://www.deezer.com/track/2789559722",
+   "pos": 31
+  },
+  {
+   "id": "dz-4075159131",
+   "title": "bluza taty",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "Dawid Podsiadlo",
+    "bvdy47"
+   ],
+   "deezerId": 4075159131,
+   "link": "https://www.deezer.com/track/4075159131",
+   "pos": 32
+  },
+  {
+   "id": "dz-4285581392",
+   "title": "rozkołysz się",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "3BB",
+    "lohleq"
+   ],
+   "deezerId": 4285581392,
+   "link": "https://www.deezer.com/track/4285581392",
+   "pos": 32
+  },
+  {
+   "id": "dz-3356317291",
+   "title": "Milion",
+   "artist": "Tymek",
+   "feat": [
+    "PlanBe",
+    "OKI"
+   ],
+   "deezerId": 3356317291,
+   "link": "https://www.deezer.com/track/3356317291",
+   "pos": 33
+  },
+  {
+   "id": "dz-1359123772",
+   "title": "Potłuczone Szkła",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "Nolyrics Beats"
+   ],
+   "deezerId": 1359123772,
+   "link": "https://www.deezer.com/track/1359123772",
+   "pos": 33
+  },
+  {
+   "id": "dz-1762670247",
+   "title": "WWA Melanż",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Oskar83"
+   ],
+   "deezerId": 1762670247,
+   "link": "https://www.deezer.com/track/1762670247",
+   "pos": 34
   },
   {
    "id": "dz-2135849747",
@@ -140,123 +862,438 @@
     "Miły ATZ",
     "@atutowy"
    ],
-   "pos": 5,
    "deezerId": 2135849747,
-   "link": "https://www.deezer.com/track/2135849747"
+   "link": "https://www.deezer.com/track/2135849747",
+   "pos": 35
   },
   {
-   "id": "dz-3577954161",
-   "title": "NAWETT JAK",
+   "id": "dz-2682083162",
+   "title": "Piegi",
    "artist": "Otsochodzi",
    "feat": [
     "lohleq",
     "@atutowy"
    ],
-   "pos": 5,
-   "deezerId": 3577954161,
-   "link": "https://www.deezer.com/track/3577954161"
+   "deezerId": 2682083162,
+   "link": "https://www.deezer.com/track/2682083162",
+   "pos": 35
   },
   {
-   "id": "dz-2727885621",
-   "title": "Kiedyś Cię Znajdę",
+   "id": "dz-2827331902",
+   "title": "CERTIFIED LOVER",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Bedoes 2115",
+    "@atutowy"
+   ],
+   "deezerId": 2827331902,
+   "link": "https://www.deezer.com/track/2827331902",
+   "pos": 36
+  },
+  {
+   "id": "dz-2727885651",
+   "title": "Kochaj Mnie Albo Rzuć",
    "artist": "Otsochodzi",
    "album": "TTHE GRIND",
    "albumYear": 2024,
    "feat": [
-    "Reni Jusis",
-    "lohleq",
-    "Kusha"
-   ],
-   "pos": 6,
-   "deezerId": 2727885621,
-   "link": "https://www.deezer.com/track/2727885621"
-  },
-  {
-   "id": "dz-3356317291",
-   "title": "Milion",
-   "artist": "Tymek",
-   "album": "FIT",
-   "albumYear": 2020,
-   "feat": [
-    "PlanBe",
-    "OKI"
-   ],
-   "pos": 6,
-   "deezerId": 3356317291,
-   "link": "https://www.deezer.com/track/3356317291"
-  },
-  {
-   "id": "dz-3019724201",
-   "title": "Folder",
-   "artist": "Otsochodzi",
-   "album": "Nowy Kolor",
-   "albumYear": 2017,
-   "pos": 7,
-   "deezerId": 3019724201,
-   "link": "https://www.deezer.com/track/3019724201"
-  },
-  {
-   "id": "dz-1748235617",
-   "title": "Jakie To Uczucie?",
-   "artist": "OKI",
-   "feat": [
-    "Nolyrics Beats"
-   ],
-   "pos": 7,
-   "deezerId": 1748235617,
-   "link": "https://www.deezer.com/track/1748235617"
-  },
-  {
-   "id": "dz-3200785031",
-   "title": "300 BANIEK",
-   "artist": "Otsochodzi",
-   "album": "TTHE GRIND (DELUXE)",
-   "albumYear": 2025,
-   "feat": [
-    "OKI",
     "lohleq"
    ],
-   "pos": 8,
-   "deezerId": 3200785031,
-   "link": "https://www.deezer.com/track/3200785031"
+   "deezerId": 2727885651,
+   "link": "https://www.deezer.com/track/2727885651",
+   "pos": 36
   },
   {
-   "id": "dz-3310952801",
-   "title": "BRAND NEW SQ8",
+   "id": "dz-1271520722",
+   "title": "WMTB",
+   "artist": "OKI",
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1271520722,
+   "link": "https://www.deezer.com/track/1271520722",
+   "pos": 37
+  },
+  {
+   "id": "dz-2740843221",
+   "title": "WRAK",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2740843221,
+   "link": "https://www.deezer.com/track/2740843221",
+   "pos": 37
+  },
+  {
+   "id": "dz-2727885581",
+   "title": "0:00",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 2727885581,
+   "link": "https://www.deezer.com/track/2727885581",
+   "pos": 38
+  },
+  {
+   "id": "dz-2744519921",
+   "title": "KAUCJA",
    "artist": "OKI",
    "feat": [
     "bvdy47"
    ],
-   "pos": 8,
-   "deezerId": 3310952801,
-   "link": "https://www.deezer.com/track/3310952801"
+   "deezerId": 2744519921,
+   "link": "https://www.deezer.com/track/2744519921",
+   "pos": 38
   },
   {
-   "id": "dz-2949455951",
-   "title": "SEXTAPE",
-   "artist": "Sobel",
-   "album": "W ZWIĄZKU Z MUZYKĄ",
+   "id": "dz-2621925192",
+   "title": "RAP",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 2621925192,
+   "link": "https://www.deezer.com/track/2621925192",
+   "pos": 39
+  },
+  {
+   "id": "dz-4075159111",
+   "title": "w razie w pt.2",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 4075159111,
+   "link": "https://www.deezer.com/track/4075159111",
+   "pos": 39
+  },
+  {
+   "id": "dz-3019724291",
+   "title": "SumieNIE",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "feat": [
+    "O.S.T.R.",
+    "Holak"
+   ],
+   "deezerId": 3019724291,
+   "link": "https://www.deezer.com/track/3019724291",
+   "pos": 40
+  },
+  {
+   "id": "dz-3532262331",
+   "title": "ĆWIERĆWIEKU",
+   "artist": "Mata",
+   "album": "3347",
+   "albumYear": 2025,
+   "feat": [
+    "OKI"
+   ],
+   "deezerId": 3532262331,
+   "link": "https://www.deezer.com/track/3532262331",
+   "pos": 41
+  },
+  {
+   "id": "dz-1861669387",
+   "title": "W Dół",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669387,
+   "link": "https://www.deezer.com/track/1861669387",
+   "pos": 41
+  },
+  {
+   "id": "dz-4285581362",
+   "title": "ceha joint 3 (skitt)",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4285581362,
+   "link": "https://www.deezer.com/track/4285581362",
+   "pos": 42
+  },
+  {
+   "id": "dz-3931899601",
+   "title": "my love",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD1",
+   "albumYear": 2026,
+   "feat": [
+    "Machine Gun Kelly",
+    "@atutowy"
+   ],
+   "deezerId": 3931899601,
+   "link": "https://www.deezer.com/track/3931899601",
+   "pos": 42
+  },
+  {
+   "id": "dz-3931899631",
+   "title": "ile byś dał?",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD1",
+   "albumYear": 2026,
+   "deezerId": 3931899631,
+   "link": "https://www.deezer.com/track/3931899631",
+   "pos": 43
+  },
+  {
+   "id": "dz-1359123752",
+   "title": "Podzielony",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123752,
+   "link": "https://www.deezer.com/track/1359123752",
+   "pos": 43
+  },
+  {
+   "id": "dz-4280292452",
+   "title": "RIOTT",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4280292452,
+   "link": "https://www.deezer.com/track/4280292452",
+   "pos": 44
+  },
+  {
+   "id": "dz-1777614147",
+   "title": "Dzielny Pacjent",
+   "artist": "OKI",
+   "feat": [
+    "Sobel",
+    "Young Igi",
+    "Sekko"
+   ],
+   "deezerId": 1777614147,
+   "link": "https://www.deezer.com/track/1777614147",
+   "pos": 45
+  },
+  {
+   "id": "dz-4285581282",
+   "title": "INTTRO",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4285581282,
+   "link": "https://www.deezer.com/track/4285581282",
+   "pos": 45
+  },
+  {
+   "id": "dz-3019740831",
+   "title": "Dla mnie",
+   "artist": "Otsochodzi",
+   "deezerId": 3019740831,
+   "link": "https://www.deezer.com/track/3019740831",
+   "pos": 46
+  },
+  {
+   "id": "dz-1777271907",
+   "title": "Doja Cat",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 1777271907,
+   "link": "https://www.deezer.com/track/1777271907",
+   "pos": 46
+  },
+  {
+   "id": "dz-1359123832",
+   "title": "5 AM",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123832,
+   "link": "https://www.deezer.com/track/1359123832",
+   "pos": 47
+  },
+  {
+   "id": "dz-3532262341",
+   "title": "HA HA HA",
+   "artist": "Mata",
+   "album": "3347",
+   "albumYear": 2025,
+   "feat": [
+    "OKI"
+   ],
+   "deezerId": 3532262341,
+   "link": "https://www.deezer.com/track/3532262341",
+   "pos": 47
+  },
+  {
+   "id": "dz-2727885611",
+   "title": "@champagnepapi",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
    "albumYear": 2024,
    "feat": [
     "OKI",
-    "Deemz",
-    "Magiera",
-    "PSR"
+    "lohleq"
    ],
-   "pos": 9,
-   "deezerId": 2949455951,
-   "link": "https://www.deezer.com/track/2949455951"
+   "deezerId": 2727885611,
+   "link": "https://www.deezer.com/track/2727885611",
+   "pos": 48
   },
   {
-   "id": "dz-459567732",
-   "title": "Uzależniony",
-   "artist": "Smolasty",
+   "id": "dz-4388818101",
+   "title": "SWITCH",
+   "artist": "SVM!R",
    "feat": [
-    "Otsochodzi"
+    "OKI"
    ],
-   "pos": 9,
-   "deezerId": 459567732,
-   "link": "https://www.deezer.com/track/459567732"
+   "deezerId": 4388818101,
+   "link": "https://www.deezer.com/track/4388818101",
+   "pos": 48
+  },
+  {
+   "id": "dz-2926746761",
+   "title": "najlepszy dzień",
+   "artist": "Kuban",
+   "feat": [
+    "Favst",
+    "OKI"
+   ],
+   "deezerId": 2926746761,
+   "link": "https://www.deezer.com/track/2926746761",
+   "pos": 49
+  },
+  {
+   "id": "dz-4285581402",
+   "title": "wszysttko co mam zawdzięczam sobie (interlude)",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 4285581402,
+   "link": "https://www.deezer.com/track/4285581402",
+   "pos": 49
+  },
+  {
+   "id": "dz-4285581422",
+   "title": "cla",
+   "artist": "Otsochodzi",
+   "album": "RIOTT",
+   "albumYear": 2026,
+   "feat": [
+    "Włodi",
+    "lohleq"
+   ],
+   "deezerId": 4285581422,
+   "link": "https://www.deezer.com/track/4285581422",
+   "pos": 50
+  },
+  {
+   "id": "dz-3310952811",
+   "title": "DAY ONE",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 3310952811,
+   "link": "https://www.deezer.com/track/3310952811",
+   "pos": 50
+  },
+  {
+   "id": "dz-1359123732",
+   "title": "Biggie",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123732,
+   "link": "https://www.deezer.com/track/1359123732",
+   "pos": 51
+  },
+  {
+   "id": "dz-4075158971",
+   "title": "znasz mnie?",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4075158971,
+   "link": "https://www.deezer.com/track/4075158971",
+   "pos": 51
+  },
+  {
+   "id": "dz-3019724251",
+   "title": "AHA",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "feat": [
+    "Pezet"
+   ],
+   "deezerId": 3019724251,
+   "link": "https://www.deezer.com/track/3019724251",
+   "pos": 52
+  },
+  {
+   "id": "dz-2827331892",
+   "title": "NIEWOLNIK",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2827331892,
+   "link": "https://www.deezer.com/track/2827331892",
+   "pos": 52
+  },
+  {
+   "id": "dz-99081448",
+   "title": "Polepiony",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081448,
+   "link": "https://www.deezer.com/track/99081448",
+   "pos": 53
   },
   {
    "id": "dz-2193598167",
@@ -267,64 +1304,2058 @@
     "Worek",
     "Nolyrics Beats"
    ],
-   "pos": 10,
    "deezerId": 2193598167,
-   "link": "https://www.deezer.com/track/2193598167"
+   "link": "https://www.deezer.com/track/2193598167",
+   "pos": 54
   },
   {
-   "id": "dz-4181767112",
-   "title": "WIĘCEJ NIEBA",
+   "id": "dz-1861669267",
+   "title": "Tarcho Terror",
    "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669267,
+   "link": "https://www.deezer.com/track/1861669267",
+   "pos": 54
+  },
+  {
+   "id": "dz-2163424747",
+   "title": "Deszcz",
+   "artist": "club2020",
+   "feat": [
+    "Margaret",
+    "Otsochodzi",
+    "schafter",
+    "Catchup",
+    "Dwa Sławy",
+    "GRUBY MIELZKY"
+   ],
+   "deezerId": 2163424747,
+   "link": "https://www.deezer.com/track/2163424747",
+   "pos": 55
+  },
+  {
+   "id": "dz-1039221692",
+   "title": "Reksiu",
+   "artist": "Margaret",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "deezerId": 1039221692,
+   "link": "https://www.deezer.com/track/1039221692",
+   "pos": 56
+  },
+  {
+   "id": "dz-1481258372",
+   "title": "Rutyna",
+   "artist": "Deemz",
+   "feat": [
+    "Sobel",
+    "OKI"
+   ],
+   "deezerId": 1481258372,
+   "link": "https://www.deezer.com/track/1481258372",
+   "pos": 56
+  },
+  {
+   "id": "dz-2146374257",
+   "title": "No weź",
+   "artist": "club2020",
    "feat": [
     "OKI",
-    "lohleq"
+    "Young Igi",
+    "Young Leosia",
+    "PSR"
    ],
-   "pos": 10,
-   "deezerId": 4181767112,
-   "link": "https://www.deezer.com/track/4181767112"
+   "deezerId": 2146374257,
+   "link": "https://www.deezer.com/track/2146374257",
+   "pos": 57
   },
   {
-   "id": "dz-3532262351",
-   "title": "BEZ NIKOGO OBOK",
-   "artist": "Mata",
-   "album": "3347",
+   "id": "dz-459567732",
+   "title": "Uzależniony",
+   "artist": "Smolasty",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "deezerId": 459567732,
+   "link": "https://www.deezer.com/track/459567732",
+   "pos": 57
+  },
+  {
+   "id": "dz-900445442",
+   "title": "DOM",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445442,
+   "link": "https://www.deezer.com/track/900445442",
+   "pos": 58
+  },
+  {
+   "id": "dz-3931899611",
+   "title": "nobodylovesu",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD1",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 3931899611,
+   "link": "https://www.deezer.com/track/3931899611",
+   "pos": 58
+  },
+  {
+   "id": "dz-2712058881",
+   "title": "BLOK!",
+   "artist": "Otsochodzi",
+   "feat": [
+    "lohleq",
+    "Suwal",
+    "Kusha"
+   ],
+   "deezerId": 2712058881,
+   "link": "https://www.deezer.com/track/2712058881",
+   "pos": 59
+  },
+  {
+   "id": "dz-2827331922",
+   "title": "PUK PUK PUK",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Otsochodzi",
+    "@atutowy"
+   ],
+   "deezerId": 2827331922,
+   "link": "https://www.deezer.com/track/2827331922",
+   "pos": 59
+  },
+  {
+   "id": "dz-3019736381",
+   "title": "Mini-show",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "feat": [
+    "Włodi"
+   ],
+   "deezerId": 3019736381,
+   "link": "https://www.deezer.com/track/3019736381",
+   "pos": 60
+  },
+  {
+   "id": "dz-3200785021",
+   "title": "BÓL",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
    "albumYear": 2025,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 3200785021,
+   "link": "https://www.deezer.com/track/3200785021",
+   "pos": 61
+  },
+  {
+   "id": "dz-4039877411",
+   "title": "w razie w",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD2",
+   "albumYear": 2026,
+   "feat": [
+    "Sobel",
+    "@atutowy"
+   ],
+   "deezerId": 4039877411,
+   "link": "https://www.deezer.com/track/4039877411",
+   "pos": 61
+  },
+  {
+   "id": "dz-3019736451",
+   "title": "Sezon",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "feat": [
+    "Ten Typ Mes",
+    "schafter"
+   ],
+   "deezerId": 3019736451,
+   "link": "https://www.deezer.com/track/3019736451",
+   "pos": 62
+  },
+  {
+   "id": "dz-2736429111",
+   "title": "WODA SODOWA",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2736429111,
+   "link": "https://www.deezer.com/track/2736429111",
+   "pos": 62
+  },
+  {
+   "id": "dz-2827332062",
+   "title": "DOM",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Young Igi",
+    "@atutowy"
+   ],
+   "deezerId": 2827332062,
+   "link": "https://www.deezer.com/track/2827332062",
+   "pos": 63
+  },
+  {
+   "id": "dz-1141419622",
+   "title": "Teraz Albo Nigdy",
+   "artist": "Eis",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "deezerId": 1141419622,
+   "link": "https://www.deezer.com/track/1141419622",
+   "pos": 63
+  },
+  {
+   "id": "dz-1777271917",
+   "title": "Bardziej Sobą Niż Kiedykolwiek",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 1777271917,
+   "link": "https://www.deezer.com/track/1777271917",
+   "pos": 64
+  },
+  {
+   "id": "dz-1830974497",
+   "title": "Poj*bane Stany",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Young Igi"
+   ],
+   "deezerId": 1830974497,
+   "link": "https://www.deezer.com/track/1830974497",
+   "pos": 64
+  },
+  {
+   "id": "dz-1777271887",
+   "title": "Fresh Water Soda",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "oxta",
+    "SHDØW"
+   ],
+   "deezerId": 1777271887,
+   "link": "https://www.deezer.com/track/1777271887",
+   "pos": 65
+  },
+  {
+   "id": "dz-2727885591",
+   "title": "Za Dużo",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 2727885591,
+   "link": "https://www.deezer.com/track/2727885591",
+   "pos": 65
+  },
+  {
+   "id": "dz-2827331972",
+   "title": "JESTEŚMY ZA MŁODZI",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Oskar83",
+    "@atutowy"
+   ],
+   "deezerId": 2827331972,
+   "link": "https://www.deezer.com/track/2827331972",
+   "pos": 66
+  },
+  {
+   "id": "dz-1861669277",
+   "title": "Taka Praca",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "feat": [
+    "Berson",
+    "@atutowy",
+    "Phunk'ill"
+   ],
+   "deezerId": 1861669277,
+   "link": "https://www.deezer.com/track/1861669277",
+   "pos": 66
+  },
+  {
+   "id": "dz-1777271657",
+   "title": "Perły",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "PSR"
+   ],
+   "deezerId": 1777271657,
+   "link": "https://www.deezer.com/track/1777271657",
+   "pos": 67
+  },
+  {
+   "id": "dz-1861669357",
+   "title": "Waka Flocka",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "feat": [
+    "Young Igi",
+    "OKI",
+    "Xthauun",
+    "Swizzy"
+   ],
+   "deezerId": 1861669357,
+   "link": "https://www.deezer.com/track/1861669357",
+   "pos": 67
+  },
+  {
+   "id": "dz-99081446",
+   "title": "Hai Ha",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081446,
+   "link": "https://www.deezer.com/track/99081446",
+   "pos": 68
+  },
+  {
+   "id": "dz-2827332052",
+   "title": "OK OK OK",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 2827332052,
+   "link": "https://www.deezer.com/track/2827332052",
+   "pos": 69
+  },
+  {
+   "id": "dz-1861669287",
+   "title": "Pomarańczowo",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669287,
+   "link": "https://www.deezer.com/track/1861669287",
+   "pos": 69
+  },
+  {
+   "id": "dz-3670192932",
+   "title": "FAKTY",
+   "artist": "Żabson",
+   "feat": [
+    "OKI",
+    "Pezet",
+    "Młody West",
+    "god.wifi"
+   ],
+   "deezerId": 3670192932,
+   "link": "https://www.deezer.com/track/3670192932",
+   "pos": 70
+  },
+  {
+   "id": "dz-3019724201",
+   "title": "Folder",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724201,
+   "link": "https://www.deezer.com/track/3019724201",
+   "pos": 70
+  },
+  {
+   "id": "dz-4075159091",
+   "title": "nic już nie będzie jak kiedyś ehh...",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "SHDØW"
+   ],
+   "deezerId": 4075159091,
+   "link": "https://www.deezer.com/track/4075159091",
+   "pos": 71
+  },
+  {
+   "id": "dz-3019736341",
+   "title": "Ruchy",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "deezerId": 3019736341,
+   "link": "https://www.deezer.com/track/3019736341",
+   "pos": 71
+  },
+  {
+   "id": "dz-3019744551",
+   "title": "Nagrania (00:37)",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Rosalie."
+   ],
+   "deezerId": 3019744551,
+   "link": "https://www.deezer.com/track/3019744551",
+   "pos": 72
+  },
+  {
+   "id": "dz-4039877401",
+   "title": "pierwszy cash",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47: CD2",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4039877401,
+   "link": "https://www.deezer.com/track/4039877401",
+   "pos": 72
+  },
+  {
+   "id": "dz-775958082",
+   "title": "Koła",
+   "artist": "OKI",
+   "feat": [
+    "Popkiller Młode Wilki"
+   ],
+   "deezerId": 775958082,
+   "link": "https://www.deezer.com/track/775958082",
+   "pos": 73
+  },
+  {
+   "id": "dz-3019736391",
+   "title": "Tydzień",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "deezerId": 3019736391,
+   "link": "https://www.deezer.com/track/3019736391",
+   "pos": 73
+  },
+  {
+   "id": "dz-99081456",
+   "title": "Dawaj Papier",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081456,
+   "link": "https://www.deezer.com/track/99081456",
+   "pos": 74
+  },
+  {
+   "id": "dz-2827331992",
+   "title": "OD ZERA",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Blaki Selektah",
+    "Deemz",
+    "The Returners"
+   ],
+   "deezerId": 2827331992,
+   "link": "https://www.deezer.com/track/2827331992",
+   "pos": 74
+  },
+  {
+   "id": "dz-1472106782",
+   "title": "Oni Nie Zamkną Mnie",
+   "artist": "OKI",
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO"
+   ],
+   "deezerId": 1472106782,
+   "link": "https://www.deezer.com/track/1472106782",
+   "pos": 75
+  },
+  {
+   "id": "dz-1777271807",
+   "title": "Stado Hartów",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "PSR",
+    "Phunk'ill"
+   ],
+   "deezerId": 1777271807,
+   "link": "https://www.deezer.com/track/1777271807",
+   "pos": 75
+  },
+  {
+   "id": "dz-1777271617",
+   "title": "I To Jest Fakt",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Magiera"
+   ],
+   "deezerId": 1777271617,
+   "link": "https://www.deezer.com/track/1777271617",
+   "pos": 76
+  },
+  {
+   "id": "dz-3019724341",
+   "title": "Jeżeli - Remix",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724341,
+   "link": "https://www.deezer.com/track/3019724341",
+   "pos": 76
+  },
+  {
+   "id": "dz-2827332002",
+   "title": "JEŚLI CHCIAŁBYŚ TO MOŻESZ WPAŚĆ",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "Kuban",
+    "@atutowy"
+   ],
+   "deezerId": 2827332002,
+   "link": "https://www.deezer.com/track/2827332002",
+   "pos": 77
+  },
+  {
+   "id": "dz-99081444",
+   "title": "Od początku",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081444,
+   "link": "https://www.deezer.com/track/99081444",
+   "pos": 77
+  },
+  {
+   "id": "dz-2129709397",
+   "title": "50 CENTÓW",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Ero JWP"
+   ],
+   "deezerId": 2129709397,
+   "link": "https://www.deezer.com/track/2129709397",
+   "pos": 78
+  },
+  {
+   "id": "dz-3019724231",
+   "title": "PLS (Design)",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724231,
+   "link": "https://www.deezer.com/track/3019724231",
+   "pos": 78
+  },
+  {
+   "id": "dz-1256061462",
+   "title": "Moonwalk",
+   "artist": "OKI",
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1256061462,
+   "link": "https://www.deezer.com/track/1256061462",
+   "pos": 79
+  },
+  {
+   "id": "dz-2827332022",
+   "title": "SEROTONINA",
+   "artist": "OKI",
+   "album": "ERA47",
+   "albumYear": 2024,
+   "feat": [
+    "SHDØW"
+   ],
+   "deezerId": 2827332022,
+   "link": "https://www.deezer.com/track/2827332022",
+   "pos": 79
+  },
+  {
+   "id": "dz-853807812",
+   "title": "Oopsy Daisy",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Young Igi"
+   ],
+   "deezerId": 853807812,
+   "link": "https://www.deezer.com/track/853807812",
+   "pos": 80
+  },
+  {
+   "id": "dz-1777271937",
+   "title": "Zwariowane Melodie",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 1777271937,
+   "link": "https://www.deezer.com/track/1777271937",
+   "pos": 80
+  },
+  {
+   "id": "dz-1777271897",
+   "title": "Po Co Ten Foch?",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Paluch",
+    "MARO"
+   ],
+   "deezerId": 1777271897,
+   "link": "https://www.deezer.com/track/1777271897",
+   "pos": 81
+  },
+  {
+   "id": "dz-3019735501",
+   "title": "Więcej Ruchów, Mniej... / Mtkgngg",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "Szopeen"
+   ],
+   "deezerId": 3019735501,
+   "link": "https://www.deezer.com/track/3019735501",
+   "pos": 81
+  },
+  {
+   "id": "dz-1777271767",
+   "title": "Albo Jest Zajebiście Albo Jest Smutno",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Young Igi",
+    "@atutowy"
+   ],
+   "deezerId": 1777271767,
+   "link": "https://www.deezer.com/track/1777271767",
+   "pos": 82
+  },
+  {
+   "id": "dz-3019724351",
+   "title": "Szacunek za Klasyk",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "feat": [
+    "Pelson"
+   ],
+   "deezerId": 3019724351,
+   "link": "https://www.deezer.com/track/3019724351",
+   "pos": 82
+  },
+  {
+   "id": "dz-4075158991",
+   "title": "goat/simp",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4075158991,
+   "link": "https://www.deezer.com/track/4075158991",
+   "pos": 83
+  },
+  {
+   "id": "dz-1359123842",
+   "title": "Transparentny",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123842,
+   "link": "https://www.deezer.com/track/1359123842",
+   "pos": 83
+  },
+  {
+   "id": "dz-3019735441",
+   "title": "Bon Voyage",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "Phunk'ill"
+   ],
+   "deezerId": 3019735441,
+   "link": "https://www.deezer.com/track/3019735441",
+   "pos": 84
+  },
+  {
+   "id": "dz-4075159041",
+   "title": "cyprus freestyle",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47"
+   ],
+   "deezerId": 4075159041,
+   "link": "https://www.deezer.com/track/4075159041",
+   "pos": 84
+  },
+  {
+   "id": "dz-2727885701",
+   "title": "Ceha Joint 2 (Skit)",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 2727885701,
+   "link": "https://www.deezer.com/track/2727885701",
+   "pos": 85
+  },
+  {
+   "id": "dz-4075159061",
+   "title": "krzycz dla mnie",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "bvdy47",
+    "Blaki Selektah"
+   ],
+   "deezerId": 4075159061,
+   "link": "https://www.deezer.com/track/4075159061",
+   "pos": 85
+  },
+  {
+   "id": "dz-1417755822",
+   "title": "Całe życie uczą mnie kontroli",
+   "artist": "Magiera",
    "feat": [
     "OKI"
    ],
-   "pos": 11,
-   "deezerId": 3532262351,
-   "link": "https://www.deezer.com/track/3532262351"
+   "deezerId": 1417755822,
+   "link": "https://www.deezer.com/track/1417755822",
+   "pos": 86
   },
   {
-   "id": "dz-1817971547",
-   "title": "Luty",
+   "id": "dz-4301977262",
+   "title": "Dziwak",
+   "artist": "Kaz Bałagane",
+   "feat": [
+    "Otsochodzi",
+    "DR AP"
+   ],
+   "deezerId": 4301977262,
+   "link": "https://www.deezer.com/track/4301977262",
+   "pos": 86
+  },
+  {
+   "id": "dz-2727885671",
+   "title": "Lifestyle",
    "artist": "Otsochodzi",
-   "pos": 11,
-   "deezerId": 1817971547,
-   "link": "https://www.deezer.com/track/1817971547"
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "Young Igi",
+    "lohleq",
+    "Antiquant"
+   ],
+   "deezerId": 2727885671,
+   "link": "https://www.deezer.com/track/2727885671",
+   "pos": 87
   },
   {
-   "id": "dz-1709007317",
-   "title": "Jeżyk!",
+   "id": "dz-2129709347",
+   "title": "POLITYK",
    "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Young Igi",
+    "zxbrv"
+   ],
+   "deezerId": 2129709347,
+   "link": "https://www.deezer.com/track/2129709347",
+   "pos": 87
+  },
+  {
+   "id": "dz-900445462",
+   "title": "Między nami",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "feat": [
+    "DJ Phunk'ill"
+   ],
+   "deezerId": 900445462,
+   "link": "https://www.deezer.com/track/900445462",
+   "pos": 88
+  },
+  {
+   "id": "dz-2007789227",
+   "title": "Whoop?",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789227,
+   "link": "https://www.deezer.com/track/2007789227",
+   "pos": 88
+  },
+  {
+   "id": "dz-901405422",
+   "title": "$ Class",
+   "artist": "Otsochodzi",
+   "deezerId": 901405422,
+   "link": "https://www.deezer.com/track/901405422",
+   "pos": 89
+  },
+  {
+   "id": "dz-2129709327",
+   "title": "DLA ZIOMALI",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Żabson",
+    "zxbrv"
+   ],
+   "deezerId": 2129709327,
+   "link": "https://www.deezer.com/track/2129709327",
+   "pos": 89
+  },
+  {
+   "id": "dz-2129675927",
+   "title": "Justin Bieber",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "deezerId": 2129675927,
+   "link": "https://www.deezer.com/track/2129675927",
+   "pos": 90
+  },
+  {
+   "id": "dz-900445482",
+   "title": "Wszystko co mam",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "feat": [
+    "Rosalie.",
+    "OKI"
+   ],
+   "deezerId": 900445482,
+   "link": "https://www.deezer.com/track/900445482",
+   "pos": 90
+  },
+  {
+   "id": "dz-900445582",
+   "title": "WW",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445582,
+   "link": "https://www.deezer.com/track/900445582",
+   "pos": 91
+  },
+  {
+   "id": "dz-879039572",
+   "title": "Pada",
+   "artist": "Otsochodzi",
+   "deezerId": 879039572,
+   "link": "https://www.deezer.com/track/879039572",
+   "pos": 92
+  },
+  {
+   "id": "dz-2471278251",
+   "title": "MUSZĘ TO WYKRZYCZEĆ",
+   "artist": "Sobel",
+   "feat": [
+    "OKI",
+    "Magiera"
+   ],
+   "deezerId": 2471278251,
+   "link": "https://www.deezer.com/track/2471278251",
+   "pos": 93
+  },
+  {
+   "id": "dz-1861669327",
+   "title": "Robię Taki Rap Od Kilku Lat Na Tarchominie",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669327,
+   "link": "https://www.deezer.com/track/1861669327",
+   "pos": 93
+  },
+  {
+   "id": "dz-3019746301",
+   "title": "Kręcę*",
+   "artist": "Otsochodzi",
+   "deezerId": 3019746301,
+   "link": "https://www.deezer.com/track/3019746301",
+   "pos": 94
+  },
+  {
+   "id": "dz-1921197627",
+   "title": "Pleasure",
+   "artist": "Young Igi",
+   "feat": [
+    "OKI",
+    "@atutowy"
+   ],
+   "deezerId": 1921197627,
+   "link": "https://www.deezer.com/track/1921197627",
+   "pos": 94
+  },
+  {
+   "id": "dz-4075159011",
+   "title": "bro",
+   "artist": "OKI",
+   "album": "REKLAMACJA'47",
+   "albumYear": 2026,
+   "feat": [
+    "SHDØW"
+   ],
+   "deezerId": 4075159011,
+   "link": "https://www.deezer.com/track/4075159011",
+   "pos": 95
+  },
+  {
+   "id": "dz-2727885691",
+   "title": "Do Zobaczenia, do Później",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq",
+    "Kusha"
+   ],
+   "deezerId": 2727885691,
+   "link": "https://www.deezer.com/track/2727885691",
+   "pos": 95
+  },
+  {
+   "id": "dz-2129709317",
+   "title": "77747",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Magiera"
+   ],
+   "deezerId": 2129709317,
+   "link": "https://www.deezer.com/track/2129709317",
+   "pos": 96
+  },
+  {
+   "id": "dz-1172113522",
+   "title": "Lobby",
+   "artist": "Otsochodzi",
    "feat": [
     "Nolyrics Beats"
    ],
-   "pos": 14,
-   "deezerId": 1709007317,
-   "link": "https://www.deezer.com/track/1709007317"
+   "deezerId": 1172113522,
+   "link": "https://www.deezer.com/track/1172113522",
+   "pos": 96
   },
   {
-   "id": "dz-2345897665",
-   "title": "Pogo",
-   "artist": "Kizo",
+   "id": "dz-900445522",
+   "title": "Kevin",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445522,
+   "link": "https://www.deezer.com/track/900445522",
+   "pos": 97
+  },
+  {
+   "id": "dz-2015518647",
+   "title": "Pokora",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
    "feat": [
-    "OKI"
+    "nearr",
+    "Girson",
+    "DJ Blaki Selektah"
    ],
-   "pos": 15,
-   "deezerId": 2345897665,
-   "link": "https://www.deezer.com/track/2345897665"
+   "deezerId": 2015518647,
+   "link": "https://www.deezer.com/track/2015518647",
+   "pos": 97
+  },
+  {
+   "id": "dz-3025160121",
+   "title": "Tel3f0ny",
+   "artist": "Otsochodzi",
+   "deezerId": 3025160121,
+   "link": "https://www.deezer.com/track/3025160121",
+   "pos": 98
+  },
+  {
+   "id": "dz-1861669377",
+   "title": "SMS",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "feat": [
+    "GRUBY MIELZKY"
+   ],
+   "deezerId": 1861669377,
+   "link": "https://www.deezer.com/track/1861669377",
+   "pos": 99
+  },
+  {
+   "id": "dz-2129709357",
+   "title": "ZA KAŻDĄ Z MOICH PRÓŚB",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Paluch",
+    "Kubi Producent"
+   ],
+   "deezerId": 2129709357,
+   "link": "https://www.deezer.com/track/2129709357",
+   "pos": 99
+  },
+  {
+   "id": "dz-1777271867",
+   "title": "Od Środy Do Wtorku",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Nolyrics Beats"
+   ],
+   "deezerId": 1777271867,
+   "link": "https://www.deezer.com/track/1777271867",
+   "pos": 100
+  },
+  {
+   "id": "dz-3019735551",
+   "title": "Outro",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735551,
+   "link": "https://www.deezer.com/track/3019735551",
+   "pos": 100
+  },
+  {
+   "id": "dz-2007894027",
+   "title": "Baddest",
+   "artist": "OKI",
+   "deezerId": 2007894027,
+   "link": "https://www.deezer.com/track/2007894027",
+   "pos": 101
+  },
+  {
+   "id": "dz-2510173871",
+   "title": "WSZYSTKO GUCCI",
+   "artist": "Young Igi",
+   "feat": [
+    "Otsochodzi",
+    "Sergiusz",
+    "2K"
+   ],
+   "deezerId": 2510173871,
+   "link": "https://www.deezer.com/track/2510173871",
+   "pos": 101
+  },
+  {
+   "id": "dz-99081454",
+   "title": "Ostatnie",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081454,
+   "link": "https://www.deezer.com/track/99081454",
+   "pos": 102
+  },
+  {
+   "id": "dz-2129709407",
+   "title": "TAK BARDZO",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "DZIARMA",
+    "Gverilla",
+    "Swizzy",
+    "2latefor"
+   ],
+   "deezerId": 2129709407,
+   "link": "https://www.deezer.com/track/2129709407",
+   "pos": 102
+  },
+  {
+   "id": "dz-2007789217",
+   "title": "Musze Zyc",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789217,
+   "link": "https://www.deezer.com/track/2007789217",
+   "pos": 103
+  },
+  {
+   "id": "dz-3200785001",
+   "title": "PATRZ NA NIEBO JAK PIERDOLNIE",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2025,
+   "feat": [
+    "lohleq",
+    "Antiquant"
+   ],
+   "deezerId": 3200785001,
+   "link": "https://www.deezer.com/track/3200785001",
+   "pos": 103
+  },
+  {
+   "id": "dz-3310952821",
+   "title": "SLUMDOG!",
+   "artist": "OKI",
+   "feat": [
+    "@atutowy"
+   ],
+   "deezerId": 3310952821,
+   "link": "https://www.deezer.com/track/3310952821",
+   "pos": 104
+  },
+  {
+   "id": "dz-3019736361",
+   "title": "Za co?!",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "feat": [
+    "Young Igi"
+   ],
+   "deezerId": 3019736361,
+   "link": "https://www.deezer.com/track/3019736361",
+   "pos": 104
+  },
+  {
+   "id": "dz-2129675947",
+   "title": "Pull Up Faded",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "deezerId": 2129675947,
+   "link": "https://www.deezer.com/track/2129675947",
+   "pos": 105
+  },
+  {
+   "id": "dz-3019735491",
+   "title": "Slam / Steelo",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "Phunk'ill"
+   ],
+   "deezerId": 3019735491,
+   "link": "https://www.deezer.com/track/3019735491",
+   "pos": 105
+  },
+  {
+   "id": "dz-3019735531",
+   "title": "Ostatni Kurs",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "RAS"
+   ],
+   "deezerId": 3019735531,
+   "link": "https://www.deezer.com/track/3019735531",
+   "pos": 106
+  },
+  {
+   "id": "dz-2007789197",
+   "title": "Zimna Wodka",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789197,
+   "link": "https://www.deezer.com/track/2007789197",
+   "pos": 106
+  },
+  {
+   "id": "dz-2007789187",
+   "title": "Fre4sty7e",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789187,
+   "link": "https://www.deezer.com/track/2007789187",
+   "pos": 107
+  },
+  {
+   "id": "dz-3019735431",
+   "title": "Yo Mamo!",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735431,
+   "link": "https://www.deezer.com/track/3019735431",
+   "pos": 107
+  },
+  {
+   "id": "dz-2129675937",
+   "title": "Na kodach",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "Gedz"
+   ],
+   "deezerId": 2129675937,
+   "link": "https://www.deezer.com/track/2129675937",
+   "pos": 108
+  },
+  {
+   "id": "dz-2727885661",
+   "title": "Wesołych Świąt",
+   "artist": "Otsochodzi",
+   "album": "TTHE GRIND",
+   "albumYear": 2024,
+   "feat": [
+    "lohleq"
+   ],
+   "deezerId": 2727885661,
+   "link": "https://www.deezer.com/track/2727885661",
+   "pos": 108
+  },
+  {
+   "id": "dz-2129709337",
+   "title": "JEDEN DZIEŃ",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "AWGS"
+   ],
+   "deezerId": 2129709337,
+   "link": "https://www.deezer.com/track/2129709337",
+   "pos": 109
+  },
+  {
+   "id": "dz-3019724221",
+   "title": "Nienawidzą",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "feat": [
+    "Włodi"
+   ],
+   "deezerId": 3019724221,
+   "link": "https://www.deezer.com/track/3019724221",
+   "pos": 109
+  },
+  {
+   "id": "dz-3019728161",
+   "title": "A & K",
+   "artist": "Otsochodzi",
+   "deezerId": 3019728161,
+   "link": "https://www.deezer.com/track/3019728161",
+   "pos": 110
+  },
+  {
+   "id": "dz-2195999407",
+   "title": "Hop",
+   "artist": "Żabson",
+   "feat": [
+    "OKI",
+    "LDO"
+   ],
+   "deezerId": 2195999407,
+   "link": "https://www.deezer.com/track/2195999407",
+   "pos": 110
+  },
+  {
+   "id": "dz-1777271927",
+   "title": "Total Bandits Polne",
+   "artist": "OKI",
+   "album": "PRODUKT47",
+   "albumYear": 2022,
+   "feat": [
+    "Harnol Gang",
+    "Master Orbit"
+   ],
+   "deezerId": 1777271927,
+   "link": "https://www.deezer.com/track/1777271927",
+   "pos": 111
+  },
+  {
+   "id": "dz-1861669367",
+   "title": "Z Czym Do Ludzi?",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "feat": [
+    "Nolyrics Beats"
+   ],
+   "deezerId": 1861669367,
+   "link": "https://www.deezer.com/track/1861669367",
+   "pos": 111
+  },
+  {
+   "id": "dz-1359123762",
+   "title": "Jak To Ma Być",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "@atutowy"
+   ],
+   "deezerId": 1359123762,
+   "link": "https://www.deezer.com/track/1359123762",
+   "pos": 112
+  },
+  {
+   "id": "dz-99081452",
+   "title": "Panorama",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081452,
+   "link": "https://www.deezer.com/track/99081452",
+   "pos": 112
+  },
+  {
+   "id": "dz-3019724311",
+   "title": "Benjamin (Super Supreme Pizza)",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724311,
+   "link": "https://www.deezer.com/track/3019724311",
+   "pos": 113
+  },
+  {
+   "id": "dz-2015518677",
+   "title": "Mam W Nich",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518677,
+   "link": "https://www.deezer.com/track/2015518677",
+   "pos": 113
+  },
+  {
+   "id": "dz-900445552",
+   "title": "Póki co",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "feat": [
+    "Szopeen"
+   ],
+   "deezerId": 900445552,
+   "link": "https://www.deezer.com/track/900445552",
+   "pos": 114
+  },
+  {
+   "id": "dz-2015518637",
+   "title": "Ślad",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518637,
+   "link": "https://www.deezer.com/track/2015518637",
+   "pos": 114
+  },
+  {
+   "id": "dz-2129675967",
+   "title": "Kochać bloki",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "Szpaku"
+   ],
+   "deezerId": 2129675967,
+   "link": "https://www.deezer.com/track/2129675967",
+   "pos": 115
+  },
+  {
+   "id": "dz-99081450",
+   "title": "Widzisz Więcej",
+   "artist": "Otsochodzi",
+   "album": "7",
+   "albumYear": 2015,
+   "deezerId": 99081450,
+   "link": "https://www.deezer.com/track/99081450",
+   "pos": 115
+  },
+  {
+   "id": "dz-3019724271",
+   "title": "Zielona Herbata (Wprowadzenie)",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724271,
+   "link": "https://www.deezer.com/track/3019724271",
+   "pos": 116
+  },
+  {
+   "id": "dz-2015518657",
+   "title": "Żyjemy",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518657,
+   "link": "https://www.deezer.com/track/2015518657",
+   "pos": 116
+  },
+  {
+   "id": "dz-2015518627",
+   "title": "Cześć, Oki",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518627,
+   "link": "https://www.deezer.com/track/2015518627",
+   "pos": 117
+  },
+  {
+   "id": "dz-3019735541",
+   "title": "To Koniec",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735541,
+   "link": "https://www.deezer.com/track/3019735541",
+   "pos": 117
+  },
+  {
+   "id": "dz-3019735461",
+   "title": "0 Słów",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735461,
+   "link": "https://www.deezer.com/track/3019735461",
+   "pos": 118
+  },
+  {
+   "id": "dz-2007789157",
+   "title": "47universe Arrival",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789157,
+   "link": "https://www.deezer.com/track/2007789157",
+   "pos": 118
+  },
+  {
+   "id": "dz-1359123872",
+   "title": "Paleta Barw",
+   "artist": "OKI",
+   "album": "OIO",
+   "albumYear": 2021,
+   "feat": [
+    "Young Igi",
+    "Otsochodzi",
+    "OIO",
+    "SHDØW"
+   ],
+   "deezerId": 1359123872,
+   "link": "https://www.deezer.com/track/1359123872",
+   "pos": 119
+  },
+  {
+   "id": "dz-889415742",
+   "title": "Warsaw Local Boy",
+   "artist": "Otsochodzi",
+   "deezerId": 889415742,
+   "link": "https://www.deezer.com/track/889415742",
+   "pos": 119
+  },
+  {
+   "id": "dz-2129709447",
+   "title": "TRUP",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Skrywa"
+   ],
+   "deezerId": 2129709447,
+   "link": "https://www.deezer.com/track/2129709447",
+   "pos": 120
+  },
+  {
+   "id": "dz-3019700901",
+   "title": "Nigdy już nie będzie jak kiedyś",
+   "artist": "Otsochodzi",
+   "deezerId": 3019700901,
+   "link": "https://www.deezer.com/track/3019700901",
+   "pos": 121
+  },
+  {
+   "id": "dz-2129675977",
+   "title": "Wracam do domu",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "ZetHa"
+   ],
+   "deezerId": 2129675977,
+   "link": "https://www.deezer.com/track/2129675977",
+   "pos": 121
+  },
+  {
+   "id": "dz-1844406767",
+   "title": "Bon Voyage - Lech Music 2020",
+   "artist": "Albo Inaczej",
+   "feat": [
+    "Laki Lan",
+    "Otsochodzi"
+   ],
+   "deezerId": 1844406767,
+   "link": "https://www.deezer.com/track/1844406767",
+   "pos": 122
+  },
+  {
+   "id": "dz-2129675897",
+   "title": "Ktoś czeka",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "deezerId": 2129675897,
+   "link": "https://www.deezer.com/track/2129675897",
+   "pos": 122
+  },
+  {
+   "id": "dz-2129675907",
+   "title": "Voodoo",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "Paluch"
+   ],
+   "deezerId": 2129675907,
+   "link": "https://www.deezer.com/track/2129675907",
+   "pos": 123
+  },
+  {
+   "id": "dz-3019747911",
+   "title": "Yessirski",
+   "artist": "Otsochodzi",
+   "feat": [
+    "Nolyrics Beats"
+   ],
+   "deezerId": 3019747911,
+   "link": "https://www.deezer.com/track/3019747911",
+   "pos": 123
+  },
+  {
+   "id": "dz-900445472",
+   "title": "Czego?!",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445472,
+   "link": "https://www.deezer.com/track/900445472",
+   "pos": 124
+  },
+  {
+   "id": "dz-2129709417",
+   "title": "SUK",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "2K",
+    "The Returners"
+   ],
+   "deezerId": 2129709417,
+   "link": "https://www.deezer.com/track/2129709417",
+   "pos": 124
+  },
+  {
+   "id": "dz-900445532",
+   "title": "5AM IN Greece",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445532,
+   "link": "https://www.deezer.com/track/900445532",
+   "pos": 125
+  },
+  {
+   "id": "dz-2015518687",
+   "title": "Wstyd",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr",
+    "Girson"
+   ],
+   "deezerId": 2015518687,
+   "link": "https://www.deezer.com/track/2015518687",
+   "pos": 125
+  },
+  {
+   "id": "dz-2129709367",
+   "title": "NOWY CZEK",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Otsochodzi",
+    "The Returners"
+   ],
+   "deezerId": 2129709367,
+   "link": "https://www.deezer.com/track/2129709367",
+   "pos": 126
+  },
+  {
+   "id": "dz-3019729601",
+   "title": "Sumienie - Asfalt 20 Remix",
+   "artist": "Otsochodzi",
+   "feat": [
+    "RAS",
+    "O.S.T.R."
+   ],
+   "deezerId": 3019729601,
+   "link": "https://www.deezer.com/track/3019729601",
+   "pos": 126
+  },
+  {
+   "id": "dz-2015518697",
+   "title": "Fake",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr",
+    "Senti"
+   ],
+   "deezerId": 2015518697,
+   "link": "https://www.deezer.com/track/2015518697",
+   "pos": 127
+  },
+  {
+   "id": "dz-3019736431",
+   "title": "Produkt",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "deezerId": 3019736431,
+   "link": "https://www.deezer.com/track/3019736431",
+   "pos": 127
+  },
+  {
+   "id": "dz-2129675957",
+   "title": "Flashlight",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "The Returners"
+   ],
+   "deezerId": 2129675957,
+   "link": "https://www.deezer.com/track/2129675957",
+   "pos": 128
+  },
+  {
+   "id": "dz-900445502",
+   "title": "Ocean Blue",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "feat": [
+    "Julian Uhu"
+   ],
+   "deezerId": 900445502,
+   "link": "https://www.deezer.com/track/900445502",
+   "pos": 129
+  },
+  {
+   "id": "dz-2007789237",
+   "title": "Vestax",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789237,
+   "link": "https://www.deezer.com/track/2007789237",
+   "pos": 129
+  },
+  {
+   "id": "dz-2120107387",
+   "title": "GOAT",
+   "artist": "ZetHa",
+   "feat": [
+    "OKI",
+    "Qry"
+   ],
+   "deezerId": 2120107387,
+   "link": "https://www.deezer.com/track/2120107387",
+   "pos": 130
+  },
+  {
+   "id": "dz-3019735451",
+   "title": "Znowu Zamuliłem",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "ZETENWUPE"
+   ],
+   "deezerId": 3019735451,
+   "link": "https://www.deezer.com/track/3019735451",
+   "pos": 130
+  },
+  {
+   "id": "dz-2007789167",
+   "title": "Drug",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "feat": [
+    "The Returners"
+   ],
+   "deezerId": 2007789167,
+   "link": "https://www.deezer.com/track/2007789167",
+   "pos": 131
+  },
+  {
+   "id": "dz-3019724321",
+   "title": "Stop",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724321,
+   "link": "https://www.deezer.com/track/3019724321",
+   "pos": 131
+  },
+  {
+   "id": "dz-900445542",
+   "title": "Mowią (2020)",
+   "artist": "Otsochodzi",
+   "album": "2011",
+   "albumYear": 2020,
+   "deezerId": 900445542,
+   "link": "https://www.deezer.com/track/900445542",
+   "pos": 132
+  },
+  {
+   "id": "dz-2129709427",
+   "title": "NIE MARTW SIĘ MAMO",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "deezerId": 2129709427,
+   "link": "https://www.deezer.com/track/2129709427",
+   "pos": 132
+  },
+  {
+   "id": "dz-2129675917",
+   "title": "Dysze",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "deezerId": 2129675917,
+   "link": "https://www.deezer.com/track/2129675917",
+   "pos": 133
+  },
+  {
+   "id": "dz-2197347677",
+   "title": "Mam chill",
+   "artist": "Sitek",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "deezerId": 2197347677,
+   "link": "https://www.deezer.com/track/2197347677",
+   "pos": 133
+  },
+  {
+   "id": "dz-3019724241",
+   "title": "R.J.",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724241,
+   "link": "https://www.deezer.com/track/3019724241",
+   "pos": 134
+  },
+  {
+   "id": "dz-2129675987",
+   "title": "Tyle próśb",
+   "artist": "OKI",
+   "album": "47playground",
+   "albumYear": 2020,
+   "feat": [
+    "Phunk'ill"
+   ],
+   "deezerId": 2129675987,
+   "link": "https://www.deezer.com/track/2129675987",
+   "pos": 134
+  },
+  {
+   "id": "dz-2015518707",
+   "title": "Tjt",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518707,
+   "link": "https://www.deezer.com/track/2015518707",
+   "pos": 135
+  },
+  {
+   "id": "dz-3019736411",
+   "title": "Wizje",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "deezerId": 3019736411,
+   "link": "https://www.deezer.com/track/3019736411",
+   "pos": 135
+  },
+  {
+   "id": "dz-3019735521",
+   "title": "Lek",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735521,
+   "link": "https://www.deezer.com/track/3019735521",
+   "pos": 136
+  },
+  {
+   "id": "dz-2007789207",
+   "title": "Pokolenie 98",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789207,
+   "link": "https://www.deezer.com/track/2007789207",
+   "pos": 136
+  },
+  {
+   "id": "dz-3019724281",
+   "title": "Bez '00",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724281,
+   "link": "https://www.deezer.com/track/3019724281",
+   "pos": 137
+  },
+  {
+   "id": "dz-2129709437",
+   "title": "OBRACAM KOŁEM",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "Magiera"
+   ],
+   "deezerId": 2129709437,
+   "link": "https://www.deezer.com/track/2129709437",
+   "pos": 137
+  },
+  {
+   "id": "dz-2007789177",
+   "title": "Bije W Serce",
+   "artist": "OKI",
+   "album": "47universe",
+   "albumYear": 2019,
+   "deezerId": 2007789177,
+   "link": "https://www.deezer.com/track/2007789177",
+   "pos": 138
+  },
+  {
+   "id": "dz-3019735471",
+   "title": "Kolejny Dzień",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "feat": [
+    "Hades"
+   ],
+   "deezerId": 3019735471,
+   "link": "https://www.deezer.com/track/3019735471",
+   "pos": 138
+  },
+  {
+   "id": "dz-3019735511",
+   "title": "Kwestia Nastawienia",
+   "artist": "Otsochodzi",
+   "album": "Slam",
+   "albumYear": 2016,
+   "deezerId": 3019735511,
+   "link": "https://www.deezer.com/track/3019735511",
+   "pos": 139
+  },
+  {
+   "id": "dz-2129709387",
+   "title": "SKIT O MARIHUANIE",
+   "artist": "OKI",
+   "album": "77747mixtape",
+   "albumYear": 2020,
+   "feat": [
+    "The Returners"
+   ],
+   "deezerId": 2129709387,
+   "link": "https://www.deezer.com/track/2129709387",
+   "pos": 139
+  },
+  {
+   "id": "dz-2015518617",
+   "title": "Introdukcja",
+   "artist": "OKI",
+   "album": "Oki & Nearr",
+   "albumYear": 2018,
+   "feat": [
+    "nearr"
+   ],
+   "deezerId": 2015518617,
+   "link": "https://www.deezer.com/track/2015518617",
+   "pos": 140
+  },
+  {
+   "id": "dz-3019736441",
+   "title": "OMG",
+   "artist": "Otsochodzi",
+   "album": "Miłość",
+   "albumYear": 2019,
+   "deezerId": 3019736441,
+   "link": "https://www.deezer.com/track/3019736441",
+   "pos": 140
+  },
+  {
+   "id": "dz-1844516107",
+   "title": "Paczkomat",
+   "artist": "Otsochodzi",
+   "feat": [
+    "PAKO",
+    "Szopeen",
+    "BAHsick"
+   ],
+   "deezerId": 1844516107,
+   "link": "https://www.deezer.com/track/1844516107",
+   "pos": 141
+  },
+  {
+   "id": "dz-1861669237",
+   "title": "Intro 2021",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669237,
+   "link": "https://www.deezer.com/track/1861669237",
+   "pos": 142
+  },
+  {
+   "id": "dz-2293768875",
+   "title": "Kotlina Fellaz",
+   "artist": "HAŁASTRA",
+   "feat": [
+    "Otsochodzi"
+   ],
+   "deezerId": 2293768875,
+   "link": "https://www.deezer.com/track/2293768875",
+   "pos": 143
+  },
+  {
+   "id": "dz-3019724301",
+   "title": "Szary Uśmiech",
+   "artist": "Otsochodzi",
+   "album": "Nowy Kolor",
+   "albumYear": 2017,
+   "deezerId": 3019724301,
+   "link": "https://www.deezer.com/track/3019724301",
+   "pos": 144
+  },
+  {
+   "id": "dz-1861669347",
+   "title": "Ceha Joint (Skit)",
+   "artist": "Otsochodzi",
+   "album": "Tarcho Terror",
+   "albumYear": 2022,
+   "deezerId": 1861669347,
+   "link": "https://www.deezer.com/track/1861669347",
+   "pos": 145
+  },
+  {
+   "id": "dz-3451716261",
+   "title": "MONOPOLY",
+   "artist": "Berson",
+   "feat": [
+    "Otsochodzi",
+    "kyonearth",
+    "Brojustchill",
+    "Pedro"
+   ],
+   "deezerId": 3451716261,
+   "link": "https://www.deezer.com/track/3451716261",
+   "pos": 146
   }
  ]
 }
