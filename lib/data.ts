@@ -6,7 +6,7 @@ import type { Level, Library, TekstEntry, Track, WersEntry } from './types';
 
 const banned = new Set(artistsConfig.banned.map(norm));
 
-/** Zasada Taco: wyrzucamy utwory, w których wykluczony wykonawca jest głównym (featy zostają). */
+/** Lista banned: wyrzucamy utwory, w których wykluczony wykonawca jest głównym (featy zostają). */
 export const LIB: Library = {
   ...(tracksJson as unknown as Library),
   tracks: (tracksJson as unknown as Library).tracks.filter((t) => !banned.has(norm(t.artist))),

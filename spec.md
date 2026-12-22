@@ -8,7 +8,7 @@ Gra w zgadywanie polskiego rapu w stylu Heardle/Wordle. Ten dokument opisuje **d
 
 - Język interfejsu: polski. Ton krótki, luźny, „jak ziomek”, bez marketingowych haseł.
 - Brak trybu 1v1.
-- **Zasada Taco:** zero utworów, w których **Taco Hemingway jest głównym wykonawcą**. Featy z Taco zostają. Taco nie ma własnej karty wykonawcy (także w grupie „Featy”).
+- **Wykonawcy spoza gry:** kto jest na liście `banned` w `config/artists.json`, nie pojawia się jako główny wykonawca i nie ma własnej karty. Featy zostają.
 - Wykonawcy na start: **Otsochodzi** i **OKI** (w prototypie zastąpieni zmyślonymi demo-wykonawcami).
 - Mobile-first (ruch z TikToka/IG), ale ma dobrze wyglądać na komputerze.
 - Jasny i ciemny motyw.
@@ -198,6 +198,6 @@ Legenda: 🟩 trafione, 🟥 pudło, 🟨 dobry wykonawca, ⬛ pominięte, ⬜ n
 1. Next.js + hosting (Vercel). Numer dnia i utwór dnia liczone na serwerze (strefa Europe/Warsaw).
 2. Audio: podglądy 30 s z Deezer API przez własne API routes (linki wygasają – pobierać na świeżo) + link „Posłuchaj na Deezerze”. Podglądy są ze środka utworu, więc gra sama szuka w nich pierwszego bitu. SoundCloud Widget grałby od 0:00, ale jego regulamin wymaga pisemnej zgody dla stron o jednym gatunku lub wykonawcy, więc bez zgody go nie podpinamy. **Nie używać** YouTube z ukrytym playerem ani Spotify (zabraniają tego ich zasady).
 3. Prawdziwe okładki zamiast czarnych kwadratów z inicjałami.
-4. Baza utworów Otsochodzi i OKI z albumami, singlami i featami; filtr Taco.
+4. Baza utworów Otsochodzi i OKI z albumami, singlami i featami; filtr `banned`.
 5. Fragmenty tekstów i wersy (ręcznie).
 6. Globalny ranking (później).

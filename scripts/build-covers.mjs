@@ -19,7 +19,7 @@ for (const id of ids) {
   if (!al) continue;
   const { mains, feat } = credits(al);
   const main = mains[0];
-  if (!main || banned.has(norm(main)) || SKIP.test(al.title)) continue; // zasada Taco
+  if (!main || banned.has(norm(main)) || SKIP.test(al.title)) continue; // lista banned
   // Czyje to wydanie: własne wykonawcy, a wspólne albo cudze tylko wtedy, gdy jest co najmniej w połowie utworów.
   // Rola „Main” na Deezerze nie wystarcza, bo dostają ją też goście.
   const people = [...mains, ...feat];

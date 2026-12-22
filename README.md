@@ -1,81 +1,97 @@
 # bitdle
 
-Zgadnij polski rap po pierwszych sekundach, po tekście albo dokończ wers.
+Codzienna zgadywanka z polskiego rapu. Słyszysz **0,1 sekundy** numeru. Wiesz już, co to?
 
-**Zagraj:** https://wisniowastudio.github.io/Bitdle/
+### [▶ Zagraj teraz](https://wisniowastudio.github.io/Bitdle/)
+
+Za darmo, bez konta i bez instalowania, na telefonie i na komputerze.
+
+<p align="center">
+  <img src="docs/bitdle.png" alt="Ekran gry bitdle w jasnym i ciemnym motywie" width="760">
+</p>
+
+## Tryby
+
+| | Na czym polega | Próby |
+|---|---|---|
+| **Audio** | Słuchasz fragmentu od pierwszego bitu: 0,1 → 0,5 → 1 → 2 → 5 → 15 s. Przed 5. strzałem poznajesz wykonawcę, a przed 6. także album. | 6 |
+| **Okładka** | Zgadujesz album albo singiel po rozpikselowanej okładce, która wyostrza się z każdym pudłem. | 6 |
+| **Tekst** | Fragment tekstu odsłania się słowo po słowie. | *już wkrótce* |
+| **Dokończ wers** | Dopisujesz brakujące słowa. | *już wkrótce* |
+
+**Codzienna:** trzy zagadki dziennie (łatwa, średnia i trudna), takie same dla wszystkich. Nowe są o północy. Traf cokolwiek każdego dnia, a Twoja passa będzie rosła.
+
+**Bez końca:** gra na jednym życiu, aż do pierwszego pudła. Sam wybierasz wykonawców, a nawet pojedyncze albumy, single i featy.
+
+Im popularniejszy numer, tym łatwiejszy poziom.
+
+## Wykonawcy
+
+Otsochodzi · OKI · Mata · Bedoes 2115 · Malik Montana · Sobel · White 2115 · Pezet · Żabson · Young Igi · wane
+
+To ponad 1500 utworów i 700 okładek, a lista rośnie. Brakuje kogoś? [Napisz w Issues](https://github.com/WisniowaStudio/Bitdle/issues).
 
 ---
 
-## O co chodzi
+## Dla programistów
 
-- **Audio**: słyszysz 0,1 s utworu. Każde pudło albo pominięcie wydłuża fragment: 0,5 → 1 → 2 → 5 → 15 s. Masz 6 prób.
-- **Tekst**: fragment tekstu odsłania się po jednym słowie, maksymalnie 15.
-- **Dokończ wers**: dopisz brakujące słowa. Po każdym pudle w luce pojawia się podpowiedź: liczba słów, liczba liter, pierwsze litery. Masz 4 próby.
+Strona jest statyczna: Next.js (App Router), TypeScript i CSS Modules, bez serwera i bez bazy danych. Wyniki gracza zostają w jego przeglądarce. Fragmenty audio i obrazy ładują się prosto z Deezera.
 
-Dwa tryby:
+### Uruchomienie
 
-- **Codzienna**: trzy utwory dnia (łatwy, średni, trudny), te same dla wszystkich.
-- **Bez końca**: utwór za utworem na jednym życiu. Możesz wybrać wykonawców, albumy, single i featy.
-
-Trudność zależy od popularności utworu. Łatwy to największe hity.
-
-## Uruchomienie u siebie
+Potrzebny jest Node.js 22 (co najmniej 22.18).
 
 ```bash
+git clone https://github.com/WisniowaStudio/Bitdle.git
+cd Bitdle
 npm install
 npm run dev
 ```
 
-Strona startuje na http://localhost:3000.
+Gra działa pod adresem http://localhost:3000.
 
-## Hosting na GitHub Pages
+### Jak dodać wykonawcę
 
-Każdy push na `main` buduje statyczną wersję strony i wrzuca ją na GitHub Pages (`.github/workflows/pages.yml`).
+1. Dopisz go w [`config/artists.json`](config/artists.json) i wrzuć zmianę na `main`.
+2. GitHub Actions sam pobierze utwory i okładki, a potem przebuduje stronę. Trwa to około 15 minut.
 
-Przy pierwszym razie trzeba włączyć Pages w repozytorium: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Potem wystarczy pushować.
+Na Deezerze bywa kilku wykonawców o tej samej nazwie. Podaj wtedy `ids` z adresu właściwego profilu, a jeśli kilka osób dzieli jeden profil, także listę płyt w `albums`. Wszystkie pola są opisane na początku pliku.
 
-GitHub Pages nie ma serwera, więc przeglądarka bierze utwór dnia z kalendarza według strefy czasowej Europe/Warsaw. Fragmenty audio, okładki i zdjęcia gra bierze w przeglądarce prosto z Deezera (30-sekundowe podglądy).
+Dzisiejsza zagadka się przy tym nie zmienia. Nowe utwory wchodzą do gry codziennej od jutra.
 
-## Baza utworów
+### Automaty
 
-`data/tracks.json` to prawdziwa dyskografia wykonawców z `config/artists.json` (albumy, EP-ki, single i featy z topki), pobrana z Deezera. Trudność zależy od popularności utworu na Deezerze. Bazę buduje skrypt `scripts/build-db.mjs`.
+| Workflow | Co robi |
+|---|---|
+| **GitHub Pages** | buduje i publikuje stronę po każdej zmianie na `main` |
+| **Baza utworów** | odświeża `data/tracks.json` i kalendarz zagadek Audio |
+| **Okładki** | odświeża `data/covers.json` i kalendarz zagadek z okładkami |
 
-Żeby odświeżyć bazę albo dodać wykonawcę:
+Każdy można też uruchomić ręcznie: **Actions → nazwa → Run workflow**.
 
-1. Dopisz wykonawcę w `config/artists.json` (albo nic nie zmieniaj, jeśli chcesz tylko odświeżyć). Uwaga: na Deezerze bywa kilku wykonawców o tej samej nazwie. Wtedy podaj `ids` z adresu profilu (jak przy Macie).
-2. Wejdź w **Actions → Baza utworów → Run workflow**. Zmiana `config/artists.json` uruchamia to samo automatycznie.
-3. Workflow sam zapisze nową bazę i przebuduje stronę.
+We własnym forku włącz najpierw **Settings → Pages → Source: GitHub Actions**.
 
-Zagadki dnia są ułożone na przód w `data/dni-audio.json` i `data/dni-okladka.json` (skrypt `npm run dni`, workflow robi to sam). Dzień, który już trwa, zostaje bez zmian, a nowe utwory wchodzą od jutra. Nic nie powtarza się przez 60 dni.
+### Struktura
 
-## Okładki
+```
+app/          strony
+components/   interfejs gry
+lib/          logika: dzień, losowanie, wykrywanie bitu, zapis wyników
+config/       lista wykonawców
+data/         utwory, okładki i kalendarz zagadek (generowane)
+scripts/      pobieranie danych z Deezera
+spec.md       pełny opis gry i zasad
+```
 
-Tryb Okładka bierze listę wydań z `data/covers.json` (skrypt `scripts/build-covers.mjs`, workflow **Okładki**). Same obrazy ładują się z Deezera w przeglądarce.
+<details>
+<summary>Tryby z tekstami</summary>
 
-## Teksty (Tekst i Dokończ wers)
+Tekst i Dokończ wers włączą się, gdy w `data/teksty.json` pojawią się wpisy. Plik można złożyć w [formularzu](https://wisniowastudio.github.io/Bitdle/dodaj/) z krótkich fragmentów wpisanych ręcznie.
 
-Najprościej: formularz **/dodaj/** na stronie gry (https://wisniowastudio.github.io/Bitdle/dodaj/) składa gotowy `data/teksty.json` z krótkich fragmentów wpisanych ręcznie.
+Drugi sposób to klucz API [Musixmatch](https://developer.musixmatch.com) zapisany jako sekret repozytorium `MUSIXMATCH_KEY`. Strona jest statyczna, więc taki klucz da się podejrzeć w jej kodzie.
 
-Alternatywa (płatna, 12.2026 bez darmowej rejestracji): API Musixmatch. Gdy jest klucz, oba tryby biorą krótkie fragmenty z API [Musixmatch](https://developer.musixmatch.com). Bez klucza i bez wpisów pokazują „Już wkrótce”.
+</details>
 
-1. Załóż konto na developer.musixmatch.com i skopiuj klucz API. Sprawdź warunki planu: darmowy jest do użytku niekomercyjnego.
-2. W repo: **Settings → Secrets and variables → Actions → New repository secret**, nazwa `MUSIXMATCH_KEY`.
-3. **Actions → GitHub Pages → Run workflow**.
+## Prawa
 
-Strona jest statyczna, więc klucz da się podejrzeć w jej kodzie. Używaj tylko darmowego klucza, bez podpiętej karty. Lokalnie: `NEXT_PUBLIC_MUSIXMATCH_KEY=...` w `.env.local`.
-
-## Struktura
-
-- `app/`: strony (Next.js, App Router)
-- `components/`: interfejs gry
-- `lib/`: logika (dzień, losowanie, zapis wyników)
-- `data/tracks.json`: baza utworów (generowana), `data/teksty.json`: fragmenty tekstów i wersy
-- `scripts/build-db.mjs`: budowanie bazy z Deezera
-- `config/artists.json`: lista wykonawców
-- `spec.md`: pełna specyfikacja gry
-
-## Zasady projektu
-
-- Zero utworów, w których Taco Hemingway jest głównym wykonawcą. Featy zostają.
-- Teksty w grze to krótkie fragmenty. Prawa do tekstów i nagrań należą do artystów i wytwórni.
-- Teksty to krótkie fragmenty wpisywane ręcznie. Prawa należą do autorów.
+bitdle to projekt fanowski, niezwiązany z Deezerem, artystami ani wytwórniami. Prawa do nagrań, okładek i tekstów należą do ich właścicieli.

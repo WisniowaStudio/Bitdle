@@ -27,7 +27,7 @@ async function addTrack(t, ctx, base, fromTop = false) {
   if (!full) return;
   const { mains, feat } = credits(full);
   const main = mains[0];
-  if (!main || banned.has(norm(main))) return; // zasada Taco: główny wykonawca wykluczony, featy zostają
+  if (!main || banned.has(norm(main))) return; // lista banned: główny wykonawca wykluczony, featy zostają
   // na cudzym albumie bierzemy tylko utwory, w których wykonawca naprawdę jest
   const there = has(mains, base) || has(feat, base);
   if (!fromTop && !there) return;
