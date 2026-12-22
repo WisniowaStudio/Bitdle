@@ -1,3 +1,4 @@
+import { plannedTrack } from './calendar';
 import { LEVELS } from './constants';
 import { levelOf, LIB, TEKST, WERSY } from './data';
 import { hash } from './text';
@@ -30,13 +31,13 @@ const pickIndex = <T extends { title: string; pos?: number }>(src: T[], lvl: Lev
   return src.indexOf(p[hash(seed) % p.length]);
 };
 
-/** Utwory dnia – liczone na serwerze dla daty w strefie Europe/Warsaw. */
+/** Utwory dnia dla daty w strefie Europe/Warsaw: z kalendarza, a bez wpisu z losowania po dacie. */
 export function dailyPicks(date: string): DailyPicks {
   const audio = {} as Record<Level, string | null>;
   const tekst = {} as Record<Level, number | null>;
   for (const l of LEVELS) {
     const ai = pickIndex(LIB.tracks, l, date + 'audio' + l);
-    audio[l] = ai === null ? null : LIB.tracks[ai].id;
+    audio[l] = plannedTrack(date, l, LIB.tracks)?.id ?? (ai === null ? null : LIB.tracks[ai].id);
     tekst[l] = pickIndex(TEKST, l, date + 'tekst' + l, Object.values(tekst));
   }
   const wers: (number | null)[] = [];

@@ -34,7 +34,7 @@ Każdy push na `main` buduje statyczną wersję strony i wrzuca ją na GitHub Pa
 
 Przy pierwszym razie trzeba włączyć Pages w repozytorium: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Potem wystarczy pushować.
 
-GitHub Pages nie ma serwera, więc utwór dnia liczy się w przeglądarce, ze strefy czasowej Europe/Warsaw. Fragmenty audio, okładki i zdjęcia gra bierze w przeglądarce prosto z Deezera (30-sekundowe podglądy).
+GitHub Pages nie ma serwera, więc przeglądarka bierze utwór dnia z kalendarza według strefy czasowej Europe/Warsaw. Fragmenty audio, okładki i zdjęcia gra bierze w przeglądarce prosto z Deezera (30-sekundowe podglądy).
 
 ## Baza utworów
 
@@ -46,7 +46,7 @@ GitHub Pages nie ma serwera, więc utwór dnia liczy się w przeglądarce, ze st
 2. Wejdź w **Actions → Baza utworów → Run workflow**. Zmiana `config/artists.json` uruchamia to samo automatycznie.
 3. Workflow sam zapisze nową bazę i przebuduje stronę.
 
-Nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
+Zagadki dnia są ułożone na przód w `data/dni-audio.json` i `data/dni-okladka.json` (skrypt `npm run dni`, workflow robi to sam). Dzień, który już trwa, zostaje bez zmian, a nowe utwory wchodzą od jutra. Nic nie powtarza się przez 60 dni.
 
 ## Okładki
 

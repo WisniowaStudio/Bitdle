@@ -2,7 +2,7 @@ name: Okładki
 
 # Pobiera listę wydań z Deezera i zapisuje data/covers.json (tryb Okładka).
 # Uruchamiaj ręcznie (Actions → Okładki → Run workflow) po zmianie listy wykonawców.
-# Uwaga: nowa baza zmienia utwory dnia, więc najlepiej odświeżać ją wieczorem.
+# Zagadka z bieżącego dnia się nie zmienia, nowości wchodzą od jutra (scripts/build-daily.mjs).
 on:
   workflow_dispatch:
   push:
@@ -31,13 +31,15 @@ jobs:
       - run: node scripts/build-covers.mjs
       - name: Zapisz zmiany
         run: |
-          git add -N data/covers.json; if git diff --quiet data/covers.json; then echo "Bez zmian"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data/covers.json
-          git commit -m "Okładki z Deezera"
+          git diff --cached --quiet || git commit -m "Okładki z Deezera"
           git pull --rebase origin $GITHUB_REF_NAME
-          git push
+          # kalendarz: dziś bez zmian, od jutra zagadki z nowej bazy
+          if [ "$GITHUB_REF_NAME" = main ]; then node scripts/build-daily.mjs okladka; git add data/dni-okladka.json; git diff --cached --quiet || git commit -m "Kalendarz zagadek"; fi
+          if [ -z "$(git log origin/$GITHUB_REF_NAME..HEAD --oneline)" ]; then echo "Bez zmian"; exit 0; fi
+          git push || (git pull --rebase origin $GITHUB_REF_NAME && git push)
           if [ "$GITHUB_REF_NAME" = main ]; then gh workflow run pages.yml --ref main; fi
         env:
           GH_TOKEN: ${{ github.token }}

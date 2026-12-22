@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "dni": "node scripts/build-daily.mjs",
     "shots": "node scripts/shots.mjs"
   },
   "dependencies": {

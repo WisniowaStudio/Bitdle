@@ -1,4 +1,5 @@
 import coversJson from '@/data/covers.json';
+import { plannedCover } from './calendar';
 import { LEVELS } from './constants';
 import { BANNED } from './data';
 import { akey } from './filter';
@@ -30,6 +31,8 @@ export const coverAllowed = (filter: Set<string> | null) => (c: CoverItem) =>
   });
 
 export const dailyCover = (date: string, l: Level): CoverItem | null => {
+  const planned = plannedCover(date, l, COVERS);
+  if (planned) return planned;
   const p = coverPool(COVERS, l);
   return p.length ? p[hash(date + 'okladka' + l) % p.length] : null;
 };

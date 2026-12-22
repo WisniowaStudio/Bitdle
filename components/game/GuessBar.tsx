@@ -37,9 +37,14 @@ function Highlight({ text, q }: { text: string; q: string }) {
   );
 }
 
+/** Tyle podpowiedzi dokładamy naraz. */
+const PAGE = 40;
+
 export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onSkip, shakeKey }: Props) {
   const [value, setValue] = useState('');
   const [sug, setSug] = useState<Candidate[]>([]);
+  /** Ile wierszy jest już w liście: kolejne dochodzą przy przewijaniu, więc długa lista nie muli telefonu. */
+  const [shown, setShown] = useState(PAGE);
   const [open, setOpen] = useState(false);
   const [si, setSi] = useState(-1);
   const sel = useRef<Candidate | null>(null);
@@ -87,7 +92,9 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
       return all.includes(q) || words.every((w) => all.includes(w));
     });
     const inTitle = (t: Candidate) => norm(t.title).includes(q);
-    const list = [...hits.filter(inTitle), ...hits.filter((t) => !inTitle(t))].slice(0, 7);
+    const list = [...hits.filter(inTitle), ...hits.filter((t) => !inTitle(t))];
+    setShown(PAGE);
+    if (listRef.current) listRef.current.scrollTop = 0;
     setSug(list);
     setSi(-1);
     setOpen(list.length > 0);
@@ -120,14 +127,20 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
     listRef.current?.children[si]?.scrollIntoView({ block: 'nearest' });
   }, [si]);
 
+  const more = (upTo: number) => setShown((n) => (upTo >= n - 5 ? Math.max(n, upTo + 1) + PAGE : n));
+
   const onKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     const n = sug.length;
     if (e.key === 'ArrowDown' && open) {
       e.preventDefault();
-      setSi((si + 1) % n);
+      const next = (si + 1) % n;
+      more(next);
+      setSi(next);
     } else if (e.key === 'ArrowUp' && open) {
       e.preventDefault();
-      setSi((si - 1 + n) % n);
+      const next = si > 0 ? si - 1 : n - 1;
+      more(next);
+      setSi(next);
     } else if (e.key === 'Enter') {
       e.preventDefault();
       if (open && (si >= 0 || n === 1)) choose(Math.max(si, 0));
@@ -180,8 +193,13 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onS
           ref={listRef}
           style={{ display: open ? 'block' : 'none' }}
           aria-label="Podpowiedzi"
+          onMouseDown={(e) => e.preventDefault()}
+          onScroll={(e) => {
+            const l = e.currentTarget;
+            if (l.scrollHeight - l.scrollTop - l.clientHeight < 400 && shown < sug.length) more(shown);
+          }}
         >
-          {sug.map((t, i) => (
+          {sug.slice(0, shown).map((t, i) => (
             <div
               key={t.artist + t.title}
               id={`bitdle-sug-${i}`}
