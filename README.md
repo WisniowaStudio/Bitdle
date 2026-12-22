@@ -7,7 +7,14 @@ Codzienna zgadywanka z polskiego rapu. Słyszysz **0,1 sekundy** numeru. Wiesz j
 Za darmo, bez konta i bez instalowania, na telefonie i na komputerze.
 
 <p align="center">
-  <img src="docs/bitdle.png" alt="Ekran gry bitdle w jasnym i ciemnym motywie" width="760">
+  <img src="docs/screeny/1-audio.png" alt="Tryb Audio: 0,5 sekundy numeru" width="24%">
+  <img src="docs/screeny/2-trafienie.png" alt="Trafienie w pierwszej próbie: napis Legenda" width="24%">
+  <img src="docs/screeny/3-okladka.png" alt="Tryb Okładka: obraz w pikselach" width="24%">
+  <img src="docs/screeny/4-podpowiedzi.png" alt="Podpowiedzi: wykonawca i album" width="24%">
+  <img src="docs/screeny/5-wykonawcy.png" alt="Wybór wykonawców" width="24%">
+  <img src="docs/screeny/6-bez-konca.png" alt="Tryb Bez końca z serią 12" width="24%">
+  <img src="docs/screeny/7-wyszukiwarka.png" alt="Wyszukiwarka utworów" width="24%">
+  <img src="docs/screeny/8-passa.png" alt="Wynik dnia i passa 14 dni" width="24%">
 </p>
 
 ## Tryby

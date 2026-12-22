@@ -1,4 +1,5 @@
 import { initials } from '@/lib/text';
+import Pic from './Pic';
 import s from './PickButton.module.css';
 
 export interface PickThumb {
@@ -24,13 +25,7 @@ export default function PickButton({
         <span className={s.thumbs} aria-hidden="true">
           {thumbs.map((t) => (
             <i key={t.name}>
-              {t.picture ? (
-                // Obrazy wprost z adresów Deezera (bez pobierania i cache'owania).
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={t.picture} alt="" referrerPolicy="no-referrer" />
-              ) : (
-                initials(t.name)
-              )}
+              <Pic src={t.picture} alt={initials(t.name)} />
             </i>
           ))}
         </span>

@@ -5,6 +5,7 @@ import { collage } from '@/lib/covers';
 import { LIB } from '@/lib/data';
 import { akey, allKeys, allowedBy, artistImage, groups } from '@/lib/filter';
 import { initials, plural } from '@/lib/text';
+import Pic from '../Pic';
 import Modal, { CloseX } from './Modal';
 import m from './Modal.module.css';
 import s from './Picker.module.css';
@@ -20,20 +21,11 @@ const DASH = (
   </svg>
 );
 
-/** Obraz wprost z Deezera; bez adresu albo przy błędzie – inicjały. */
-function Img({ src, alt, className }: { src?: string; alt: string; className: string }) {
-  const [bad, setBad] = useState(false);
-  return (
-    <span className={className}>
-      {src && !bad ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt="" referrerPolicy="no-referrer" loading="lazy" onError={() => setBad(true)} />
-      ) : (
-        alt
-      )}
-    </span>
-  );
-}
+const Img = ({ src, alt, className }: { src?: string; alt: string; className: string }) => (
+  <span className={className}>
+    <Pic src={src} alt={alt} lazy />
+  </span>
+);
 
 /** Single i Featy: mozaika z okładek zamiast jednej ikonki. */
 function Collage({ artist, album }: { artist: string; album: 'Single' | 'Featy' }) {
