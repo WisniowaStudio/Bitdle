@@ -9,7 +9,7 @@ import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
 import { poolFor, type DailyPicks } from '@/lib/pick';
 import { liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
-import { closeEnough, hash, norm, num, plural } from '@/lib/text';
+import { closeEnough, hash, norm, num, plural, praise } from '@/lib/text';
 import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
@@ -300,7 +300,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         ? { win: false, lines: ['Koniec', 'serii'], sub: `seria ${ns}` }
         : { win: false, lines: ['Tym', 'razem', 'nie'] };
     const n = t.length;
-    const lines = n === 1 ? ['Od', 'strzału'] : n === max ? ['Na styk'] : ['Trafione'];
+    const lines = n === 1 ? ['Od', 'strzału'] : [praise(n, max)];
     return {
       win: true,
       lines,
@@ -439,16 +439,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (mode === 'endless')
       return over
         ? { kind: 'endless-over', info, streak, best: store.get<number>(bestKey, 0), grid: g }
-        : { kind: 'endless-win', info, tries: tries.length, streak, grid: g };
+        : { kind: 'endless-win', info, tries: tries.length, max, streak, grid: g };
     if (kind === 'wers')
       return res.length >= 3
         ? { kind: 'wers-final', date: today, total: res.reduce((a, r) => a + r.pts, 0), grids: res.map((r) => r.g as GridCell[]) }
-        : { kind: 'wers-round', info, win, tries: tries.length, grid: g };
+        : { kind: 'wers-round', info, win, tries: tries.length, max, grid: g };
     return {
       kind: 'daily',
       info,
       win,
-      triesText: `Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
+      triesText: `${praise(tries.length, max)}! Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
       grid: g,
       streak: liveStreak(dailyStats, today, day.yesterday),
       best: dailyStats.max || 0,
@@ -633,7 +633,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
             </div>
 
             {done && info ? (
-              <RevealCard info={info} win={win} tries={tries.length} onResult={() => setModal('result')} next={revealNext} />
+              <RevealCard info={info} win={win} tries={tries.length} max={max} onResult={() => setModal('result')} next={revealNext} />
             ) : (
               <GuessBar
                 key={`${mode}:${kind}:${item.title}`}

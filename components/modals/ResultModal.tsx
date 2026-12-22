@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { praise } from '@/lib/text';
 import Cover from '../Cover';
 import type { RevealInfo } from '../game/RevealCard';
 import Modal, { CloseX } from './Modal';
@@ -10,9 +11,9 @@ export type GridCell = 'ok' | 'wrong' | 'half' | 'skip' | '';
 
 export type ResultView =
   | { kind: 'daily'; info: RevealInfo; win: boolean; triesText: string; grid: GridCell[]; streak: number; best: number; next?: { label: string; level: string } }
-  | { kind: 'endless-win'; info: RevealInfo; tries: number; streak: number; grid: GridCell[] }
+  | { kind: 'endless-win'; info: RevealInfo; tries: number; max: number; streak: number; grid: GridCell[] }
   | { kind: 'endless-over'; info: RevealInfo; streak: number; best: number; grid: GridCell[] }
-  | { kind: 'wers-round'; info: RevealInfo; win: boolean; tries: number; grid: GridCell[] }
+  | { kind: 'wers-round'; info: RevealInfo; win: boolean; tries: number; max: number; grid: GridCell[] }
   | { kind: 'wers-final'; date: string; total: number; grids: GridCell[][] };
 
 interface Props {
@@ -100,7 +101,7 @@ export default function ResultModal({ view, onClose, onCopy, onNext, onLevel }: 
       body = (
         <>
           <p className={s.k}>
-            Trafione w {view.tries}. próbie · seria {view.streak}
+            {praise(view.tries, view.max)}! Trafione w {view.tries}. próbie · seria {view.streak}
           </p>
           <Grid cells={view.grid} />
         </>
@@ -136,7 +137,7 @@ export default function ResultModal({ view, onClose, onCopy, onNext, onLevel }: 
       head = <Head info={view.info} />;
       body = (
         <>
-          <p className={s.k}>{view.win ? `Trafione w ${view.tries}. próbie` : 'Tym razem nie'}</p>
+          <p className={s.k}>{view.win ? `${praise(view.tries, view.max)}! Trafione w ${view.tries}. próbie` : 'Tym razem nie'}</p>
           <Grid cells={view.grid} />
         </>
       );

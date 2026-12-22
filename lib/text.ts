@@ -60,3 +60,13 @@ export const hash = (s: string): number => {
   for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
   return h >>> 0;
 };
+
+/** Napis za trafienie: inny dla każdej próby, od najlepszego do ledwo udanego. */
+const PRAISE = ['Od strzału', 'Grubo', 'Siadło', 'Jest git', 'Ledwo', 'Na styk'] as const;
+
+/** Pierwsza próba = pierwszy napis, ostatnia = ostatni; przy innej liczbie prób niż 6 środek się rozkłada. */
+export function praise(n: number, max: number): string {
+  if (n <= 1) return PRAISE[0];
+  if (n >= max) return PRAISE[5];
+  return PRAISE[1 + Math.floor(((n - 2) * 4) / (max - 2))];
+}

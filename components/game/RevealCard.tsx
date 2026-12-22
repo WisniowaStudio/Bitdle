@@ -1,3 +1,4 @@
+import { praise } from '@/lib/text';
 import Cover from '../Cover';
 import s from './RevealCard.module.css';
 
@@ -14,17 +15,18 @@ interface Props {
   info: RevealInfo;
   win: boolean;
   tries: number;
+  max: number;
   onResult: () => void;
   next?: { label: string; onClick: () => void };
 }
 
 /** Codzienna po rundzie: utwór pokazany zamiast pola odpowiedzi. */
-export default function RevealCard({ info, win, tries, onResult, next }: Props) {
+export default function RevealCard({ info, win, tries, max, onResult, next }: Props) {
   return (
     <div className={s.reveal}>
       <Cover title={info.title} src={info.cover} size="lg" />
       <div className={s.rt}>
-        <small className={win ? s.w : s.l}>{win ? `Trafione w ${tries}. próbie` : 'Tym razem nie'}</small>
+        <small className={win ? s.w : s.l}>{win ? `${praise(tries, max)} · ${tries}. próba` : 'Tym razem nie'}</small>
         <b className="disp">{info.title}</b>
         <span>
           {info.artist}

@@ -21,7 +21,7 @@ export default function DevPreview() {
   return (
     <div className={s.app} style={{ '--lv': '#16a34a', paddingTop: 30 } as CSSProperties}>
       <main className={s.main}>
-        <RevealCard info={info} win tries={3} onResult={() => {}} next={{ label: 'Dalej: średni', onClick: () => {} }} />
+        <RevealCard info={info} win tries={3} max={6} onResult={() => {}} next={{ label: 'Dalej: średni', onClick: () => {} }} />
         <History
           audio
           done
