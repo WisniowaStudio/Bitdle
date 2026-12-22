@@ -5,7 +5,8 @@ interface Props {
   /** Ogień z serią obok logo. */
   children?: ReactNode;
   onRules: () => void;
-  onStats: () => void;
+  /** Brak = bez przycisku „wyniki” (na razie ukryty). */
+  onStats?: () => void;
   onTheme: () => void;
 }
 
@@ -21,9 +22,11 @@ export default function TopBar({ children, onRules, onStats, onTheme }: Props) {
         <button type="button" className={s.tl} onClick={onRules}>
           zasady
         </button>
-        <button type="button" className={`${s.tl} ${s.st}`} onClick={onStats}>
-          wyniki
-        </button>
+        {onStats && (
+          <button type="button" className={`${s.tl} ${s.st}`} onClick={onStats}>
+            wyniki
+          </button>
+        )}
         <button type="button" className={s.ib} onClick={onTheme} aria-label="Przełącz motyw" title="Motyw">
           <svg className={s.sun} viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="12" cy="12" r="4" />

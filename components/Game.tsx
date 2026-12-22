@@ -569,8 +569,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   return (
     <div className={s.app} style={{ '--lv': LEVEL_COLOR[finaleLevel], '--on-lv': finaleLevel === 'hard' || finaleLevel === 'mix' ? '#f2f0ea' : '#151515' } as CSSProperties}>
-      <TopBar onRules={() => setModal('rules')} onStats={() => setModal('stats')} onTheme={toggleTheme}>
-        <Flame count={flameCount} state={flameState} label={flameLabel} fx={flameFx} onClick={() => setModal('stats')} />
+      <TopBar onRules={() => setModal('rules')} onTheme={toggleTheme}>
+        <Flame count={flameCount} state={flameState} label={flameLabel} fx={flameFx} />
       </TopBar>
       <ModeSwitch mode={mode} onChange={setMode} />
       <KindTabs kind={kind} onChange={setKind} />
