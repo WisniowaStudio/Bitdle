@@ -56,7 +56,7 @@ export const levelOf = (x: Named & { pos?: number }): Level => {
 
 export const albumOf = (x: Named): string => {
   const t = trackFor(x);
-  return t ? t.album || 'Single' : '';
+  return t ? t.album || t.from || 'Singiel' : '';
 };
 
 export const featOf = (x: Named): string[] => trackFor(x)?.feat || [];

@@ -44,7 +44,8 @@ export const artistImage = (name: string): string | undefined => {
   const id = LIB.artistIds?.[name];
   return id ? `${IMG}/artist/${id}/image?size=medium` : undefined;
 };
-const albumImage = (album: string): string | undefined => {
+/** Okładka albumu (nie singla, który wyszedł przed nim). */
+export const albumImage = (album: string): string | undefined => {
   const id = LIB.albumIds?.[album];
   return id ? `${IMG}/album/${id}/image?size=medium` : undefined;
 };

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties }
 import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
 import { albumOf, credit, featOf, LIB, mainsOf, sameSong, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
-import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
+import { albumImage, allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
 import { poolFor, type DailyPicks } from '@/lib/pick';
@@ -429,7 +429,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         artist: mainsOf(trackFor(item) || item).join(', '),
         feat: 'feat' in item && item.feat ? item.feat : featOf(item),
         album: kind === 'audio' ? (item as Track).album || (item as Track).from || 'Singiel' : albumOf(item),
-        cover: dzData?.cover,
+        // utwór z albumu ma okładkę albumu, nawet jeśli wcześniej wyszedł jako singiel
+        cover: albumImage(trackFor(item)?.album || '') || dzData?.cover,
         link: dzData?.link || ('link' in item ? item.link : undefined) || trackFor(item)?.link,
       }
     : null;
