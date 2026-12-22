@@ -23,7 +23,11 @@ export const coverPool = (list: CoverItem[], lvl: EndlessLevel): CoverItem[] => 
 };
 
 export const coverAllowed = (filter: Set<string> | null) => (c: CoverItem) =>
-  !filter || c.artists.some((a) => filter.has(akey(a, c.type === 'single' ? 'Single' : c.title)));
+  !filter ||
+  c.artists.some((a) => {
+    const own = norm(c.artist) === norm(a);
+    return filter.has(akey(a, c.type === 'album' ? c.title : own ? 'Single' : 'Featy'));
+  });
 
 export const dailyCover = (date: string, l: Level): CoverItem | null => {
   const p = coverPool(COVERS, l);

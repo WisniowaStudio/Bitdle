@@ -119,23 +119,6 @@
   animation: bump 0.45s cubic-bezier(0.3, 1.5, 0.5, 1) 0.15s backwards;
 }
 
-/* przegrana: płomień maleje, zostaje dym */
-.fx-out .o {
-  animation: die 0.75s ease-in;
-  transform-origin: 50% 100%;
-}
-
-.smoke {
-  position: absolute;
-  left: 7px;
-  top: 2px;
-  width: 7px;
-  height: 7px;
-  background: var(--mute);
-  opacity: 0;
-  animation: smoke 1.1s ease-out 0.55s;
-}
-
 @keyframes flick {
   0% {
     transform: none;
@@ -194,34 +177,6 @@
   from {
     transform: translateY(70%);
     opacity: 0;
-  }
-}
-
-@keyframes die {
-  0% {
-    fill: #dc2626;
-    stroke: #dc2626;
-    transform: scale(1.1);
-  }
-  80% {
-    fill: #dc2626;
-    stroke: #dc2626;
-    transform: scale(0.8, 0.15);
-  }
-  81% {
-    fill: transparent;
-    transform: scale(0.8, 0.15);
-  }
-}
-
-@keyframes smoke {
-  0% {
-    opacity: 0.9;
-    transform: none;
-  }
-  100% {
-    opacity: 0;
-    transform: translate(5px, -24px) rotate(90deg) scale(1.7);
   }
 }
 

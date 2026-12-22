@@ -2,7 +2,7 @@
 // Zapisujemy tylko id i dane wydań. Same okładki gra ładuje z Deezera w przeglądarce.
 // Trudność = liczba fanów wydania na Deezerze (od najpopularniejszych).
 import { writeFileSync } from 'node:fs';
-import { all, banned, baseArtists, canon, cleanTitle, get, norm, skipAlbums, titleKey } from './deezer.mjs';
+import { all, banned, baseArtists, cleanTitle, credits, get, has, norm, skipAlbums, titleKey } from './deezer.mjs';
 
 const clean = (t) => cleanTitle(t.replace(/\s*[([](deluxe|bonus)[^)\]]*[)\]]/gi, '').replace(/\s*:\s*CD\s*\d+$/i, ''));
 const SKIP = /instrumental|acapella|sped up|slowed|karaoke|skit|[([]live\b/i;
@@ -17,16 +17,35 @@ const out = new Map();
 for (const id of ids) {
   const al = await get(`/album/${id}`);
   if (!al) continue;
-  const main = canon(al.artist?.name || '');
-  if (banned.has(norm(main)) || SKIP.test(al.title)) continue; // zasada Taco
-  const people = new Set([norm(main), ...(al.contributors || []).map((c) => norm(canon(c.name)))]);
-  const artists = base.filter((b) => people.has(norm(b.name))).map((b) => b.name);
+  const { mains, feat } = credits(al);
+  const main = mains[0];
+  if (!main || banned.has(norm(main)) || SKIP.test(al.title)) continue; // zasada Taco
+  // Czyje to wydanie: własne wykonawcy, a wspólne albo cudze tylko wtedy, gdy jest co najmniej w połowie utworów.
+  // Rola „Main” na Deezerze nie wystarcza, bo dostają ją też goście.
+  const people = [...mains, ...feat];
+  const artists = [];
+  let songs = null;
+  for (const { name } of base) {
+    if (norm(name) === norm(main)) artists.push(name);
+    else if (has(people, name) || !base.some((b) => norm(b.name) === norm(main))) {
+      if (!songs) {
+        songs = [];
+        for (const t of al.tracks?.data || []) {
+          const full = await get(`/track/${t.id}`);
+          if (full) songs.push(credits(full));
+        }
+      }
+      const n = songs.filter((x) => has(x.mains, name) || has(x.feat, name)).length;
+      if (n && n * 2 >= songs.length) artists.push(name);
+      else if (n) console.log(`Tylko ${n}/${songs.length}: ${name} na „${al.title}” (${main})`);
+    }
+  }
   if (!artists.length) continue;
   const title = clean(al.title);
   const key = norm(main) + '|' + titleKey(title);
   const type = al.record_type === 'single' ? 'single' : 'album';
   const year = Number((al.release_date || '').slice(0, 4));
-  const c = { cover: al.id, title, artist: main, artists, type, year: year > 1900 ? year : undefined, fans: al.fans || 0 };
+  const c = { cover: al.id, title, artist: main, ...(mains.length > 1 ? { mains } : {}), ...(al.record_type === 'single' && feat.length ? { feat } : {}), artists, type, year: year > 1900 ? year : undefined, fans: al.fans || 0 };
   const prev = out.get(key);
   // ten sam tytuł: album przed singlem, potem popularniejsze wydanie
   if (!prev || (type === 'album' && prev.type === 'single') || (type === prev.type && c.fans > prev.fans)) out.set(key, c);

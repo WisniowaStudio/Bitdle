@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { praise } from '@/lib/text';
+import { plural, praise } from '@/lib/text';
 import Cover from '../Cover';
 import type { RevealInfo } from '../game/RevealCard';
 import Modal, { CloseX } from './Modal';
@@ -77,7 +77,7 @@ export default function ResultModal({ view, onClose, onCopy, onNext, onLevel }: 
           <p className={s.k}>{view.win ? view.triesText : 'Tym razem nie'}</p>
           <Grid cells={view.grid} />
           <p className={s.k} style={{ marginTop: 10 }}>
-            Seria {view.streak} · rekord {view.best}
+            Passa {view.streak} {plural(view.streak, 'dzień', 'dni', 'dni')} · rekord {view.best}
           </p>
         </>
       );

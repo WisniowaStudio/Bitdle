@@ -84,3 +84,16 @@ button.lv[aria-pressed='true']:hover {
 .bad::after {
   content: '✕';
 }
+
+/* seria urosła: cyfra podskakuje */
+.info .tick {
+  display: inline-block;
+  animation: tick 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+@keyframes tick {
+  from {
+    transform: translateY(-60%) scale(1.5);
+    color: var(--lv);
+  }
+}

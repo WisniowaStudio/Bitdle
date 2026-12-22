@@ -44,9 +44,12 @@
 
 .tx {
   flex: 1;
-  white-space: nowrap;
+  min-width: 0;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .rows small {

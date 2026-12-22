@@ -37,7 +37,7 @@ export function sameSong(a: Named, b: Named): boolean {
   if (titleKey(a.title) !== titleKey(b.title)) return false;
   const people = (x: Named) => {
     const t = x.artist ? byKey.get(norm(x.artist) + '|' + titleKey(x.title)) : undefined;
-    return [x.artist || '', ...(t?.feat || [])].map(norm);
+    return [x.artist || '', ...(t?.mains || []), ...(t?.feat || [])].map(norm);
   };
   const pb = people(b);
   return people(a).some((n) => pb.includes(n));
@@ -60,3 +60,12 @@ export const albumOf = (x: Named): string => {
 };
 
 export const featOf = (x: Named): string[] => trackFor(x)?.feat || [];
+
+type Credited = { artist: string; mains?: string[]; feat?: string[] };
+
+/** Główni wykonawcy: wszyscy, nie tylko pierwszy. */
+export const mainsOf = (x: Credited): string[] => (x.mains?.length ? x.mains : [x.artist]);
+
+/** „OKI, Young Igi, Otsochodzi ft. X, Y” */
+export const credit = (x: Credited): string =>
+  mainsOf(x).join(', ') + (x.feat?.length ? ` ft. ${x.feat.join(', ')}` : '');

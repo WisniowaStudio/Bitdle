@@ -85,3 +85,16 @@ for (const a of cfg.artists) {
 }
 /** „Bedoes” → „Bedoes 2115” itd.; pozostali bez zmian. */
 export const canon = (name) => names.get(norm(name)) || name;
+
+const hide = new Set((cfg.hide || []).map(norm));
+
+/** Wszyscy z utworu albo wydania: główni (pierwszy = ten, pod którym jest na Deezerze) i goście. */
+export function credits(x) {
+  const first = canon(x.artist?.name || '');
+  const uniq = (l) => l.filter((n, i) => !hide.has(norm(n)) && l.findIndex((m) => norm(m) === norm(n)) === i);
+  const list = x.contributors || [];
+  const mains = uniq([first, ...list.filter((c) => c.role === 'Main').map((c) => canon(c.name))]);
+  const feat = uniq(list.map((c) => canon(c.name))).filter((n) => !mains.some((m) => norm(m) === norm(n)));
+  return { mains, feat };
+}
+export const has = (list, name) => list.some((n) => norm(n) === norm(name));

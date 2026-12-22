@@ -1,20 +1,32 @@
-import { LIB, trackFor } from './data';
+import { LIB, mainsOf, trackFor } from './data';
 import { norm } from './text';
+import type { Track } from './types';
 
 /** Wybór wykonawców i albumów (tylko Bez końca). Klucz: „wykonawca|album”, gdzie album to też „Single” albo „Featy”. */
 export const akey = (artist: string, album: string): string => norm(artist) + '|' + album.toLowerCase().trim();
 
-const BASE = new Set(LIB.artists.map(norm));
+/**
+ * Gdzie utwór leży w wyborze: na albumie wykonawcy (także wspólnym, jak OIO), w jego singlach
+ * albo w Featach (gościnnie u kogoś).
+ */
+function placesOf(t: Track): { artist: string; album: string }[] {
+  const has = (l: string[], a: string) => l.some((x) => norm(x) === norm(a));
+  const people = [...mainsOf(t), ...(t.feat || [])];
+  const owners = (t.album && LIB.albumOwners?.[t.album]) || [];
+  const out: { artist: string; album: string }[] = [];
+  for (const a of LIB.artists) {
+    if (!has(people, a)) continue;
+    const own = norm(t.artist) === norm(a);
+    out.push({ artist: a, album: t.album && (own || has(owners, a)) ? t.album : own ? 'Single' : 'Featy' });
+  }
+  return out;
+}
 
 /** Klucze, pod które podpada utwór (albo wpis tekstu po tytule). */
 export function keysOf(x: { title: string; artist: string }): string[] {
   const t = trackFor(x);
   if (!t) return [akey(x.artist, 'Single')];
-  const out: string[] = [];
-  if (BASE.has(norm(t.artist))) out.push(akey(t.artist, t.album || 'Single'));
-  for (const f of t.feat || []) if (BASE.has(norm(f))) out.push(akey(f, 'Featy'));
-  if (!out.length) out.push(akey(t.artist, t.album || 'Single'));
-  return out;
+  return placesOf(t).map((p) => akey(p.artist, p.album));
 }
 
 export const allowedBy = (filter: Set<string> | null) => (x: { title: string; artist: string }) =>
@@ -40,16 +52,12 @@ const albumImage = (album: string): string | undefined => {
 /** Wykonawca → albumy (od najnowszego), potem Single, potem Featy. */
 export function groups(): Map<string, AlbumGroup[]> {
   const g = new Map<string, Map<string, number>>();
-  const add = (ar: string, al: string) => {
-    const name = LIB.artists.find((a) => norm(a) === norm(ar)) || ar;
-    if (!g.has(name)) g.set(name, new Map());
-    const m = g.get(name)!;
-    m.set(al, (m.get(al) || 0) + 1);
-  };
-  for (const t of LIB.tracks) {
-    if (BASE.has(norm(t.artist))) add(t.artist, t.album || 'Single');
-    for (const f of t.feat || []) if (BASE.has(norm(f))) add(f, 'Featy');
-  }
+  for (const t of LIB.tracks)
+    for (const { artist, album } of placesOf(t)) {
+      if (!g.has(artist)) g.set(artist, new Map());
+      const m = g.get(artist)!;
+      m.set(album, (m.get(album) || 0) + 1);
+    }
   const rank = (x: string) => (x === 'Single' ? 1 : x === 'Featy' ? 2 : 0);
   const out = new Map<string, AlbumGroup[]>();
   for (const ar of LIB.artists) {

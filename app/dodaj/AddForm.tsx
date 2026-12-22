@@ -104,7 +104,7 @@ export default function AddForm() {
       <input
         id="utwor"
         value={track ? `${track.artist} · ${track.title}` : q}
-        placeholder="Wpisz tytuł albo ksywę"
+        placeholder="Wpisz tytuł albo wykonawcę"
         autoComplete="off"
         onChange={(e) => {
           setTrack(null);

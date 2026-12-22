@@ -5,6 +5,10 @@
    "cover": 192611312,
    "title": "Kryptophon",
    "artist": "LX",
+   "mains": [
+    "LX",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -15,6 +19,11 @@
    "cover": 226776462,
    "title": "OIO",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -26,6 +35,10 @@
    "cover": 56614572,
    "title": "Uzależniony",
    "artist": "Smolasty",
+   "mains": [
+    "Smolasty",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -36,6 +49,10 @@
    "cover": 208464832,
    "title": "Bratan",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Tovaritch"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -56,6 +73,10 @@
    "cover": 163629392,
    "title": "Mordo Wez",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "LX"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -66,6 +87,10 @@
    "cover": 277942462,
    "title": "W Gore",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Sofiane"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -86,6 +111,11 @@
    "cover": 330266817,
    "title": "Ratata",
    "artist": "3robi",
+   "mains": [
+    "3robi",
+    "Malik Montana",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -106,6 +136,10 @@
    "cover": 261673862,
    "title": "Click Clack Bang",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dosseh"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -146,6 +180,14 @@
    "cover": 292122312,
    "title": "Jetlag",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "DaChoyce",
+    "SRNO"
+   ],
+   "feat": [
+    "The Plug"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -156,6 +198,11 @@
    "cover": 302141337,
    "title": "Kurwas und Schaschlik",
    "artist": "Zino",
+   "mains": [
+    "Zino",
+    "Olexesh",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -166,6 +213,11 @@
    "cover": 304117597,
    "title": "Brudasy With Attitude",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE",
+    "Farid Bang"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -176,6 +228,11 @@
    "cover": 287739832,
    "title": "Chodz",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Maxwell",
+    "Olek"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -186,6 +243,10 @@
    "cover": 181060842,
    "title": "022 EP",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dio Mudara"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -196,6 +257,13 @@
    "cover": 131007812,
    "title": "Niedostępny",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Olek"
+   ],
+   "feat": [
+    "DMN"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -246,6 +314,10 @@
    "cover": 566303541,
    "title": "TTHE GRIND",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -256,6 +328,11 @@
    "cover": 149144232,
    "title": "Rundki",
    "artist": "Malik Montana",
+   "feat": [
+    "Diho",
+    "Alberto",
+    "Bibič"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -266,6 +343,10 @@
    "cover": 637199011,
    "title": "Opowieści z Doliny Smoków",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -276,6 +357,10 @@
    "cover": 637197861,
    "title": "Kwiat polskiej mlodzieży",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -296,6 +381,10 @@
    "cover": 299155642,
    "title": "Naaajak",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Diho"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -306,6 +395,10 @@
    "cover": 355026547,
    "title": "Do Tanca",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Żabson"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -336,6 +429,10 @@
    "cover": 308491247,
    "title": "Jeżyk!",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Nolyrics Beats"
+   ],
    "artists": [
     "OKI"
    ],
@@ -376,6 +473,11 @@
    "cover": 547950182,
    "title": "Samolotowy tryb",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Lil Tjay",
+    "Geenaro & Ghana Beats"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -386,6 +488,10 @@
    "cover": 175739012,
    "title": "Kokain & Barbiepüppchen",
    "artist": "Eight O",
+   "mains": [
+    "Eight O",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -396,6 +502,11 @@
    "cover": 224219142,
    "title": "Worki W Tłum",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -407,6 +518,10 @@
    "cover": 275295582,
    "title": "Sukcesu Cena",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Trobi"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -427,6 +542,10 @@
    "cover": 1078533702,
    "title": "RIOTT",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -437,6 +556,11 @@
    "cover": 957940321,
    "title": "Ciągle tutaj jestem (diss na raka)",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Maja Mecan",
+    "Fundacja Cancer Fighters"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -467,6 +591,11 @@
    "cover": 515992392,
    "title": "GM2L Mixtape",
    "artist": "GM2L",
+   "mains": [
+    "GM2L",
+    "Malik Montana",
+    "Diho"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -477,6 +606,10 @@
    "cover": 317849007,
    "title": "Jakie To Uczucie?",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Nolyrics Beats"
+   ],
    "artists": [
     "OKI"
    ],
@@ -487,6 +620,10 @@
    "cover": 637198001,
    "title": "Rewolucja Romantyczna",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -507,6 +644,10 @@
    "cover": 244001642,
    "title": "Glosy w Glowie",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -517,6 +658,14 @@
    "cover": 339821167,
    "title": "LDS",
    "artist": "Alberto",
+   "mains": [
+    "Alberto",
+    "Malik Montana",
+    "Kazior"
+   ],
+   "feat": [
+    "Pappaisjappa"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -527,6 +676,14 @@
    "cover": 226342342,
    "title": "Amerykańskie Teledyski",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Kubi Producent"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -548,6 +705,15 @@
    "cover": 353689357,
    "title": "KETCHUP",
    "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "Blacha 2115"
+   ],
+   "feat": [
+    "White 2115",
+    "Kuqe 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -558,6 +724,11 @@
    "cover": 255659942,
    "title": "Rutyna",
    "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Sobel",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -578,6 +749,11 @@
    "cover": 87209072,
    "title": "Everynight",
    "artist": "2's Day",
+   "mains": [
+    "2's Day",
+    "Dio Mudara",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -588,6 +764,11 @@
    "cover": 354438177,
    "title": "Bryła (Club Edit)",
    "artist": "Kronkel Dom",
+   "mains": [
+    "Kronkel Dom",
+    "Bibič",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -608,6 +789,9 @@
    "cover": 462066515,
    "title": "Ostre Pestki",
    "artist": "Malik Montana",
+   "feat": [
+    "NLE Choppa"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -618,6 +802,10 @@
    "cover": 812870281,
    "title": "3347",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "OKI"
+   ],
    "artists": [
     "OKI",
     "Mata"
@@ -629,6 +817,15 @@
    "cover": 339323907,
    "title": "BEDOESIARA",
    "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "@atutowy",
+    "Abel de Jong"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -639,6 +836,11 @@
    "cover": 370337617,
    "title": "By Any Means",
    "artist": "ORIO",
+   "mains": [
+    "ORIO",
+    "Malik Montana",
+    "M Huncho"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -649,6 +851,11 @@
    "cover": 324386277,
    "title": "Dzielny Pacjent",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Sobel",
+    "Young Igi"
+   ],
    "artists": [
     "OKI"
    ],
@@ -659,6 +866,10 @@
    "cover": 490578495,
    "title": "JEREMY SOCHAN",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "bvdy47"
+   ],
    "artists": [
     "OKI"
    ],
@@ -669,6 +880,14 @@
    "cover": 418085647,
    "title": "SPRZEDAŁEM SIĘ",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Swizzy",
+    "Worek"
+   ],
+   "feat": [
+    "Nolyrics Beats"
+   ],
    "artists": [
     "OKI"
    ],
@@ -679,6 +898,10 @@
    "cover": 942895611,
    "title": "PANGEA",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Polo G"
+   ],
    "artists": [
     "Mata"
    ],
@@ -689,6 +912,15 @@
    "cover": 339323097,
    "title": "WIĘCEJ DYMU",
    "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "Kuqe 2115",
+    "Flexxy 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -699,6 +931,17 @@
    "cover": 396289297,
    "title": "Malibu Barbie",
    "artist": "club2020",
+   "mains": [
+    "club2020",
+    "OKI",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Taco Hemingway",
+    "Young Leosia",
+    "Dwa Sławy",
+    "GRUBY MIELZKY"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -710,6 +953,10 @@
    "cover": 843064912,
    "title": "Generał",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Gzuz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -720,6 +967,10 @@
    "cover": 322258777,
    "title": "Self Made",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kazior"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -730,6 +981,11 @@
    "cover": 218785382,
    "title": "Polityka",
    "artist": "Magiera",
+   "mains": [
+    "Magiera",
+    "Kukon",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -740,6 +996,14 @@
    "cover": 364005297,
    "title": "NA KRAŃCU ŚWIATA",
    "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "Kuqe 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -750,6 +1014,16 @@
    "cover": 382538477,
    "title": "club2020",
    "artist": "club2020",
+   "mains": [
+    "club2020",
+    "Taco Hemingway",
+    "OKI"
+   ],
+   "feat": [
+    "Otsochodzi",
+    "Catchup",
+    "Young Igi"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -771,6 +1045,11 @@
    "cover": 456380235,
    "title": "Cartier",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Alberto",
+    "Kronkel Dom"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -781,6 +1060,15 @@
    "cover": 835825762,
    "title": "Plan B",
    "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Mata",
+    "Kaz Bałagane"
+   ],
+   "feat": [
+    "Pedro",
+    "Frenkie G"
+   ],
    "artists": [
     "Mata"
    ],
@@ -801,6 +1089,13 @@
    "cover": 811705841,
    "title": "Belly Dance International",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Voyage",
+    "Bosh",
+    "Summer Cem",
+    "Geenaro & Ghana Beats"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -811,6 +1106,10 @@
    "cover": 864610072,
    "title": "Kamień z serca",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -831,6 +1130,11 @@
    "cover": 369244937,
    "title": "Kosi Kosi",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kazior",
+    "Trobi"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -841,6 +1145,11 @@
    "cover": 379228687,
    "title": "Na raz",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kazior",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -851,6 +1160,11 @@
    "cover": 492707921,
    "title": "SEXTAPE / MTW",
    "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "OKI",
+    "Magiera"
+   ],
    "artists": [
     "OKI"
    ],
@@ -861,6 +1175,10 @@
    "cover": 164422582,
    "title": "Reksiu",
    "artist": "Margaret",
+   "mains": [
+    "Margaret",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -881,6 +1199,11 @@
    "cover": 95218972,
    "title": "Light It Up",
    "artist": "2's Day",
+   "mains": [
+    "2's Day",
+    "Dio Mudara",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -891,6 +1214,28 @@
    "cover": 403721417,
    "title": "CYPHER2022",
    "artist": "club2020",
+   "mains": [
+    "club2020",
+    "Taco Hemingway",
+    "OKI"
+   ],
+   "feat": [
+    "Otsochodzi",
+    "Young Igi",
+    "Łajzol",
+    "GRUBY MIELZKY",
+    "HAŁASTRA",
+    "Kukon",
+    "Dwa Sławy",
+    "Young Leosia",
+    "Catchup",
+    "Margaret",
+    "schafter",
+    "DZIARMA",
+    "Szczyl",
+    "Miły ATZ",
+    "@atutowy"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -912,6 +1257,14 @@
    "cover": 218712192,
    "title": "Przypadkiem",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Michał Anioł"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -923,6 +1276,11 @@
    "cover": 303472467,
    "title": "Biznesmeni z podwórka",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kazior",
+    "Alberto"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -943,6 +1301,10 @@
    "cover": 114977162,
    "title": "Koła",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Popkiller Młode Wilki"
+   ],
    "artists": [
     "OKI"
    ],
@@ -953,6 +1315,15 @@
    "cover": 785303091,
    "title": "Lira Galore (Remix)",
    "artist": "Dopebwoy",
+   "mains": [
+    "Dopebwoy",
+    "Russ Millions",
+    "Malik Montana",
+    "Qlas"
+   ],
+   "feat": [
+    "Loski"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -963,6 +1334,10 @@
    "cover": 322246567,
    "title": "Pieniądze, Dziewczyny, Zwrotki",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
    "artists": [
     "OKI"
    ],
@@ -983,6 +1358,10 @@
    "cover": 327724877,
    "title": "KFC",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Serafin"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -993,6 +1372,11 @@
    "cover": 465352635,
    "title": "Gaz i benzyna",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Diho",
+    "Francuz Mordo"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1023,6 +1407,12 @@
    "cover": 892661772,
    "title": "After",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1033,6 +1423,14 @@
    "cover": 210398642,
    "title": "Moonwalk",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "@atutowy"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -1044,6 +1442,10 @@
    "cover": 636454091,
    "title": "Patoreakcja",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Trooh Hippi"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1054,6 +1456,11 @@
    "cover": 704532761,
    "title": "szary blok",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Sobel",
+    "bvdy47"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1064,6 +1471,11 @@
    "cover": 1053255112,
    "title": "Scorpios",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Mensa",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1074,6 +1486,9 @@
    "cover": 127033732,
    "title": "Oopsy Daisy",
    "artist": "Otsochodzi",
+   "feat": [
+    "Young Igi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1084,6 +1499,10 @@
    "cover": 321124437,
    "title": "WWA Melanż",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Oskar83"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1094,6 +1513,11 @@
    "cover": 604827472,
    "title": "CA$H READY",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Tommy Cash",
+    "JELEEL!"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1104,6 +1528,10 @@
    "cover": 606250182,
    "title": "911",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "OG ENZO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1114,6 +1542,10 @@
    "cover": 637193081,
    "title": "Aby śmierć miała znaczenie",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1134,6 +1566,11 @@
    "cover": 253534682,
    "title": "Oni Nie Zamkną Mnie",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -1145,6 +1582,11 @@
    "cover": 812963271,
    "title": "Ja to wiem",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Russ Millions",
+    "Szamz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1165,6 +1607,10 @@
    "cover": 870698272,
    "title": "to nieprawda, że nie lubisz róż ;**",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Sobel"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1175,6 +1621,10 @@
    "cover": 412035327,
    "title": "Na jedna karte",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Quebonafide"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1195,6 +1645,11 @@
    "cover": 708900141,
    "title": "NIENAWIDZĘ BYĆ W KLUBIE",
    "artist": "GOMBAO 33",
+   "mains": [
+    "GOMBAO 33",
+    "Mata",
+    "Wyguś"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1205,6 +1660,14 @@
    "cover": 213852252,
    "title": "WMTB",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "@atutowy"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -1216,6 +1679,17 @@
    "cover": 376986677,
    "title": "I’M A STAR NOW",
    "artist": "2115",
+   "mains": [
+    "2115",
+    "Bedoes 2115",
+    "White 2115"
+   ],
+   "feat": [
+    "Pressa",
+    "Blacha 2115",
+    "Kuqe 2115",
+    "Flexxy 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1226,6 +1700,16 @@
    "cover": 406598167,
    "title": "No weź",
    "artist": "club2020",
+   "mains": [
+    "club2020",
+    "OKI",
+    "Young Igi"
+   ],
+   "feat": [
+    "Young Leosia",
+    "Taco Hemingway",
+    "PSR"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1236,6 +1720,11 @@
    "cover": 474857485,
    "title": "Jagodzianki",
    "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Abel de Jong",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1246,6 +1735,10 @@
    "cover": 572259571,
    "title": "Hotel Lobby",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kyle Richh"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1256,6 +1749,10 @@
    "cover": 1046644482,
    "title": "10/10",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1266,6 +1763,11 @@
    "cover": 358056437,
    "title": "Pleasure",
    "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "OKI",
+    "@atutowy"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1276,6 +1778,11 @@
    "cover": 474381515,
    "title": "Pistolet",
    "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Malik Montana",
+    "Abel de Jong"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1296,6 +1803,10 @@
    "cover": 631405351,
    "title": "Falochrony",
    "artist": "Roxie",
+   "mains": [
+    "Roxie",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1306,6 +1817,10 @@
    "cover": 756127661,
    "title": "To tylko wiosna",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Maryla Rodowicz"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1326,6 +1841,11 @@
    "cover": 615829812,
    "title": "Ona Mówi",
    "artist": "730 Huncho",
+   "mains": [
+    "730 Huncho",
+    "Malik Montana",
+    "Kazior"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1336,6 +1856,11 @@
    "cover": 636453671,
    "title": "Kiss cam (podryw roku)",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Pedro",
+    "francis"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1346,6 +1871,13 @@
    "cover": 1007319861,
    "title": "Latamy",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "730 Huncho",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1366,6 +1898,10 @@
    "cover": 337450907,
    "title": "Poj*bane Stany",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Young Igi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1376,6 +1912,10 @@
    "cover": 375422867,
    "title": "Oki & Nearr",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "nearr"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1396,6 +1936,11 @@
    "cover": 577712471,
    "title": "ILE LAT?",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Sobel",
+    "@atutowy"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1406,6 +1951,10 @@
    "cover": 609848052,
    "title": "1 na 100",
    "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1426,6 +1975,11 @@
    "cover": 636453641,
    "title": "Papuga",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Quebonafide",
+    "Malik Montana"
+   ],
    "artists": [
     "Mata",
     "Malik Montana"
@@ -1447,6 +2001,11 @@
    "cover": 768203391,
    "title": "1DAY IN LA",
    "artist": "francis",
+   "mains": [
+    "francis",
+    "bambi",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1457,6 +2016,13 @@
    "cover": 967548341,
    "title": "Saudi",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "TyK",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1467,6 +2033,10 @@
    "cover": 417555637,
    "title": "RONDO",
    "artist": "Asster",
+   "mains": [
+    "Asster",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1487,6 +2057,10 @@
    "cover": 407913537,
    "title": "Sidehoe",
    "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1497,6 +2071,10 @@
    "cover": 529194632,
    "title": "NIENAWIDZĘ WARSZAWY!",
    "artist": "Chivas",
+   "mains": [
+    "Chivas",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1517,6 +2095,10 @@
    "cover": 1012919211,
    "title": "CZEMPION 2",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Kizo"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1527,6 +2109,11 @@
    "cover": 82408112,
    "title": "W2P",
    "artist": "Książę Kapota",
+   "mains": [
+    "Książę Kapota",
+    "Malik Montana",
+    "Fryta Beatz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1577,6 +2164,10 @@
    "cover": 898201702,
    "title": "Ay ya yay",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FT Kings"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1597,6 +2188,11 @@
    "cover": 401307507,
    "title": "pamiętam siebie",
    "artist": "Kuban",
+   "mains": [
+    "Kuban",
+    "Bedoes 2115",
+    "Favst"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1607,6 +2203,14 @@
    "cover": 475016095,
    "title": "Lustro",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Dawid Kwiatkowski",
+    "@atutowy"
+   ],
+   "feat": [
+    "Hotel Torino"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1617,6 +2221,10 @@
    "cover": 636454001,
    "title": "Szafir",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Trooh Hippi"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1627,6 +2235,11 @@
    "cover": 763908891,
    "title": "Wracam",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Blanka",
+    "$hirak"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1637,6 +2250,12 @@
    "cover": 807858461,
    "title": "21 Gram",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1647,6 +2266,11 @@
    "cover": 406348187,
    "title": "Więcej Życia",
    "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "Bedoes 2115",
+    "Szpaku"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1657,6 +2281,10 @@
    "cover": 518060202,
    "title": "Spaceship",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Rowdy Rebel"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1667,6 +2295,10 @@
    "cover": 628983341,
    "title": "Tom Ford",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Koneser"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1677,6 +2309,11 @@
    "cover": 700890081,
    "title": "300 BANIEK",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "OKI",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -1688,6 +2325,12 @@
    "cover": 761630471,
    "title": "Ups znów",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1698,6 +2341,11 @@
    "cover": 819957561,
    "title": "POKOLOROWANA",
    "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Szpaku",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1708,6 +2356,10 @@
    "cover": 912653731,
    "title": "BALENCI",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FT Kings"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1718,6 +2370,11 @@
    "cover": 939386401,
    "title": "Vito Van",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Mohamed Ramadan",
+    "ORIO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1728,6 +2385,10 @@
    "cover": 227947612,
    "title": "Aromatyczne Przyprawy",
    "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1738,6 +2399,11 @@
    "cover": 291441632,
    "title": "Activa",
    "artist": "DaChoyce",
+   "mains": [
+    "DaChoyce",
+    "Malik Montana",
+    "The Plug"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1748,6 +2414,10 @@
    "cover": 474857525,
    "title": "Robię Yeah",
    "artist": "K Koke",
+   "mains": [
+    "K Koke",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1758,6 +2428,14 @@
    "cover": 475923325,
    "title": "Banknoty",
    "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Malik Montana",
+    "Bizzey"
+   ],
+   "feat": [
+    "LA$$A"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1798,6 +2476,12 @@
    "cover": 1029831152,
    "title": "Miasto",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1808,6 +2492,11 @@
    "cover": 1040047342,
    "title": "WIĘCEJ NIEBA",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "OKI",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -1819,6 +2508,10 @@
    "cover": 399995217,
    "title": "OMDB",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Szamz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1829,6 +2522,18 @@
    "cover": 410889617,
    "title": "Deszcz",
    "artist": "club2020",
+   "mains": [
+    "club2020",
+    "Margaret",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Taco Hemingway",
+    "schafter",
+    "Catchup",
+    "Dwa Sławy",
+    "GRUBY MIELZKY"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1839,6 +2544,10 @@
    "cover": 609040962,
    "title": "Dusza",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1849,6 +2558,10 @@
    "cover": 660291451,
    "title": "Poland Spring",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Bobby Shmurda"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1869,6 +2582,12 @@
    "cover": 880432772,
    "title": "Rura musi yeah",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1879,6 +2598,12 @@
    "cover": 906900292,
    "title": "Raffles",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1889,6 +2614,10 @@
    "cover": 1034447722,
    "title": "Piękny sen",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "SRNO"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1899,6 +2628,11 @@
    "cover": 1126996911,
    "title": "Kto ile jest wart",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$",
+    "Szamz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1909,6 +2643,10 @@
    "cover": 186166602,
    "title": "Teraz Albo Nigdy",
    "artist": "Eis",
+   "mains": [
+    "Eis",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1919,6 +2657,10 @@
    "cover": 413498527,
    "title": "EK",
    "artist": "Milonair",
+   "mains": [
+    "Milonair",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1929,6 +2671,11 @@
    "cover": 476091275,
    "title": "Škorpion",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Haftbefehl",
+    "Bazzazian"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -1939,6 +2686,14 @@
    "cover": 503573671,
    "title": "WSZYSTKO GUCCI",
    "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "Otsochodzi"
+   ],
+   "feat": [
+    "Sergiusz",
+    "2K"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -1949,6 +2704,10 @@
    "cover": 568856071,
    "title": "WODA SODOWA",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
    "artists": [
     "OKI"
    ],
@@ -1959,6 +2718,10 @@
    "cover": 635934361,
    "title": "Jesteś ładniejsza niż na zdjęciach (na zawsze)",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -1989,6 +2752,10 @@
    "cover": 649064181,
    "title": "HEAVY",
    "artist": "Polak GBP",
+   "mains": [
+    "Polak GBP",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -1999,6 +2766,12 @@
    "cover": 754452741,
    "title": "Opener",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2009,6 +2782,15 @@
    "cover": 861223822,
    "title": "FAKTY",
    "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "OKI",
+    "Pezet",
+    "Młody West"
+   ],
+   "feat": [
+    "god.wifi"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2019,6 +2801,11 @@
    "cover": 958045181,
    "title": "FREAK",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Young Leosia",
+    "FRNKIE"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2029,6 +2816,13 @@
    "cover": 1019005591,
    "title": "UUU AAA",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$",
+    "Lot808"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2039,6 +2833,11 @@
    "cover": 507216681,
    "title": "Eskimos",
    "artist": "Kazior",
+   "mains": [
+    "Kazior",
+    "Malik Montana",
+    "Worek"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2049,6 +2848,10 @@
    "cover": 516558672,
    "title": "Mam tego dosc",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Aleshen"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2059,6 +2862,11 @@
    "cover": 553874542,
    "title": "Piegi",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "@atutowy"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2069,6 +2877,11 @@
    "cover": 564680742,
    "title": "EMBASSY / AMBASADA",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "KILLY",
+    "młody klakson"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2089,6 +2902,11 @@
    "cover": 678971261,
    "title": "WSZYSTKO MIJA",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "Lonzo"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2099,6 +2917,11 @@
    "cover": 721416641,
    "title": "NIEBO",
    "artist": "Jan-rapowanie",
+   "mains": [
+    "Jan-rapowanie",
+    "Mata",
+    "SHDØW"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2109,6 +2932,10 @@
    "cover": 1024088051,
    "title": "NIC NIE MIJA / za tten rap",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2119,6 +2946,10 @@
    "cover": 1062678531,
    "title": "1 na 1 000 000",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "White 2115"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2139,6 +2970,10 @@
    "cover": 240540972,
    "title": "Całe życie uczą mnie kontroli",
    "artist": "Magiera",
+   "mains": [
+    "Magiera",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2149,6 +2984,11 @@
    "cover": 397900737,
    "title": "SIRI",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Gedz",
+    "Magiera"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2159,6 +2999,10 @@
    "cover": 476085205,
    "title": "VvsNike",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Lil Toe"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2169,6 +3013,10 @@
    "cover": 569640761,
    "title": "START",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2179,6 +3027,10 @@
    "cover": 595077362,
    "title": "Czeski Plastik",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "2T4"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2189,6 +3041,10 @@
    "cover": 635998801,
    "title": "2119 EP",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2199,6 +3055,10 @@
    "cover": 636002081,
    "title": "PATOPROHIBICJA (28.01.2022)",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "FUNDACJA 420"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2209,6 +3069,11 @@
    "cover": 636426981,
    "title": "Pieniądze i sława",
    "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata",
+    "Sobel"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2219,6 +3084,11 @@
    "cover": 636453771,
    "title": "Gucci Mane",
    "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Bedoes 2115",
+    "Young Multi"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2229,6 +3099,11 @@
    "cover": 666022121,
    "title": "Choć nie widać na zewnątrz",
    "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2239,6 +3114,11 @@
    "cover": 830525721,
    "title": "TOKSYNA",
    "artist": "Aron x Krux",
+   "mains": [
+    "Aron x Krux",
+    "Mata",
+    "Bajorson"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2248,6 +3128,10 @@
    "cover": 987969221,
    "title": "5 STÓW",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FT Kings"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2258,6 +3142,13 @@
    "cover": 1081498752,
    "title": "Styl Życia Haram",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$",
+    "Lot808"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2268,6 +3159,10 @@
    "cover": 1161629362,
    "title": "Baller",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2288,6 +3183,10 @@
    "cover": 192204672,
    "title": "Lobby",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Nolyrics Beats"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2298,6 +3197,10 @@
    "cover": 441002847,
    "title": "St. Tropez",
    "artist": "Pappaisjappa",
+   "mains": [
+    "Pappaisjappa",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2308,6 +3211,11 @@
    "cover": 463358585,
    "title": "BLICKY",
    "artist": "Beteo",
+   "mains": [
+    "Beteo",
+    "Mata",
+    "Pedro"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2318,6 +3226,11 @@
    "cover": 475909395,
    "title": "Mitoman",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "KD-Beatz",
+    "Niza"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2338,6 +3251,10 @@
    "cover": 523607162,
    "title": "Niebezpiecznie",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Szamz"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2348,6 +3265,10 @@
    "cover": 535478612,
    "title": "RAP",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2358,6 +3279,10 @@
    "cover": 570273111,
    "title": "WRAK",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "@atutowy"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2378,6 +3303,11 @@
    "cover": 622879401,
    "title": "najlepszy dzień",
    "artist": "Kuban",
+   "mains": [
+    "Kuban",
+    "Favst",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2408,6 +3338,10 @@
    "cover": 663253141,
    "title": "40",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Ron Suno"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2418,6 +3352,10 @@
    "cover": 1042074782,
    "title": "Abi Mosa",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2438,6 +3376,13 @@
    "cover": 1073950312,
    "title": "Siatki Pomarańczy",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$",
+    "Dj.Frodo"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2448,6 +3393,10 @@
    "cover": 1137803791,
    "title": "GATSBY",
    "artist": "SVM!R",
+   "mains": [
+    "SVM!R",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2458,6 +3407,10 @@
    "cover": 1142489031,
    "title": "Boom Boom",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2468,6 +3421,14 @@
    "cover": 340745537,
    "title": "Paczkomat",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "PAKO",
+    "Szopeen"
+   ],
+   "feat": [
+    "BAHsick"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2498,6 +3459,11 @@
    "cover": 507122611,
    "title": "Walczyk",
    "artist": "GM2L",
+   "mains": [
+    "GM2L",
+    "Malik Montana",
+    "Diho"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2508,6 +3474,14 @@
    "cover": 544850422,
    "title": "New York Freestyle",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "Kusha"
+   ],
+   "feat": [
+    "Suwal"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2518,6 +3492,14 @@
    "cover": 562279061,
    "title": "BLOK!",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "Suwal"
+   ],
+   "feat": [
+    "Kusha"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2528,6 +3510,11 @@
    "cover": 586264982,
    "title": "PLIKI",
    "artist": "Kosior",
+   "mains": [
+    "Kosior",
+    "Malik Montana",
+    "White Widow"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2538,6 +3525,11 @@
    "cover": 829346731,
    "title": "NAWETT JAK",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq",
+    "@atutowy"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2548,6 +3540,10 @@
    "cover": 993320531,
    "title": "Bez Listy",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "TyK"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2568,6 +3564,11 @@
    "cover": 1052609952,
    "title": "700 koni",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Lot808",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2578,6 +3579,12 @@
    "cover": 1150085351,
    "title": "Felga",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2588,6 +3595,12 @@
    "cover": 1166807252,
    "title": "Problemy Luksusowe",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "730 Huncho",
+    "TyK",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2598,6 +3611,11 @@
    "cover": 340722137,
    "title": "Bon Voyage - Lech Music 2020",
    "artist": "Albo Inaczej",
+   "mains": [
+    "Albo Inaczej",
+    "Laki Lan",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2628,6 +3646,10 @@
    "cover": 417321057,
    "title": "Run It Up!",
    "artist": "NyoMii",
+   "mains": [
+    "NyoMii",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2638,6 +3660,11 @@
    "cover": 431490467,
    "title": "Nie ma sprawy",
    "artist": "Diho",
+   "mains": [
+    "Diho",
+    "Malik Montana",
+    "Kaz Bałagane"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2648,6 +3675,10 @@
    "cover": 471915355,
    "title": "You Can’t Sit With Us",
    "artist": "Honorata Skarbek",
+   "mains": [
+    "Honorata Skarbek",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2658,6 +3689,10 @@
    "cover": 474857515,
    "title": "Łyżka",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FRNKIE"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2668,6 +3703,16 @@
    "cover": 475910755,
    "title": "Blogerka",
    "artist": "Dj.Frodo",
+   "mains": [
+    "Dj.Frodo",
+    "Malik Montana",
+    "Milonair"
+   ],
+   "feat": [
+    "Peja",
+    "Jongmen",
+    "Olek"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2678,6 +3723,10 @@
    "cover": 475912095,
    "title": "Mona Lisa",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dio Mudara"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2698,6 +3747,10 @@
    "cover": 635935001,
    "title": "1998 (mam to we krwi)",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2728,6 +3781,11 @@
    "cover": 716792291,
    "title": "lodowisko",
    "artist": "Kuqe 2115",
+   "mains": [
+    "Kuqe 2115",
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2738,6 +3796,14 @@
    "cover": 1119793892,
    "title": "WAVY (LEJ MI BBY)",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "Maja Janowska",
+    "CUZCO$",
+    "YEEGOR"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2748,6 +3814,12 @@
    "cover": 1122473432,
    "title": "100k",
    "artist": "GOMBAO 33",
+   "mains": [
+    "GOMBAO 33",
+    "Mata",
+    "Wyguś",
+    "Tadeo"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2758,6 +3830,10 @@
    "cover": 397974777,
    "title": "Kochać bloki",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Szpaku"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2768,6 +3844,10 @@
    "cover": 405398897,
    "title": "Wilk",
    "artist": "Kuqe 2115",
+   "mains": [
+    "Kuqe 2115",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2778,6 +3858,10 @@
    "cover": 458600585,
    "title": "Pogo",
    "artist": "Kizo",
+   "mains": [
+    "Kizo",
+    "OKI"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2798,6 +3882,11 @@
    "cover": 609897612,
    "title": "KFC",
    "artist": "Kazior",
+   "mains": [
+    "Kazior",
+    "Malik Montana",
+    "SYRU"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2808,6 +3897,10 @@
    "cover": 636425531,
    "title": "Janosik",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2818,6 +3911,10 @@
    "cover": 636453551,
    "title": "Michelangelo",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2828,6 +3925,11 @@
    "cover": 636453651,
    "title": "Brzydkie Rzeczy",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "DJ Johny"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2848,6 +3950,12 @@
    "cover": 742360931,
    "title": "Wychowanek Getta",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "DeeVoe",
+    "Venom Valentino",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2858,6 +3966,12 @@
    "cover": 1001716311,
    "title": "BIAŁY PIASEK",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "TyK",
+    "730 Huncho",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2868,6 +3982,12 @@
    "cover": 1068961041,
    "title": "Rain Man",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2878,6 +3998,10 @@
    "cover": 1142488941,
    "title": "Nie zrozumiesz",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "FT Kings"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2928,6 +4052,15 @@
    "cover": 397927557,
    "title": "TAK BARDZO",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "DZIARMA",
+    "Gverilla"
+   ],
+   "feat": [
+    "Swizzy",
+    "2latefor"
+   ],
    "artists": [
     "OKI"
    ],
@@ -2938,6 +4071,10 @@
    "cover": 444363415,
    "title": "Kotlina Fellaz",
    "artist": "HAŁASTRA",
+   "mains": [
+    "HAŁASTRA",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -2948,6 +4085,10 @@
    "cover": 474857495,
    "title": "Wyrosłem Na Blokach",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dio Mudara"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -2958,6 +4099,10 @@
    "cover": 635934041,
    "title": "FPS",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -2978,6 +4123,11 @@
    "cover": 636426151,
    "title": "OWOCE 33",
    "artist": "Fukaj",
+   "mains": [
+    "Fukaj",
+    "Mata",
+    "Charlie Moncler"
+   ],
    "artists": [
     "Mata"
    ],
@@ -2998,6 +4148,11 @@
    "cover": 636426691,
    "title": "PDW",
    "artist": "Białas",
+   "mains": [
+    "Białas",
+    "Mata",
+    "Deemz"
+   ],
    "artists": [
     "Mata"
    ],
@@ -3008,6 +4163,11 @@
    "cover": 636426901,
    "title": "3 w nocy w Międzyzdrojach",
    "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata",
+    "White 2115"
+   ],
    "artists": [
     "Mata"
    ],
@@ -3018,6 +4178,10 @@
    "cover": 636427621,
    "title": "05:05",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3038,6 +4202,11 @@
    "cover": 665250211,
    "title": "TRENINGOWY DRES",
    "artist": "Francuz Mordo",
+   "mains": [
+    "Francuz Mordo",
+    "Malik Montana",
+    "Sebz Beats"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3048,6 +4217,10 @@
    "cover": 675156761,
    "title": "Grill u Gawrona (Remix)",
    "artist": "Gawronek",
+   "mains": [
+    "Gawronek",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3058,6 +4231,10 @@
    "cover": 748853901,
    "title": "Motivation",
    "artist": "Russ Millions",
+   "mains": [
+    "Russ Millions",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3068,6 +4245,11 @@
    "cover": 943472421,
    "title": "Wartość Akcji",
    "artist": "Hellfield",
+   "mains": [
+    "Hellfield",
+    "Malik Montana",
+    "Crackhouse"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3088,6 +4270,10 @@
    "cover": 1059511612,
    "title": "GIŃ ZA MNIE",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3098,6 +4284,10 @@
    "cover": 1127033751,
    "title": "bravo!",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "bvdy47"
+   ],
    "artists": [
     "OKI"
    ],
@@ -3108,6 +4298,12 @@
    "cover": 1133316241,
    "title": "Tańczę w ich łzach",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3128,6 +4324,11 @@
    "cover": 397927637,
    "title": "DLA ZIOMALI",
    "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Żabson",
+    "zxbrv"
+   ],
    "artists": [
     "OKI"
    ],
@@ -3138,6 +4339,9 @@
    "cover": 397929487,
    "title": "Na kodach",
    "artist": "OKI",
+   "feat": [
+    "Gedz"
+   ],
    "artists": [
     "OKI"
    ],
@@ -3148,6 +4352,11 @@
    "cover": 418711597,
    "title": "Hop",
    "artist": "Żabson",
+   "mains": [
+    "Żabson",
+    "OKI",
+    "LDO"
+   ],
    "artists": [
     "OKI"
    ],
@@ -3178,6 +4387,11 @@
    "cover": 487539985,
    "title": "Kota",
    "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Malik Montana",
+    "Abel de Jong"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3188,6 +4402,11 @@
    "cover": 506695231,
    "title": "Jawa czy sen",
    "artist": "Kazior",
+   "mains": [
+    "Kazior",
+    "Malik Montana",
+    "Kubanczyk"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3198,6 +4417,11 @@
    "cover": 523851502,
    "title": "Voyage",
    "artist": "Maro Music",
+   "mains": [
+    "Maro Music",
+    "Bogdan Gabo",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3208,6 +4432,10 @@
    "cover": 635934921,
    "title": "Hardcore Pleasure",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3218,6 +4446,10 @@
    "cover": 635995821,
    "title": "Gang, gang, gang",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3228,6 +4460,10 @@
    "cover": 636003171,
    "title": "2114 EP",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3258,6 +4494,11 @@
    "cover": 636425561,
    "title": "Bukiet Białych Róż (SQUADSHIT #13)",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "Blu"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3268,6 +4509,10 @@
    "cover": 636426181,
    "title": "Chrome Hearts",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3298,6 +4543,11 @@
    "cover": 636453531,
    "title": "La La La (Oh Oh)",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "White 2115",
+    "Maurycy Żółtański"
+   ],
    "artists": [
     "Mata"
    ],
@@ -3308,6 +4558,10 @@
    "cover": 636453721,
    "title": "Nadchodzi lato",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3338,6 +4592,10 @@
    "cover": 649076851,
    "title": "Yessirski",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Nolyrics Beats"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3348,6 +4606,11 @@
    "cover": 710565421,
    "title": "NAPALONE FANKI",
    "artist": "Eryk Moczko",
+   "mains": [
+    "Eryk Moczko",
+    "MIU",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3358,6 +4621,10 @@
    "cover": 1114976342,
    "title": "GDZIE JEST PERKA",
    "artist": "Mata",
+   "mains": [
+    "Mata",
+    "toster2027"
+   ],
    "artists": [
     "Mata"
    ],
@@ -3368,6 +4635,11 @@
    "cover": 1117572442,
    "title": "3K (KRESKA KROPKA KRESKA)",
    "artist": "OG ENZO",
+   "mains": [
+    "OG ENZO",
+    "Malik Montana",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3388,6 +4660,11 @@
    "cover": 399554837,
    "title": "GOAT",
    "artist": "ZetHa",
+   "mains": [
+    "ZetHa",
+    "OKI",
+    "Qry"
+   ],
    "artists": [
     "OKI"
    ],
@@ -3398,6 +4675,10 @@
    "cover": 458129605,
    "title": "Czempion",
    "artist": "Kizo",
+   "mains": [
+    "Kizo",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3408,6 +4689,11 @@
    "cover": 474831905,
    "title": "Shut Up",
    "artist": "2’s Day",
+   "mains": [
+    "2’s Day",
+    "Dio Mudara",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3418,6 +4704,11 @@
    "cover": 475930965,
    "title": "Marzenia",
    "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Bedoes 2115",
+    "Abel de Jong"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3438,6 +4729,11 @@
    "cover": 476036285,
    "title": "PLEIN",
    "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dj.Frodo",
+    "Miś Maliś"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3448,6 +4744,11 @@
    "cover": 513284871,
    "title": "Beztroski czas",
    "artist": "Alberto",
+   "mains": [
+    "Alberto",
+    "Bedoes 2115",
+    "NBALVCKY"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3458,6 +4759,10 @@
    "cover": 635999541,
    "title": "Biały i młody",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3468,6 +4773,10 @@
    "cover": 636002841,
    "title": "Brum brum",
    "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Mata"
+   ],
    "artists": [
     "Mata"
    ],
@@ -3478,6 +4787,10 @@
    "cover": 636425441,
    "title": "TOA$T",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3488,6 +4801,10 @@
    "cover": 636425591,
    "title": "Doda :*",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3498,6 +4815,10 @@
    "cover": 636426771,
    "title": "Wow",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3538,6 +4859,13 @@
    "cover": 649070101,
    "title": "Wszystko co mam",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Rosalie."
+   ],
+   "feat": [
+    "OKI"
+   ],
    "artists": [
     "Otsochodzi",
     "OKI"
@@ -3549,6 +4877,11 @@
    "cover": 664692501,
    "title": "Tiki Taka Euro (Remix)",
    "artist": "Velo",
+   "mains": [
+    "Velo",
+    "Malik Montana",
+    "Kamelen"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3559,6 +4892,12 @@
    "cover": 676668391,
    "title": "Kiedyś Cię Znajdę",
    "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "Reni Jusis",
+    "lohleq",
+    "Kusha"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3569,6 +4908,12 @@
    "cover": 785308571,
    "title": "MONOPOLY",
    "artist": "Berson",
+   "mains": [
+    "Berson",
+    "Otsochodzi",
+    "kyonearth",
+    "Brojustchill"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3579,6 +4924,12 @@
    "cover": 1104516622,
    "title": "Chce Mi Się",
    "artist": "Tax Free",
+   "mains": [
+    "Tax Free",
+    "Malik Montana",
+    "Kazior",
+    "CUZCO$"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3589,6 +4940,12 @@
    "cover": 1110919642,
    "title": "Mami",
    "artist": "730 Huncho",
+   "mains": [
+    "730 Huncho",
+    "Malik Montana",
+    "Wiktor",
+    "Crackhouse"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3599,6 +4956,10 @@
    "cover": 1116024142,
    "title": "CYRK",
    "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3609,6 +4970,10 @@
    "cover": 1117541182,
    "title": "DYMI CZACHA",
    "artist": "OG ENZO",
+   "mains": [
+    "OG ENZO",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3619,6 +4984,10 @@
    "cover": 418991167,
    "title": "Mam chill",
    "artist": "Sitek",
+   "mains": [
+    "Sitek",
+    "Otsochodzi"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3629,6 +4998,10 @@
    "cover": 635998771,
    "title": "Filipiny",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3639,6 +5012,11 @@
    "cover": 636001801,
    "title": "Cały ja",
    "artist": "ADM",
+   "mains": [
+    "ADM",
+    "Kaz Bałagane",
+    "Malik Montana"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3649,6 +5027,10 @@
    "cover": 636085021,
    "title": "Jestem zdrowy",
    "artist": "Solar",
+   "mains": [
+    "Solar",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3659,6 +5041,11 @@
    "cover": 636426491,
    "title": "Powodzenia Szaran",
    "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Szaran",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3669,6 +5056,10 @@
    "cover": 636426501,
    "title": "Gady",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3679,6 +5070,11 @@
    "cover": 636426581,
    "title": "LOS",
    "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "2115",
+    "Bedoes 2115"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3689,6 +5085,10 @@
    "cover": 636427601,
    "title": "Toy Story",
    "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
    "artists": [
     "Bedoes 2115"
    ],
@@ -3699,6 +5099,11 @@
    "cover": 637998881,
    "title": "King Size",
    "artist": "Tomb",
+   "mains": [
+    "Tomb",
+    "Malik Montana",
+    "SYRU"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3759,6 +5164,12 @@
    "cover": 735707061,
    "title": "Replay",
    "artist": "Olek",
+   "mains": [
+    "Olek",
+    "Belmondawg",
+    "Malik Montana",
+    "Michał Graczyk"
+   ],
    "artists": [
     "Malik Montana"
    ],
@@ -3769,6 +5180,11 @@
    "cover": 1102797392,
    "title": "Dziwak",
    "artist": "Kaz Bałagane",
+   "mains": [
+    "Kaz Bałagane",
+    "Otsochodzi",
+    "DR AP"
+   ],
    "artists": [
     "Otsochodzi"
    ],
@@ -3779,6 +5195,11 @@
    "cover": 1145200281,
    "title": "JEST OKEJ!",
    "artist": "Frosti",
+   "mains": [
+    "Frosti",
+    "OKI",
+    "Blaki Selektah"
+   ],
    "artists": [
     "OKI"
    ],

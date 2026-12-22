@@ -12,7 +12,8 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
         <h3>Audio</h3>
         <p>
           Słuchasz fragmentu utworu: najpierw <b>0,1 s</b>, potem 0,5, 1, 2, 5 i 15 s. Każde pominięcie albo pomyłka
-          wydłuża fragment. Żółty znaczy dobry wykonawca, zły utwór.
+          wydłuża fragment. Przed
+          przedostatnim strzałem pokazujemy wykonawcę, a przed ostatnim także album. Żółty znaczy dobry wykonawca, zły utwór.
         </p>
         <h3>Okładka</h3>
         <p>
@@ -27,10 +28,10 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
           odsłania podpowiedź w luce: najpierw liczbę słów, potem liczbę liter, potem pierwsze litery. Literówki i brak
           polskich znaków są wybaczane.
         </p>
-        <h3>Ogień</h3>
+        <h3>Passa</h3>
         <p>
-          Liczba przy ogniu to twoja seria. W codziennej to dni z rzędu, w które trafiasz co najmniej raz, osobno dla każdego
-          trybu. Sam kontur płomienia znaczy, że dziś jeszcze nic nie trafiłeś. W Bez końca to utwory z rzędu.
+          Liczba przy ogniu to dni z rzędu, w które trafiasz co najmniej jedną rzecz w dowolnym trybie. Sam kontur płomienia
+          znaczy, że dziś jeszcze nic nie trafiłeś.
         </p>
         <h3>Trudność</h3>
         <p>Zależy od popularności utworu: łatwy to największe hity.</p>

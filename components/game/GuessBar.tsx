@@ -7,6 +7,8 @@ import s from './GuessBar.module.css';
 export interface Candidate {
   title: string;
   artist: string;
+  /** Wszyscy wykonawcy do pokazania i wyszukiwania. */
+  by: string;
 }
 
 interface Props {
@@ -15,7 +17,6 @@ interface Props {
   disabled: boolean;
   skipLabel: ReactNode;
   pool: Candidate[];
-  placeholder?: string;
   /** Zwraca true, jeśli odpowiedź została przyjęta (pole się czyści). */
   onGuess: (text: string, selected: Candidate | null) => boolean;
   onSkip: () => void;
@@ -36,7 +37,7 @@ function Highlight({ text, q }: { text: string; q: string }) {
   );
 }
 
-export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder, onGuess, onSkip, shakeKey }: Props) {
+export default function GuessBar({ wers, disabled, skipLabel, pool, onGuess, onSkip, shakeKey }: Props) {
   const [value, setValue] = useState('');
   const [sug, setSug] = useState<Candidate[]>([]);
   const [open, setOpen] = useState(false);
@@ -79,7 +80,14 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder,
     if (wers) return hide();
     const q = norm(v);
     if (!q) return hide();
-    const list = pool.filter((t) => norm(t.artist + ' ' + t.title).includes(q)).slice(0, 7);
+    // każde wpisane słowo musi gdzieś pasować („igi worki”), a trafienia w tytule idą na górę
+    const words = v.split(/\s+/).map(norm).filter(Boolean);
+    const hits = pool.filter((t) => {
+      const all = norm(t.title) + ' ' + norm(t.by.replace(' ft. ', ' '));
+      return all.includes(q) || words.every((w) => all.includes(w));
+    });
+    const inTitle = (t: Candidate) => norm(t.title).includes(q);
+    const list = [...hits.filter(inTitle), ...hits.filter((t) => !inTitle(t))].slice(0, 7);
     setSug(list);
     setSi(-1);
     setOpen(list.length > 0);
@@ -100,7 +108,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder,
     const t = sug[i];
     if (!t) return;
     sel.current = t;
-    const v = `${t.artist} · ${t.title}`;
+    const v = `${t.by} · ${t.title}`;
     setValue(v);
     hide();
     submit(v);
@@ -147,7 +155,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder,
           autoCorrect="off"
           spellCheck={false}
           enterKeyHint={wers ? 'done' : 'send'}
-          placeholder={wers ? 'Brakujące słowa…' : placeholder || 'Tytuł albo ksywa…'}
+          placeholder={wers ? 'Brakujące słowa…' : 'Tytuł albo wykonawca…'}
           aria-label="Twoja odpowiedź"
           role={wers ? undefined : 'combobox'}
           aria-expanded={wers ? undefined : open}
@@ -188,7 +196,7 @@ export default function GuessBar({ wers, disabled, skipLabel, pool, placeholder,
                 <Highlight text={t.title} q={value.trim()} />
               </span>
               <small>
-                <Highlight text={t.artist} q={value.trim()} />
+                <Highlight text={t.by} q={value.trim()} />
               </small>
             </div>
           ))}

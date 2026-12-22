@@ -4,7 +4,7 @@
 // Zapisujemy tylko dane o utworach. Okładek i podglądów nie przechowujemy – gra pobiera je
 // z Deezera w przeglądarce, bo linki do podglądów wygasają.
 import { writeFileSync } from 'node:fs';
-import { all, banned, baseArtists, canon, cleanTitle, get, norm, skipAlbums, stats, titleKey } from './deezer.mjs';
+import { all, banned, baseArtists, cleanTitle, credits, get, has, norm, skipAlbums, stats, titleKey } from './deezer.mjs';
 
 /** pos < easy → łatwy, pos < mid → średni, reszta → trudny (pos liczony osobno dla każdego wykonawcy). */
 const TOP = { easy: 15, mid: 40 };
@@ -24,16 +24,14 @@ async function addTrack(t, ctx, base, fromTop = false) {
   if (SKIP.test(t.title) || SKIP.test(t.title_version || '')) return;
   const full = await get(`/track/${t.id}`); // contributors są tylko w pełnym utworze
   if (!full) return;
-  const main = canon(full.artist?.name || t.artist?.name || '');
-  if (banned.has(norm(main))) return; // zasada Taco: główny wykonawca wykluczony, featy zostają
-  const people = [...new Set((full.contributors || []).map((c) => canon(c.name)))];
+  const { mains, feat } = credits(full);
+  const main = mains[0];
+  if (!main || banned.has(norm(main))) return; // zasada Taco: główny wykonawca wykluczony, featy zostają
   // na cudzym albumie bierzemy tylko utwory, w których wykonawca naprawdę jest
-  if (!fromTop && norm(main) !== norm(base) && !people.some((n) => norm(n) === norm(base))) return;
+  const there = has(mains, base) || has(feat, base);
+  if (!fromTop && !there) return;
+  if (!there) feat.push(base);
   const key = norm(main) + '|' + titleKey(title);
-  const feat = people.filter(
-    (n) => norm(n) !== norm(main) && !banned.has(norm(n)),
-  );
-  if (norm(main) !== norm(base) && !feat.some((f) => norm(f) === norm(base))) feat.push(base);
   const rank = full.rank || t.rank || 0;
   const prev = tracks.get(key);
   if (prev) {
@@ -43,11 +41,16 @@ async function addTrack(t, ctx, base, fromTop = false) {
     prev.sources.add(base);
     return;
   }
+  // feat z cudzego albumu: tytuł wydania inny niż utworu
+  const rel = fromTop && !ctx.album ? cleanTitle(full.album?.title || '') : '';
+  const from = rel && titleKey(rel) !== titleKey(title) ? rel : '';
   tracks.set(key, {
     id: 'dz-' + t.id,
     title,
     artist: main,
+    ...(mains.length > 1 ? { mains } : {}),
     ...(ctx.album ? { album: ctx.album, albumYear: ctx.year } : {}),
+    ...(from ? { from } : {}),
     ...(feat.length ? { feat } : {}),
     deezerId: t.id,
     link: full.link || t.link,
@@ -98,6 +101,18 @@ const list = [...tracks.values()]
 const albumYears = {};
 for (const t of list) if (t.album && t.albumYear) albumYears[t.album] = t.albumYear;
 
+// Czyj jest album: jego głównego wykonawcy i tych z bazy, którzy są co najmniej w połowie utworów
+// (jak OIO). Kto wpadł na jeden numer, ma go w „Feat”, a nie cały album.
+const albumOwners = {};
+for (const album of Object.keys(albumYears)) {
+  const on = list.filter((t) => t.album === album);
+  const names = artists.filter((a) => {
+    const n = on.filter((t) => has([...(t.mains || [t.artist]), ...(t.feat || [])], a)).length;
+    return n * 2 >= on.length;
+  });
+  if (names.length) albumOwners[album] = names;
+}
+
 const out = {
   _info: 'Generowane przez scripts/build-db.mjs z Deezera. Nie edytuj ręcznie – uruchom workflow „Baza utworów”.',
   updated: new Date().toISOString().slice(0, 10),
@@ -106,6 +121,7 @@ const out = {
   albumYears,
   artistIds,
   albumIds,
+  albumOwners,
   tracks: list,
 };
 writeFileSync(new URL('../data/tracks.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');

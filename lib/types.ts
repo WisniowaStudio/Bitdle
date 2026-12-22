@@ -22,6 +22,10 @@ export interface Track {
   album?: string;
   albumYear?: number;
   feat?: string[];
+  /** Wszyscy wykonawcy z pierwszego planu, gdy jest ich kilku (artist = pierwszy z nich). */
+  mains?: string[];
+  /** Cudzy album, z którego jest feat (do pokazania, nie do wyboru). */
+  from?: string;
   /** Miejsce w topce wykonawcy (0 = najpopularniejszy). */
   pos: number;
   deezerId?: number;
@@ -54,6 +58,9 @@ export interface CoverItem {
   cover: number;
   title: string;
   artist: string;
+  mains?: string[];
+  /** Goście (tylko single). */
+  feat?: string[];
   /** Wykonawcy z listy bazowej, którzy są na wydaniu. */
   artists: string[];
   type: 'album' | 'single';
@@ -70,6 +77,8 @@ export interface Library {
   /** id Deezera – zdjęcia i okładki ładujemy wprost z api.deezer.com/…/image, bez zapisywania. */
   artistIds?: Record<string, number>;
   albumIds?: Record<string, number>;
+  /** Album → jego wykonawcy z bazy, którzy go robili (np. OIO: OKI i Otsochodzi). */
+  albumOwners?: Record<string, string[]>;
   tracks: Track[];
 }
 

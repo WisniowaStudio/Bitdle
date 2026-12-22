@@ -2,18 +2,18 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { KIND_LABEL, LEVEL_COLOR, LEVEL_LOWER, LEVELS, STEPS, TEKST_LIMIT, WERS_TRIES } from '@/lib/constants';
-import { albumOf, featOf, LIB, sameSong, TEKST, trackFor, WERSY } from '@/lib/data';
+import { albumOf, credit, featOf, LIB, mainsOf, sameSong, TEKST, trackFor, WERSY } from '@/lib/data';
 import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
 import { poolFor, type DailyPicks } from '@/lib/pick';
-import { liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
+import { getPassa, hitPassa, liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
 import { closeEnough, hash, norm, num, plural, praise } from '@/lib/text';
 import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
-import Flame, { type FlameFx } from './Flame';
+import Flame from './Flame';
 import { DailyBar, EndlessBar, type LevelMark } from './Levels';
 import PickButton from './PickButton';
 import AudioClue from './game/AudioClue';
@@ -22,6 +22,7 @@ import TekstClue from './game/TekstClue';
 import WersClue from './game/WersClue';
 import GuessBar, { type Candidate } from './game/GuessBar';
 import Finale, { type FinaleInfo } from './game/Finale';
+import Hints from './game/Hints';
 import History from './game/History';
 import RevealCard, { type RevealInfo } from './game/RevealCard';
 import { useClipPlayer } from './game/useClipPlayer';
@@ -60,7 +61,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const [streak, setStreak] = useState(0);
   const [over, setOver] = useState(false);
   const [msg, setMsg] = useState('');
-  const [flameFx, setFlameFx] = useState<FlameFx | null>(null);
+  const [flameFx, setFlameFx] = useState(0);
   const [finale, setFinale] = useState<FinaleInfo | null>(null);
   const [toast, setToast] = useState('');
   const [shakeKey, setShakeKey] = useState(0);
@@ -172,7 +173,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     setModal((m) => (m === 'result' || m === 'confirm' ? null : m));
     setMsg('');
     setStreak(0);
-    setFlameFx(null);
+    setFlameFx(0);
     setOver(false);
     used.current.clear();
     loadId.current++;
@@ -270,17 +271,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const gridOf = (t: Try[], n = max): GridCell[] => Array.from({ length: n }, (_, i) => t[i]?.r || '');
 
-  /** Ogień: bucha, gdy seria rośnie, gaśnie, gdy przepada. */
-  const burn = (before: number, after: number) => {
-    const type = after > before ? 'up' : before > 0 && !after ? 'out' : null;
-    if (type) setFlameFx((f) => ({ type, id: (f?.id || 0) + 1 }));
-  };
-
   /** Codzienna seria = dni z rzędu z co najmniej jednym trafieniem. Gaśnie, gdy cały dzień jest przegrany. */
   const updateStats = (k: Kind, won: boolean, firstOfDay: boolean, dayLost: boolean) => {
     const key = 'stats:' + k;
     const st = { ...store.get<Stats>(key, EMPTY_STATS) };
-    const before = liveStreak(st, today, day.yesterday);
     if (firstOfDay) st.played++;
     if (won && st.last !== today) {
       st.wins++;
@@ -289,7 +283,6 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       st.last = today;
     } else if (dayLost && st.last !== today) st.streak = 0;
     store.set(key, st);
-    burn(before, liveStreak(st, today, day.yesterday));
   };
 
   /** Napisy do animacji końca rundy. */
@@ -316,10 +309,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     const nextStreak = won ? streak + 1 : streak;
     player.stop();
     setRound((r) => ({ ...r, tries: t, done: true, win: won }));
+    if (won && hitPassa(today, day.yesterday)) setFlameFx((n) => n + 1);
     if (mode === 'endless') {
       const ns = nextStreak;
       setStreak(ns);
-      burn(streak, won ? ns : 0);
       if (!won) setOver(true);
       if (ns > store.get<number>(bestKey, 0)) store.set(bestKey, ns);
     } else if (kind === 'wers') {
@@ -359,23 +352,22 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (t.r === 'half') flash(kind === 'okladka' ? 'Dobry wykonawca, inne wydanie' : 'Dobry wykonawca, inny utwór');
   };
 
-  const answerPool = useMemo<Candidate[]>(() => {
+  // podpowiedzi: przy wybranych wykonawcach tylko ich utwory i wydania
+  const guessPool = useMemo<Candidate[]>(() => {
+    if (kind === 'okladka')
+      return COVERS.filter(coverAllowed(filt))
+        .map((c) => ({ title: c.title, artist: c.artist, by: credit(c) }))
+        .sort((a, b) => a.title.localeCompare(b.title, 'pl'));
     const seen = new Set<string>();
     return ([...LIB.tracks, ...TEKST] as Item[])
       .filter((t) => {
-        const k = norm(t.artist) + '|' + norm(t.title);
-        if (seen.has(k)) return false;
+        const k = norm(t.artist) + '|' + (norm(t.title) || t.title);
+        if (seen.has(k) || !allowed(t)) return false;
         seen.add(k);
         return true;
       })
-      .map((t) => ({ title: t.title, artist: t.artist }));
-  }, []);
-
-  const coverAnswers = useMemo<Candidate[]>(
-    () => COVERS.map((c) => ({ title: c.title, artist: c.artist })).sort((a, b) => a.title.localeCompare(b.title, 'pl')),
-    [],
-  );
-  const guessPool = kind === 'okladka' ? coverAnswers : answerPool;
+      .map((t) => ({ title: t.title, artist: t.artist, by: credit(trackFor(t) || t) }));
+  }, [kind, sig, allowed]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const onGuess = (text: string, selected: Candidate | null): boolean => {
     if (done || !item) return false;
@@ -389,7 +381,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (!c) {
       const n = norm(text);
       const hits = n
-        ? guessPool.filter((t) => norm(t.title) === n || norm(t.artist + ' ' + t.title) === n || norm(t.title + ' ' + t.artist) === n)
+        ? guessPool.filter((t) => norm(t.title) === n || t.by.split(/, | ft\. /).some((a) => norm(a + ' ' + t.title) === n || norm(t.title + ' ' + a) === n))
         : [];
       // sam tytuł, który ma kilku raperów: liczymy na korzyść gracza
       c = hits.find((t) => sameSong(t, item)) || hits[0] || null;
@@ -399,9 +391,14 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       return false;
     }
     setMsg('');
-    const label = `${c.artist} · ${c.title}`;
+    const full = (cov ? COVERS.find((o) => o.title === c.title && o.artist === c.artist) : trackFor(c)) || c;
+    const label = `${c.title} · ${mainsOf(full).join(', ')}`;
+    // „dobry wykonawca” także wtedy, gdy zgadza się jeden z kilku głównych
+    const mine = new Set(mainsOf(cov || trackFor(item) || item).map(norm));
+    const sameArtist = (o: Candidate) =>
+      mainsOf((cov && COVERS.find((v) => v.title === o.title && v.artist === o.artist)) || (!cov && trackFor(o)) || o).some((n) => mine.has(norm(n)));
     if (sameSong(c, item)) end(true, [...tries, { r: 'ok', label }]);
-    else add({ r: norm(c.artist) === norm(item.artist) ? 'half' : 'wrong', label });
+    else add({ r: sameArtist(c) ? 'half' : 'wrong', label });
     return true;
   };
 
@@ -416,8 +413,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const info: RevealInfo | null = cov
     ? {
         title: cov.title,
-        artist: cov.artist,
-        feat: [],
+        artist: mainsOf(cov).join(', '),
+        feat: cov.feat || [],
         album: `${cov.type === 'single' ? 'Singiel' : 'Album'}${cov.year ? ` ${cov.year}` : ''}`,
         cover: coverUrl(cov),
         link: `https://www.deezer.com/album/${cov.cover}`,
@@ -425,15 +422,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     : item
     ? {
         title: item.title,
-        artist: item.artist,
+        artist: mainsOf(trackFor(item) || item).join(', '),
         feat: 'feat' in item && item.feat ? item.feat : featOf(item),
-        album: kind === 'audio' ? (item as Track).album || 'Single' : albumOf(item),
+        album: kind === 'audio' ? (item as Track).album || (item as Track).from || 'Singiel' : albumOf(item),
         cover: dzData?.cover,
         link: dzData?.link || ('link' in item ? item.link : undefined) || trackFor(item)?.link,
       }
     : null;
 
-  const dailyStats = store.get<Stats>('stats:' + kind, EMPTY_STATS);
+  const passa = getPassa(today, day.yesterday);
   const nextLevel = LEVELS.find((l) => !store.get<DailyResult | null>(dkey(kind, l), null)?.done);
 
   const view: ResultView | null = (() => {
@@ -453,8 +450,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       win,
       triesText: `${praise(tries.length, max)}! Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
       grid: g,
-      streak: liveStreak(dailyStats, today, day.yesterday),
-      best: dailyStats.max || 0,
+      streak: passa.live,
+      best: passa.max,
       next: nextLevel ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, level: nextLevel } : undefined,
     };
   })();
@@ -505,7 +502,10 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     kind === 'wers' ? 'Pokaż odpowiedź' : 'Pokaż tytuł'
   ) : kind === 'audio' ? (
     <>
-      Pomiń<small>+{num(+(STEPS[step + 1] - STEPS[step]).toFixed(1))} s</small>
+      Pomiń
+      <small>
+        +{num(+(STEPS[step + 1] - STEPS[step]).toFixed(1))} s{tries.length === max - 3 ? ' i wykonawca' : tries.length === max - 2 ? ' i album' : ''}
+      </small>
     </>
   ) : kind === 'okladka' ? (
     <>
@@ -563,17 +563,27 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           ? { label: `Dalej: ${LEVEL_LOWER[nextLevel]}`, onClick: () => setDlvl(nextLevel) }
           : undefined;
 
-  const flameCount = mode === 'endless' ? (over ? 0 : streak) : liveStreak(dailyStats, today, day.yesterday);
-  const flameState = !flameCount ? 'out' : mode === 'daily' && dailyStats.last !== today ? 'wait' : 'lit';
-  const flameLabel =
-    mode === 'endless'
-      ? `Aktualna seria: ${flameCount}`
-      : `${KIND_LABEL[kind]}, seria: ${flameCount} ${plural(flameCount, 'dzień', 'dni', 'dni')}${flameState === 'wait' ? '. Traf dziś, żeby nie zgasła' : ''}`;
+  const flameState = !passa.live ? 'out' : passa.last === today ? 'lit' : 'wait';
+  const flameLabel = `Passa: ${passa.live} ${plural(passa.live, 'dzień', 'dni', 'dni')} z rzędu${flameState === 'wait' ? '. Traf coś dziś, żeby nie zgasła' : ''}`;
+
+  // Audio: przed przedostatnim strzałem wykonawca, przed ostatnim także album
+  const hints: { label: string; text: string }[] = [];
+  if (kind === 'audio' && item && !done) {
+    const t = item as Track;
+    if (tries.length >= max - 2) hints.push({ label: 'Wykonawca', text: credit(t) });
+    const album = t.album || t.from;
+    if (tries.length >= max - 1)
+      hints.push({
+        label: 'Album',
+        // album o tym samym tytule zdradziłby odpowiedź
+        text: !album ? 'Singiel' : norm(album) === norm(t.title) ? `tytułowy utwór z albumu${t.albumYear ? ` z ${t.albumYear} roku` : ''}` : album,
+      });
+  }
 
   return (
     <div className={s.app} style={{ '--lv': LEVEL_COLOR[finaleLevel], '--on-lv': finaleLevel === 'hard' || finaleLevel === 'mix' ? '#f2f0ea' : '#151515' } as CSSProperties}>
       <TopBar onRules={() => setModal('rules')} onTheme={toggleTheme}>
-        <Flame count={flameCount} state={flameState} label={flameLabel} fx={flameFx} />
+        <Flame count={passa.live} state={flameState} label={flameLabel} fx={flameFx} />
       </TopBar>
       <ModeSwitch mode={mode} onChange={setMode} />
       <KindTabs kind={kind} onChange={setKind} />
@@ -589,7 +599,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
             text={pickText}
             onClick={() => setModal('pick')}
           />
-          <EndlessBar best={store.get<number>(bestKey, 0)} current={lvl} onPick={setLvl} />
+          <EndlessBar streak={streak} best={store.get<number>(bestKey, 0)} current={lvl} onPick={setLvl} />
         </>
       )}
 
@@ -638,6 +648,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
               )}
             </div>
 
+            <Hints rows={hints} />
+
             {done && info ? (
               <RevealCard info={info} win={win} tries={tries.length} max={max} onResult={() => setModal('result')} next={revealNext} />
             ) : (
@@ -647,7 +659,6 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
                 disabled={done}
                 skipLabel={skipLabel}
                 pool={guessPool}
-                placeholder={kind === 'okladka' ? 'Album, singiel albo ksywa…' : undefined}
                 onGuess={onGuess}
                 onSkip={onSkip}
                 shakeKey={shakeKey}
