@@ -10,6 +10,7 @@ import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/
 import { poolFor, type DailyPicks } from '@/lib/pick';
 import { getPassa, hitPassa, liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
 import { closeEnough, hash, norm, num, plural, praise } from '@/lib/text';
+import { busy } from '@/lib/update';
 import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
 import { KindTabs, ModeSwitch } from './Tabs';
@@ -251,6 +252,14 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   useEffect(() => {
     if (player.ready) setMsg((m) => (m === 'Ładuję fragment…' ? '' : m));
   }, [player.ready]);
+
+  // w Bez końca seria i próby żyją tylko w pamięci: bez odświeżania strony w trakcie
+  useEffect(() => {
+    busy.now = mode === 'endless' && !over && (streak > 0 || (tries.length > 0 && !done));
+    return () => {
+      busy.now = false;
+    };
+  }, [mode, over, streak, tries.length, done]);
 
   // spacja = odtwórz (poza polem tekstowym)
   const playRef = useRef(onPlay);

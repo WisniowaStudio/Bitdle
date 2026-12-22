@@ -31,6 +31,7 @@ jobs:
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
           NEXT_PUBLIC_MUSIXMATCH_KEY: ${{ secrets.MUSIXMATCH_KEY }}
       - run: touch out/.nojekyll
+      - run: echo "{\"v\":\"$GITHUB_SHA\"}" > out/version.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

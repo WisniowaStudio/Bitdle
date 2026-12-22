@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import Game from './Game';
 import { dayInfo } from '@/lib/day';
 import { dailyPicks, type DailyPicks } from '@/lib/pick';
+import { watchUpdates } from '@/lib/update';
 import type { DayInfo } from '@/lib/types';
 
 /**
@@ -16,6 +17,7 @@ export default function ClientGame() {
   useEffect(() => {
     const day = dayInfo();
     setState({ day, picks: dailyPicks(day.date) });
+    return watchUpdates(() => dayInfo().date !== day.date);
   }, []);
   if (!state) return null;
   return <Game day={state.day} picks={state.picks} />;
