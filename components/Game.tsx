@@ -532,7 +532,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       <main className={s.main}>
         {mode === 'daily' && (
           <DailyBar
-            label={kind === 'wers' ? 'Wersy dnia' : 'Utwór dnia'}
+            label={kind === 'wers' ? 'Wersy dnia' : kind === 'okladka' ? 'Okładka dnia' : 'Utwór dnia'}
             dayNo={day.no}
             pretty={day.pretty}
             current={kind === 'wers' ? LEVELS[stage] : dlvl}
