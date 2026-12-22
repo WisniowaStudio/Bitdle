@@ -112,7 +112,7 @@ Papier, tusz, wąska wysoka typografia. Jedyny kolor na ekranie to kolor poziomu
 - Zaokrąglenia 2–6 px, **bez miękkich cieni, bez rozmyć, bez gradientów**.
 - Pole wpisywania i przyciski: ramka 2 px w kolorze tuszu. Fokus pola: kreska 3 px w kolorze poziomu na dole.
 - Hover: przyciski odwracają kolory (tusz ↔ papier), linki tekstowe się podkreślają, zaznaczony wiersz podpowiedzi robi się czarny.
-- Animacje tylko funkcjonalne: pojawienie słowa, potrząśnięcie przy pudle, wejście okna. Wyłączone przy `prefers-reduced-motion`.
+- Animacje w trakcie rundy tylko funkcjonalne: pojawienie słowa, potrząśnięcie i skreślenie przy pudle, wejście okna. Koniec rundy w stylu plakatów: trafienie to pas podartego papieru w kolorze poziomu ze skrawkami, przegrana to plakat, który się odkleja i spada (ok. 1,7 s, dotknięcie pomija). Wyłączone przy `prefers-reduced-motion`.
 
 ### 5.4 Układ (od góry)
 1. **Pasek górny** (przyklejony, pełne tło, gruba kreska 2 px pod spodem): logo „bitdle” + kwadracik w kolorze poziomu; po prawej linki tekstowe „zasady”, „wyniki” i ikonka motywu (słońce/księżyc).

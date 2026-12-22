@@ -85,13 +85,47 @@
 
 /* wynik bez kolorów: pudło przekreślone, trafienie pogrubione */
 .wrong .tx {
-  text-decoration: line-through;
-  text-decoration-thickness: 1.5px;
   color: var(--mute);
+}
+
+.wrong .lb {
+  background: linear-gradient(currentColor, currentColor) 0 54% / 100% 1.5px no-repeat;
+}
+
+.wrong.fresh .lb {
+  animation: strike 0.32s ease-out 0.1s backwards;
+}
+
+.rows li.fresh .no {
+  animation: pop 0.25s ease-out;
+}
+
+@keyframes strike {
+  from {
+    background-size: 0 1.5px;
+  }
 }
 
 .rows li.ok {
   border-bottom: 2px solid var(--ink);
+  background: linear-gradient(var(--lv), var(--lv)) no-repeat 0 0 / 6px 100%;
+  padding-left: 14px;
+}
+
+.rows li.ok.fresh {
+  animation: hit 0.6s ease-out;
+}
+
+@keyframes hit {
+  0% {
+    background-size: 0 100%;
+  }
+  45% {
+    background-size: 100% 100%;
+  }
+  100% {
+    background-size: 6px 100%;
+  }
 }
 
 .ok .tx {

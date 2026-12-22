@@ -253,7 +253,26 @@
   line-height: 1.1;
 }
 
+.gap.won {
+  background: linear-gradient(var(--lv), var(--lv)) 0 100% / 100% 0 no-repeat;
+  animation: fillGap 0.6s ease-out;
+}
+
+@keyframes fillGap {
+  0% {
+    background-size: 0 100%;
+  }
+  40%,
+  60% {
+    background-size: 100% 100%;
+  }
+  100% {
+    background-size: 100% 0;
+  }
+}
+
 .gap.lost {
+  animation: pop 0.3s ease-out;
   color: var(--mute);
   text-decoration: line-through;
 }

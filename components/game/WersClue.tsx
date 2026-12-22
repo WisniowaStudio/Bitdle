@@ -19,7 +19,7 @@ const INFO = [
 /** Luka: start → liczba słów → liczba liter → pierwsze litery → odpowiedź. */
 function Gap({ answer, tries, done, win }: Omit<Props, 'line'>) {
   const ws = answer.split(' ');
-  if (done) return <span className={`${s.gap} ${win ? '' : s.lost}`}>{answer}</span>;
+  if (done) return <span className={`${s.gap} ${win ? s.won : s.lost}`}>{answer}</span>;
   if (tries === 0) return <span className={s.gap}>&nbsp;</span>;
   if (tries === 1)
     return (

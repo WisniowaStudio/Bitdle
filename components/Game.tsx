@@ -20,6 +20,7 @@ import CoverClue from './game/CoverClue';
 import TekstClue from './game/TekstClue';
 import WersClue from './game/WersClue';
 import GuessBar, { type Candidate } from './game/GuessBar';
+import Finale, { type FinaleInfo } from './game/Finale';
 import History from './game/History';
 import RevealCard, { type RevealInfo } from './game/RevealCard';
 import { useClipPlayer } from './game/useClipPlayer';
@@ -58,6 +59,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const [streak, setStreak] = useState(0);
   const [over, setOver] = useState(false);
   const [msg, setMsg] = useState('');
+  const [finale, setFinale] = useState<FinaleInfo | null>(null);
   const [toast, setToast] = useState('');
   const [shakeKey, setShakeKey] = useState(0);
   const [dz, setDz] = useState<{ id: number; data: DeezerTrack | null; err?: boolean } | null>(null);
@@ -91,6 +93,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const step = done ? STEPS.length - 1 : Math.min(tries.length, STEPS.length - 1);
   const stage = Math.min(res.length, 2);
   const curLevel: EndlessLevel = mode === 'daily' ? (kind === 'wers' ? LEVELS[stage] : dlvl) : lvl;
+  // Dokończ wers: po rundzie `res` już liczy następny poziom, a animacja ma mieć kolor zakończonego
+  const finaleLevel: EndlessLevel = mode === 'daily' && kind === 'wers' && done ? LEVELS[Math.max(0, res.length - 1)] : curLevel;
 
   /* ---------- wybór utworu ---------- */
   const dailyItem = useCallback(
@@ -146,6 +150,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const newRound = useCallback(() => {
     clearTimeout(resultTimer.current);
+    setFinale(null);
     setModal(null);
     setMsg('');
     if (LYRICS_ON && (kind === 'tekst' || kind === 'wers')) {
@@ -161,6 +166,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const start = useCallback(() => {
     clearTimeout(resultTimer.current);
+    setFinale(null);
     setModal((m) => (m === 'result' || m === 'confirm' ? null : m));
     setMsg('');
     setStreak(0);
@@ -274,11 +280,32 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     store.set(key, st);
   };
 
+  /** Napisy do animacji końca rundy. */
+  const finaleFor = (won: boolean, t: Try[], ns: number, record: boolean): FinaleInfo => {
+    const endless = mode === 'endless';
+    if (!won)
+      return endless
+        ? { win: false, lines: ['Koniec', 'serii'], sub: `seria ${ns}` }
+        : { win: false, lines: ['Tym', 'razem', 'nie'] };
+    const n = t.length;
+    const lines = n === 1 ? ['Od', 'strzału'] : n === max ? ['Na styk'] : ['Trafione'];
+    return {
+      win: true,
+      lines,
+      sub: `w ${n}. próbie${kind === 'audio' ? ` · ${num(STEPS[n - 1])} s` : ''}`,
+      streak: endless ? ns : undefined,
+      record,
+      scraps: n === 1 ? 38 : Math.round(26 - 14 * ((n - 1) / Math.max(1, max - 1))),
+    };
+  };
+
   const end = (won: boolean, t: Try[]) => {
+    const prevBest = mode === 'endless' ? store.get<number>(bestKey, 0) : 0;
+    const nextStreak = won ? streak + 1 : streak;
     player.stop();
     setRound((r) => ({ ...r, tries: t, done: true, win: won }));
     if (mode === 'endless') {
-      const ns = won ? streak + 1 : streak;
+      const ns = nextStreak;
       setStreak(ns);
       if (!won) setOver(true);
       if (ns > store.get<number>(bestKey, 0)) store.set(bestKey, ns);
@@ -292,7 +319,13 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       store.set(dkey(kind, dlvl), { done: true, win: won, tries: t } satisfies DailyResult);
       updateStats(kind, won, true);
     }
-    resultTimer.current = setTimeout(() => setModal('result'), kind === 'wers' ? 600 : 350);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      resultTimer.current = setTimeout(() => setModal('result'), 350);
+      return;
+    }
+    // Okładka i Dokończ wers najpierw pokazują odpowiedź na miejscu, dopiero potem plakat
+    const f = finaleFor(won, t, nextStreak, won && prevBest > 0 && nextStreak > prevBest);
+    resultTimer.current = setTimeout(() => setFinale(f), kind === 'okladka' ? 850 : kind === 'wers' ? 650 : 120);
   };
 
   const add = (t: Try) => {
@@ -509,7 +542,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           : undefined;
 
   return (
-    <div className={s.app} style={{ '--lv': LEVEL_COLOR[curLevel] } as CSSProperties}>
+    <div className={s.app} style={{ '--lv': LEVEL_COLOR[finaleLevel], '--on-lv': finaleLevel === 'hard' || finaleLevel === 'mix' ? '#f2f0ea' : '#151515' } as CSSProperties}>
       <TopBar onRules={() => setModal('rules')} onStats={() => setModal('stats')} onTheme={toggleTheme} />
       <ModeSwitch mode={mode} onChange={setMode} />
       <KindTabs kind={kind} onChange={setKind} />
@@ -616,6 +649,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
           </div>
         )}
       </main>
+
+      {finale && (
+        <Finale
+          info={finale}
+          onDone={() => {
+            setFinale(null);
+            setModal('result');
+          }}
+        />
+      )}
 
       {toast && <div className={s.toast}>{toast}</div>}
 

@@ -8,6 +8,9 @@
   --scrim: rgb(21 21 21 / 0.55);
   /* kolor bieżącego poziomu – jedyny akcent na ekranie */
   --lv: #16a34a;
+  /* tekst na kolorze poziomu (na zielonym i żółtym ciemny, na czerwonym i niebieskim jasny) */
+  --on-lv: #151515;
+  --tape: rgb(196 184 146 / 0.92);
   --radius: 4px;
   --font-body: var(--font-instrument), system-ui, sans-serif;
   --font-disp: var(--font-shoulders), Impact, sans-serif;
@@ -120,7 +123,7 @@ a {
   white-space: nowrap;
 }
 
-/* ===== Animacje tylko funkcjonalne ===== */
+/* ===== Animacje (efekty końca rundy: components/game/Finale.module.css) ===== */
 @keyframes pop {
   from {
     opacity: 0;

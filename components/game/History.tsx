@@ -45,9 +45,11 @@ export default function History({ tries, max, done, audio }: Props) {
             );
           const note = [STATUS[t.r], audio ? `${num(STEPS[i])} s` : ''].filter(Boolean).join(' · ');
           return (
-            <li key={i} className={s[t.r]}>
+            <li key={i} className={`${s[t.r]} ${i === tries.length - 1 ? s.fresh : ''}`}>
               {no}
-              <span className={s.tx}>{t.r === 'skip' ? 'Pominięte' : t.label}</span>
+              <span className={s.tx}>
+                <span className={s.lb}>{t.r === 'skip' ? 'Pominięte' : t.label}</span>
+              </span>
               {note && <small>{note}</small>}
             </li>
           );

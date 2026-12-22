@@ -117,6 +117,14 @@
   max-width: 44px;
   height: 12px;
   background: var(--soft);
+  transform-origin: left;
+  animation: cell 0.22s ease-out backwards;
+}
+
+@keyframes cell {
+  from {
+    transform: scaleX(0);
+  }
 }
 
 .grid i.ok {

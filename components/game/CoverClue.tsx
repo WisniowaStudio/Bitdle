@@ -33,28 +33,46 @@ export default function CoverClue({ src, tries, done, onError }: Props) {
     };
   }, [src]);
 
+  const wasDone = useRef(done);
   useEffect(() => {
     const ctx = canvas.current?.getContext('2d');
     if (!img || !ctx) return;
-    if (done) {
+    const full = () => {
       ctx.imageSmoothingEnabled = true;
       ctx.drawImage(img, 0, 0, SIZE, SIZE);
+    };
+    const pixels = (n: number) => {
+      // zmniejszamy połówkami, żeby pole miało średni kolor, a nie przypadkowy piksel
+      let from: CanvasImageSource = img;
+      for (let w = 512; ; w = Math.max(n, w / 2)) {
+        const c = document.createElement('canvas');
+        c.width = c.height = Math.round(w);
+        const x = c.getContext('2d')!;
+        x.imageSmoothingQuality = 'high';
+        x.drawImage(from, 0, 0, c.width, c.height);
+        from = c;
+        if (w <= n) break;
+      }
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(from, 0, 0, SIZE, SIZE);
+    };
+    if (!done) {
+      wasDone.current = false;
+      pixels(GRIDS[step]);
       return;
     }
-    const n = GRIDS[step];
-    // zmniejszamy połówkami, żeby pole miało średni kolor, a nie przypadkowy piksel
-    let from: CanvasImageSource = img;
-    for (let w = 512; ; w = Math.max(n, w / 2)) {
-      const c = document.createElement('canvas');
-      c.width = c.height = Math.round(w);
-      const x = c.getContext('2d')!;
-      x.imageSmoothingQuality = 'high';
-      x.drawImage(from, 0, 0, c.width, c.height);
-      from = c;
-      if (w <= n) break;
-    }
-    ctx.imageSmoothingEnabled = false;
-    ctx.drawImage(from, 0, 0, SIZE, SIZE);
+    if (wasDone.current || matchMedia('(prefers-reduced-motion: reduce)').matches) return full();
+    // koniec rundy: okładka wyostrza się pole po polu
+    wasDone.current = true;
+    const left: number[] = [...GRIDS.slice(Math.max(0, step - 1)), 110, 180];
+    const every = 560 / left.length;
+    const t = setInterval(() => {
+      const n = left.shift();
+      if (n) return pixels(n);
+      clearInterval(t);
+      full();
+    }, every);
+    return () => clearInterval(t);
   }, [img, step, done]);
 
   return (

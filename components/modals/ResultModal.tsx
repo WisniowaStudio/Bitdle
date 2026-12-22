@@ -28,7 +28,7 @@ function Grid({ cells }: { cells: GridCell[] }) {
   return (
     <div className={s.grid} aria-hidden="true">
       {cells.map((c, i) => (
-        <i key={i} className={c ? s[c] : ''} />
+        <i key={i} className={c ? s[c] : ''} style={{ animationDelay: `${120 + i * Math.min(60, 420 / cells.length)}ms` }} />
       ))}
     </div>
   );
