@@ -175,7 +175,7 @@
 /* pierścień postępu w kolorze poziomu */
 .ring {
   position: absolute;
-  inset: -6px;
+  inset: -8px; /* (96 − 80) / 2, żeby środek pokrywał się z przyciskiem */
   width: 96px;
   height: 96px;
   transform: rotate(-90deg);
