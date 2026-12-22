@@ -240,13 +240,17 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   }, [dz]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const onPlay = () => {
-    if (!preview) {
+    if (!preview || !player.ready) {
       if (!msg) setMsg('Ładuję fragment…');
       return;
     }
     if (msg === 'Ładuję fragment…') setMsg('');
     player.play(STEPS[step]);
   };
+
+  useEffect(() => {
+    if (player.ready) setMsg((m) => (m === 'Ładuję fragment…' ? '' : m));
+  }, [player.ready]);
 
   // spacja = odtwórz (poza polem tekstowym)
   const playRef = useRef(onPlay);

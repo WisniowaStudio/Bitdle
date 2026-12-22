@@ -42,7 +42,7 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
 ## 3. Rodzaje rozgrywki
 
 ### 3.1 Audio
-- Fragmenty od początku utworu, kolejno: **0,1 / 0,5 / 1 / 2 / 5 / 15 s** (6 prób).
+- Fragmenty od pierwszego bitu w podglądzie (`lib/beat.ts`), kolejno: **0,1 / 0,5 / 1 / 2 / 5 / 15 s** (6 prób).
 - Pominięcie albo pudło odblokowuje dłuższy fragment.
 - Przycisk „Pomiń” pokazuje koszt: „Pomiń +0,4 s”, „+1 s” itd.
 - Ocena odpowiedzi:
@@ -196,7 +196,7 @@ Legenda: 🟩 trafione, 🟥 pudło, 🟨 dobry wykonawca, ⬛ pominięte, ⬜ n
 ## 9. Do zrobienia w Claude Code (poza prototypem)
 
 1. Next.js + hosting (Vercel). Numer dnia i utwór dnia liczone na serwerze (strefa Europe/Warsaw).
-2. Audio: podglądy 30 s z Deezer API przez własne API routes (linki wygasają – pobierać na świeżo) + link „Posłuchaj na Deezerze”. Później SoundCloud Widget (start od 0:00 / pierwszego bitu), Deezer jako zapas. **Nie używać** YouTube z ukrytym playerem ani Spotify (zabraniają tego ich zasady).
+2. Audio: podglądy 30 s z Deezer API przez własne API routes (linki wygasają – pobierać na świeżo) + link „Posłuchaj na Deezerze”. Podglądy są ze środka utworu, więc gra sama szuka w nich pierwszego bitu. SoundCloud Widget grałby od 0:00, ale jego regulamin wymaga pisemnej zgody dla stron o jednym gatunku lub wykonawcy, więc bez zgody go nie podpinamy. **Nie używać** YouTube z ukrytym playerem ani Spotify (zabraniają tego ich zasady).
 3. Prawdziwe okładki zamiast czarnych kwadratów z inicjałami.
 4. Baza utworów Otsochodzi i OKI z albumami, singlami i featami; filtr Taco.
 5. Fragmenty tekstów i wersy (ręcznie).

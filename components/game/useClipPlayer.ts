@@ -1,12 +1,15 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { clipFromBeat } from '@/lib/beat';
 import { STEPS } from '@/lib/constants';
 
+/** Tyle czekamy na znalezienie bitu; potem gramy od początku podglądu. */
+const WAIT = 4000;
 const TOTAL = STEPS[STEPS.length - 1];
 
 /**
- * Odtwarza początek podglądu przez dokładnie `seconds` sekund.
+ * Odtwarza podgląd od pierwszego bitu przez dokładnie `seconds` sekund.
  * Koniec liczymy z audio.currentTime, a nie z zegara, więc 0,1 s to 0,1 s dźwięku,
  * nawet jeśli telefon chwilę buforuje. play() wołamy prosto z kliknięcia (wymóg iOS).
  */
@@ -14,6 +17,7 @@ export function useClipPlayer(src: string | null) {
   const audio = useRef<HTMLAudioElement | null>(null);
   const progress = useRef<HTMLDivElement | null>(null);
   const raf = useRef(0);
+  const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(false);
 
   const setVars = (fill: number, ring: number) => {
@@ -46,12 +50,32 @@ export function useClipPlayer(src: string | null) {
     }
     const a = audio.current;
     stop();
-    if (src) {
-      a.src = src;
+    setReady(false);
+    a.removeAttribute('src');
+    if (!src) return;
+    let open = true; // liczy się tylko pierwszy wynik: gotowy fragment albo upływ czasu
+    let url = '';
+    const use = (s: string) => {
+      open = false;
+      clearTimeout(timer);
+      a.src = s;
       a.load();
-    } else {
-      a.removeAttribute('src');
-    }
+      setReady(true);
+    };
+    const plain = () => open && use(src);
+    const timer = setTimeout(plain, WAIT);
+    fetch(src)
+      .then((r) => r.arrayBuffer())
+      .then((b) => clipFromBeat(b, TOTAL + 0.5))
+      .then((clip) => {
+        if (open) use((url = URL.createObjectURL(clip)));
+      })
+      .catch(plain);
+    return () => {
+      open = false;
+      clearTimeout(timer);
+      if (url) URL.revokeObjectURL(url);
+    };
   }, [src, stop]);
 
   useEffect(() => () => stop(), [stop]);
@@ -59,7 +83,7 @@ export function useClipPlayer(src: string | null) {
   const play = useCallback(
     (seconds: number): boolean => {
       const a = audio.current;
-      if (!a || !src) return false;
+      if (!a || !src || !ready) return false;
       if (playing) {
         stop();
         return true;
@@ -88,8 +112,8 @@ export function useClipPlayer(src: string | null) {
       );
       return true;
     },
-    [src, playing, stop],
+    [src, ready, playing, stop],
   );
 
-  return { play, stop, playing, progressRef: progress };
+  return { play, stop, playing, ready, progressRef: progress };
 }
