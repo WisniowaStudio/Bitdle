@@ -646,16 +646,6 @@
    "year": 2011
   },
   {
-   "cover": 637198051,
-   "title": "100 dni do matury",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "album",
-   "year": 2020
-  },
-  {
    "cover": 637197891,
    "title": "Młody Matczak",
    "artist": "Mata",
@@ -664,6 +654,16 @@
    ],
    "type": "album",
    "year": 2021
+  },
+  {
+   "cover": 637198051,
+   "title": "100 dni do matury",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2020
   },
   {
    "cover": 164422562,
@@ -879,6 +879,16 @@
    "year": 2023
   },
   {
+   "cover": 510938321,
+   "title": "in real life",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
    "cover": 268832182,
    "title": "3 Telefony",
    "artist": "Malik Montana",
@@ -986,6 +996,21 @@
    "year": 2024
   },
   {
+   "cover": 555722732,
+   "title": "PG$",
+   "artist": "Young Leosia",
+   "mains": [
+    "Young Leosia",
+    "bambi",
+    "PG$"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
    "cover": 147107752,
    "title": "#Hot16Challenge2",
    "artist": "Young Igi",
@@ -1012,6 +1037,16 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 705649421,
+   "title": "TRAP OR DIE",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 224219142,
@@ -1112,17 +1147,18 @@
    "year": 2019
   },
   {
-   "cover": 1078533702,
-   "title": "RIOTT",
-   "artist": "Otsochodzi",
+   "cover": 957940321,
+   "title": "Ciągle tutaj jestem (diss na raka)",
+   "artist": "Bedoes 2115",
    "mains": [
-    "Otsochodzi",
-    "lohleq"
+    "Bedoes 2115",
+    "Maja Mecan",
+    "Fundacja Cancer Fighters"
    ],
    "artists": [
-    "Otsochodzi"
+    "Bedoes 2115"
    ],
-   "type": "album",
+   "type": "single",
    "year": 2026
   },
   {
@@ -1150,26 +1186,25 @@
    "year": 2020
   },
   {
-   "cover": 957940321,
-   "title": "Ciągle tutaj jestem (diss na raka)",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Maja Mecan",
-    "Fundacja Cancer Fighters"
-   ],
-   "artists": [
-    "Bedoes 2115"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
    "cover": 982185041,
    "title": "#MATA2040",
    "artist": "Mata",
    "artists": [
     "Mata"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 1078533702,
+   "title": "RIOTT",
+   "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
+   "artists": [
+    "Otsochodzi"
    ],
    "type": "album",
    "year": 2026
@@ -1338,6 +1373,34 @@
    "year": 2025
   },
   {
+   "cover": 384545977,
+   "title": "Chandelier",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 478418895,
+   "title": "BFF",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Young Leosia",
+    "PG$"
+   ],
+   "feat": [
+    "@atutowy"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 58394792,
    "title": "Mantra",
    "artist": "Żabson",
@@ -1383,16 +1446,6 @@
    ],
    "type": "single",
    "year": 2021
-  },
-  {
-   "cover": 384545977,
-   "title": "Chandelier",
-   "artist": "Malik Montana",
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2022
   },
   {
    "cover": 966420911,
@@ -1820,6 +1873,20 @@
    "year": 2004
   },
   {
+   "cover": 843064912,
+   "title": "Generał",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Gzuz"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 942895611,
    "title": "PANGEA",
    "artist": "Mata",
@@ -1918,17 +1985,17 @@
    "year": 2023
   },
   {
-   "cover": 843064912,
-   "title": "Generał",
-   "artist": "Malik Montana",
+   "cover": 767247361,
+   "title": "King Sento 2",
+   "artist": "Sentino",
    "mains": [
-    "Malik Montana",
-    "Gzuz"
+    "Sentino",
+    "BNP"
    ],
    "artists": [
-    "Malik Montana"
+    "Sentino"
    ],
-   "type": "single",
+   "type": "album",
    "year": 2025
   },
   {
@@ -2148,6 +2215,16 @@
    "year": 2019
   },
   {
+   "cover": 487085895,
+   "title": "Zabójstwo Liryczne 3",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2020
+  },
+  {
    "cover": 737985941,
    "title": "I MISS YOU ON TOUR",
    "artist": "OKI",
@@ -2260,6 +2337,22 @@
    "year": 2023
   },
   {
+   "cover": 558857322,
+   "title": "Woda Księżycowa",
+   "artist": "Kubi Producent",
+   "mains": [
+    "Kubi Producent",
+    "bambi",
+    "Fukaj"
+   ],
+   "artists": [
+    "Bedoes 2115",
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 138656072,
    "title": "Powiedz Na Osiedlu",
    "artist": "Young Igi",
@@ -2297,6 +2390,16 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 649068521,
+   "title": "Nowy Kolor",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2017
   },
   {
    "cover": 839371232,
@@ -2367,16 +2470,6 @@
    "year": 2023
   },
   {
-   "cover": 649068521,
-   "title": "Nowy Kolor",
-   "artist": "Otsochodzi",
-   "artists": [
-    "Otsochodzi"
-   ],
-   "type": "album",
-   "year": 2017
-  },
-  {
    "cover": 882953392,
    "title": "ZA KOGO MNIE MASZ?",
    "artist": "Sobel",
@@ -2385,6 +2478,20 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 934225221,
+   "title": "Zabójstwo Liryczne 5",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 112782712,
@@ -2582,6 +2689,20 @@
    "year": 2025
   },
   {
+   "cover": 439602857,
+   "title": "MILLIE WALKY",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Charlie Moncler"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 695685781,
    "title": "intro + up! up! up!",
    "artist": "Mata",
@@ -2604,6 +2725,16 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 487082265,
+   "title": "Zabójstwo Liryczne 1",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2014
   },
   {
    "cover": 923139391,
@@ -2634,6 +2765,16 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 487054725,
+   "title": "King Sento",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2021
   },
   {
    "cover": 785303091,
@@ -2747,6 +2888,24 @@
    "year": 2025
   },
   {
+   "cover": 327443367,
+   "title": "Ostatnia nocka ale to DRILL",
+   "artist": "młody klakson",
+   "mains": [
+    "młody klakson",
+    "Maciej Malenczuk",
+    "Sentino"
+   ],
+   "feat": [
+    "Yugopolis"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 327724877,
    "title": "KFC",
    "artist": "Otsochodzi",
@@ -2791,6 +2950,26 @@
    "year": 2023
   },
   {
+   "cover": 487052565,
+   "title": "Aporofobia",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2022
+  },
+  {
+   "cover": 487086225,
+   "title": "Zabójstwo Liryczne 2",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2015
+  },
+  {
    "cover": 603352942,
    "title": "2038: WARSZAWA",
    "artist": "Mata",
@@ -2814,6 +2993,20 @@
    ],
    "type": "album",
    "year": 2025
+  },
+  {
+   "cover": 150780682,
+   "title": "Brak Słów",
+   "artist": "Sentino",
+   "feat": [
+    "Bedoes 2115"
+   ],
+   "artists": [
+    "Bedoes 2115",
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 337344747,
@@ -2854,6 +3047,30 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 691101441,
+   "title": "DOMINACJA GENETYCZNA ALVAREZA PAŁUCKIEGO",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 747599851,
+   "title": "CASABLANCA",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 851219382,
@@ -3047,6 +3264,16 @@
    "year": 2017
   },
   {
+   "cover": 795909871,
+   "title": "La Cultura Vol. 1",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
    "cover": 801722671,
    "title": "Hit 'Em Up",
    "artist": "Bedoes 2115",
@@ -3227,6 +3454,20 @@
    "year": 2022
   },
   {
+   "cover": 404466957,
+   "title": "IRL",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Mjonszu"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 406598167,
    "title": "No weź",
    "artist": "club2020",
@@ -3277,6 +3518,20 @@
    "year": 2024
   },
   {
+   "cover": 636116931,
+   "title": "MADONNA",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 777714041,
    "title": "Internaziomal",
    "artist": "Żabson",
@@ -3312,6 +3567,16 @@
     "Malik Montana"
    ],
    "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1143529361,
+   "title": "BLUEPRINT",
+   "artist": "wane",
+   "artists": [
+    "wane"
+   ],
+   "type": "album",
    "year": 2026
   },
   {
@@ -3354,6 +3619,16 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 487071715,
+   "title": "Czary Mary",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2021
   },
   {
    "cover": 571435981,
@@ -3406,16 +3681,6 @@
    ],
    "type": "single",
    "year": 2025
-  },
-  {
-   "cover": 1143529361,
-   "title": "BLUEPRINT",
-   "artist": "wane",
-   "artists": [
-    "wane"
-   ],
-   "type": "album",
-   "year": 2026
   },
   {
    "cover": 161921652,
@@ -3687,6 +3952,21 @@
    "year": 2024
   },
   {
+   "cover": 557365502,
+   "title": "LECĘ BO CHCĘ",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "bambi",
+    "Kizo"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 577712471,
    "title": "ILE LAT?",
    "artist": "OKI",
@@ -3763,7 +4043,8 @@
     "OKI"
    ],
    "artists": [
-    "OKI"
+    "OKI",
+    "bambi"
    ],
    "type": "single",
    "year": 2025
@@ -3946,6 +4227,20 @@
    "year": 2018
   },
   {
+   "cover": 104011622,
+   "title": "Nowe Bloki",
+   "artist": "Mosad",
+   "mains": [
+    "Mosad",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 109944532,
    "title": "Ucieknij ze mną",
    "artist": "Żabson",
@@ -3990,6 +4285,16 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 583206042,
+   "title": "SANGUE BLU",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2024
   },
   {
    "cover": 591322912,
@@ -4046,6 +4351,21 @@
    "year": 2021
   },
   {
+   "cover": 651706451,
+   "title": "CZEMU NIE ŚPISZ?",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "FUJU",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 676868901,
    "title": "PRZEKAZ MYŚLI",
    "artist": "Żabson",
@@ -4071,6 +4391,16 @@
     "Sobel"
    ],
    "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 821574661,
+   "title": "APOROFOBIA II",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
    "year": 2025
   },
   {
@@ -4274,6 +4604,16 @@
    "year": 2023
   },
   {
+   "cover": 487071765,
+   "title": "Fenix",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
    "cover": 518060202,
    "title": "Spaceship",
    "artist": "Malik Montana",
@@ -4286,6 +4626,28 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 532430262,
+   "title": "Skippers",
+   "artist": "Young Leosia",
+   "mains": [
+    "Young Leosia",
+    "bambi",
+    "Janusz Walczuk"
+   ],
+   "feat": [
+    "Waima",
+    "francis",
+    "Deemz",
+    "Mjonszu",
+    "Phatrax"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 628983341,
@@ -4373,6 +4735,26 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 956140031,
+   "title": "KING SENTO PROLOG",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 1028034002,
+   "title": "WARTO KŁAMAĆ",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2026
@@ -4638,6 +5020,35 @@
    "year": 2023
   },
   {
+   "cover": 413498527,
+   "title": "EK",
+   "artist": "Milonair",
+   "mains": [
+    "Milonair",
+    "Malik Montana"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 454973135,
+   "title": "Chwile",
+   "artist": "Waima",
+   "mains": [
+    "Waima",
+    "bambi",
+    "Luks"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 609040962,
    "title": "Dusza",
    "artist": "Malik Montana",
@@ -4748,6 +5159,31 @@
    "year": 2026
   },
   {
+   "cover": 934522991,
+   "title": "LET IT B",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 977879731,
+   "title": "Mallorca",
+   "artist": "Hellfield",
+   "mains": [
+    "Hellfield",
+    "Sentino",
+    "Crackhouse"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1034447722,
    "title": "Piękny sen",
    "artist": "Malik Montana",
@@ -4816,25 +5252,25 @@
    "year": 2022
   },
   {
-   "cover": 413498527,
-   "title": "EK",
-   "artist": "Milonair",
-   "mains": [
-    "Milonair",
-    "Malik Montana"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
    "cover": 418744477,
    "title": "nie z tego świata",
    "artist": "Żabson",
    "artists": [
     "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 469596715,
+   "title": "LATAWCE",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Secretivesuicide"
+   ],
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2023
@@ -5019,6 +5455,20 @@
    "year": 2018
   },
   {
+   "cover": 856155752,
+   "title": "WIDZIAŁAM JUŻ WSZYSTKO",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 861223822,
    "title": "FAKTY",
    "artist": "Żabson",
@@ -5118,6 +5568,26 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 487074355,
+   "title": "Zabójstwo Liryczne Epilog",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
+   "cover": 487078665,
+   "title": "Zabójstwo Liryczne 0",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2020
   },
   {
    "cover": 507216681,
@@ -5377,6 +5847,25 @@
    "year": 2019
   },
   {
+   "cover": 526634862,
+   "title": "ICON",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "francis",
+    "Deemz"
+   ],
+   "feat": [
+    "Mjonszu",
+    "Phatrax"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 569640761,
    "title": "START",
    "artist": "Malik Montana",
@@ -5507,7 +5996,8 @@
     "francis"
    ],
    "artists": [
-    "Young Igi"
+    "Young Igi",
+    "bambi"
    ],
    "type": "single",
    "year": 2024
@@ -5722,6 +6212,16 @@
    "year": 2020
   },
   {
+   "cover": 202345872,
+   "title": "Era",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 251394832,
    "title": "Pies",
    "artist": "Young Igi",
@@ -5845,6 +6345,20 @@
    ],
    "artists": [
     "Żabson"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 502786991,
+   "title": "BIG BIG GIRL / KARATE KID",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2023
@@ -6051,6 +6565,21 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1136773901,
+   "title": "BlackBerry",
+   "artist": "Hellfield",
+   "mains": [
+    "Hellfield",
+    "Sentino",
+    "Crackhouse"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2026
@@ -6287,6 +6816,36 @@
    "year": 2024
   },
   {
+   "cover": 636426821,
+   "title": "Bad Bunny",
+   "artist": "SB Maffija",
+   "mains": [
+    "SB Maffija",
+    "Jacuś",
+    "bambi"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 636427461,
+   "title": "NIE MA CIĘ",
+   "artist": "Fukaj",
+   "mains": [
+    "Fukaj",
+    "Charlie Moncler",
+    "bambi"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 655392141,
    "title": "INTERNATIONAL",
    "artist": "Young Igi",
@@ -6298,6 +6857,21 @@
     "Young Igi"
    ],
    "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 679538591,
+   "title": "BUSINESS NOTHING PERSONAL",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "typo g"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
    "year": 2024
   },
   {
@@ -6428,6 +7002,16 @@
    "year": 2026
   },
   {
+   "cover": 1048097242,
+   "title": "GORSET",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1052609952,
    "title": "700 koni",
    "artist": "Malik Montana",
@@ -6440,6 +7024,16 @@
     "Malik Montana"
    ],
    "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1139317941,
+   "title": "B",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
    "year": 2026
   },
   {
@@ -6470,6 +7064,22 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1171327852,
+   "title": "Trzeci dzień",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Sokół",
+    "LIVKA",
+    "Mercury"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2026
@@ -6601,6 +7211,20 @@
    "year": 2023
   },
   {
+   "cover": 452500435,
+   "title": "Letniak",
+   "artist": "LATWOGANG",
+   "mains": [
+    "LATWOGANG",
+    "bambi"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 471915355,
    "title": "You Can’t Sit With Us",
    "artist": "Honorata Skarbek",
@@ -6673,6 +7297,20 @@
    "year": 2018
   },
   {
+   "cover": 487057775,
+   "title": "Powww!",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Schwesta Ewa",
+    "Crackhouse"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 569284541,
    "title": "100K",
    "artist": "Beteo",
@@ -6697,6 +7335,21 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 612559242,
+   "title": "zostań, proszę",
+   "artist": "Kuqe 2115",
+   "mains": [
+    "Kuqe 2115",
+    "francis",
+    "bambi"
+   ],
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2024
@@ -6880,6 +7533,34 @@
    "year": 2026
   },
   {
+   "cover": 923532851,
+   "title": "FRISBEE",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 926101481,
+   "title": "PENTHOUSE 2",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Koneser",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 938499451,
    "title": "NIE WSZYSTKO ZABOLI RAZ",
    "artist": "White 2115",
@@ -6891,6 +7572,22 @@
    ],
    "artists": [
     "White 2115"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 993544301,
+   "title": "BABY",
+   "artist": "Kubanczyk",
+   "mains": [
+    "Kubanczyk",
+    "Sentino",
+    "NBALVCKY",
+    "Kacpersuperswag"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2026
@@ -6988,22 +7685,6 @@
    "year": 2026
   },
   {
-   "cover": 1171327852,
-   "title": "Trzeci dzień",
-   "artist": "Pezet",
-   "mains": [
-    "Pezet",
-    "Sokół",
-    "LIVKA",
-    "Mercury"
-   ],
-   "artists": [
-    "Pezet"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
    "cover": 252045192,
    "title": "Nemo",
    "artist": "Young Igi",
@@ -7042,6 +7723,20 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 392807947,
+   "title": "Smooth",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Dop"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 397974777,
@@ -7128,6 +7823,16 @@
    "year": 2018
   },
   {
+   "cover": 487057735,
+   "title": "45",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 580244261,
    "title": "Najmłodszy Książę",
    "artist": "White 2115",
@@ -7165,6 +7870,16 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 635998911,
+   "title": "chrypki głos nie od fajek",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 636002571,
@@ -7249,6 +7964,21 @@
    "year": 2019
   },
   {
+   "cover": 658635771,
+   "title": "Def Jam World Tour: BERLIN",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "Young Igi",
+    "Duszyn"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
    "cover": 723549541,
    "title": "Hac A Dos",
    "artist": "Malik Montana",
@@ -7270,6 +8000,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 749877611,
+   "title": "PANTERE",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Koneser"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2025
@@ -7430,6 +8174,16 @@
    "year": 2021
   },
   {
+   "cover": 267122452,
+   "title": "Tetris",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 373969667,
    "title": "Drug",
    "artist": "OKI",
@@ -7569,6 +8323,21 @@
    ],
    "artists": [
     "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 596846952,
+   "title": "Basen",
+   "artist": "Dobry Dzieciak",
+   "mains": [
+    "Dobry Dzieciak",
+    "bambi",
+    "Janusz Walczuk"
+   ],
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2024
@@ -7762,6 +8531,21 @@
    "year": 2018
   },
   {
+   "cover": 651706431,
+   "title": "NEED U",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "FUJU",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 665250211,
    "title": "TRENINGOWY DRES",
    "artist": "Francuz Mordo",
@@ -7824,6 +8608,20 @@
    "year": 2025
   },
   {
+   "cover": 723926871,
+   "title": "RED BULL 64 BARS",
+   "artist": "bambi",
+   "mains": [
+    "bambi",
+    "francis"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 748853901,
    "title": "Motivation",
    "artist": "Russ Millions",
@@ -7836,6 +8634,20 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 755737071,
+   "title": "LOST",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Fagata",
+    "Beathoven"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
   },
   {
    "cover": 762743681,
@@ -7904,11 +8716,48 @@
    "year": 2025
   },
   {
+   "cover": 820328071,
+   "title": "DYLEMAT",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 837118092,
    "title": "Wszystkim Czym Chcesz",
    "artist": "wane",
    "artists": [
     "wane"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 853611992,
+   "title": "BANDO",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Beathoven"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 918464351,
+   "title": "Trójkąt",
+   "artist": "Fagata",
+   "mains": [
+    "Fagata",
+    "Natalisa",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2025
@@ -7963,6 +8812,20 @@
    "year": 2025
   },
   {
+   "cover": 992241301,
+   "title": "Szybkie Łódki",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Crackhouse"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1007246041,
    "title": "Gołębie",
    "artist": "Faustyna Maciejczuk",
@@ -7987,7 +8850,23 @@
     "Sentino"
    ],
    "artists": [
-    "Żabson"
+    "Żabson",
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1047586362,
+   "title": "ALEMANIA",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP",
+    "Schwesta Ewa"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2026
@@ -8019,6 +8898,21 @@
     "Pezet"
    ],
    "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1104745352,
+   "title": "TRICK OR THREAT",
+   "artist": "Fagata",
+   "mains": [
+    "Fagata",
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
    "year": 2026
   },
   {
@@ -8110,6 +9004,20 @@
    "artist": "Young Igi",
    "artists": [
     "Young Igi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 266917042,
+   "title": "One",
+   "artist": "Diox",
+   "mains": [
+    "Diox",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2021
@@ -8391,6 +9299,16 @@
    "year": 2024
   },
   {
+   "cover": 596738682,
+   "title": "Bandytka",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 635934921,
    "title": "Hardcore Pleasure",
    "artist": "Bedoes 2115",
@@ -8419,6 +9337,16 @@
    "year": 2016
   },
   {
+   "cover": 635997601,
+   "title": "Bletki",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 636001581,
    "title": "Nie ma boga",
    "artist": "White 2115",
@@ -8427,6 +9355,16 @@
    ],
    "type": "single",
    "year": 2017
+  },
+  {
+   "cover": 636003071,
+   "title": "Handpoke",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 636003171,
@@ -8650,6 +9588,66 @@
    "year": 2020
   },
   {
+   "cover": 672406371,
+   "title": "CO Z NAMI BĘDZIE?",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Viki Gabor",
+    "Trueman"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 675106681,
+   "title": "Wady",
+   "artist": "Alberto",
+   "mains": [
+    "Alberto",
+    "Sentino",
+    "NBALVCKY"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 680096011,
+   "title": "NÓŻ WE KRWI",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "typo g"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 680106211,
+   "title": "DAMELO",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "typo g"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 710565421,
    "title": "NAPALONE FANKI",
    "artist": "Eryk Moczko",
@@ -8701,6 +9699,15 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 786472631,
+   "title": "LEGEND",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
   },
   {
    "cover": 807922521,
@@ -8794,6 +9801,19 @@
    "year": 2025
   },
   {
+   "cover": 820328331,
+   "title": "CYTRYNY",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Beathoven"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 835379472,
    "title": "BOUNCE BACK",
    "artist": "Żabson",
@@ -8802,6 +9822,20 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 923530091,
+   "title": "WAWA022",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Diho",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
   },
   {
    "cover": 941789741,
@@ -8895,6 +9929,20 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1162437102,
+   "title": "WSZYSTKO GUCCI",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "PMBTZ"
+   ],
+   "artists": [
+    "White 2115"
    ],
    "type": "single",
    "year": 2026
@@ -9017,6 +10065,20 @@
    "year": 2019
   },
   {
+   "cover": 487957185,
+   "title": "Siempre",
+   "artist": "Bambo the Smuggler",
+   "mains": [
+    "Bambo the Smuggler",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 513284871,
    "title": "Beztroski czas",
    "artist": "Alberto",
@@ -9047,6 +10109,30 @@
    "year": 2023
   },
   {
+   "cover": 569703431,
+   "title": "Diss na Nitro",
+   "artist": "Olejnik",
+   "mains": [
+    "Olejnik",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 571644091,
+   "title": "Bez Gumy",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 574439621,
    "title": "CHESS CLUB",
    "artist": "Young Igi",
@@ -9057,6 +10143,21 @@
    ],
    "artists": [
     "Young Igi"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 591302382,
+   "title": "ON THE BLOCK",
+   "artist": "Beteo",
+   "mains": [
+    "Beteo",
+    "bambi",
+    "Lot808"
+   ],
+   "artists": [
+    "bambi"
    ],
    "type": "single",
    "year": 2024
@@ -9323,6 +10424,21 @@
    "year": 2023
   },
   {
+   "cover": 645208271,
+   "title": "BRABUS",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "typo g"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 648935291,
    "title": "Kevin",
    "artist": "Otsochodzi",
@@ -9402,6 +10518,21 @@
    "year": 2024
   },
   {
+   "cover": 679974771,
+   "title": "LAVASH FREESTYLE",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "Koneser"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 705649441,
    "title": "FUTURE TRUNKS",
    "artist": "Żabson",
@@ -9444,6 +10575,33 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 794261851,
+   "title": "PUŚĆ TO GŁOŚNIEJ",
+   "artist": "Wojtek Gola",
+   "mains": [
+    "Wojtek Gola",
+    "Sentino",
+    "Kacper Blonsky"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 798967921,
+   "title": "Traficante",
+   "artist": "DJ Remo",
+   "mains": [
+    "DJ Remo",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
   },
   {
    "cover": 807270751,
@@ -9554,6 +10712,47 @@
    "year": 2025
   },
   {
+   "cover": 815248411,
+   "title": "Mama Marbella",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Beathoven"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 820287551,
+   "title": "ALIEN",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Beathoven"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 859017362,
+   "title": "OULALALA",
+   "artist": "Francuz Mordo",
+   "mains": [
+    "Francuz Mordo",
+    "Sentino",
+    "pieruun"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 873867922,
    "title": "CZARNY KOT",
    "artist": "TUZZA Globale",
@@ -9617,6 +10816,23 @@
    "year": 2026
   },
   {
+   "cover": 935985811,
+   "title": "HERE WE GO",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Las Puszczykowo",
+    "Crackhouse"
+   ],
+   "feat": [
+    "DJ Remo"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 968704671,
    "title": "RIO / NA ŻYWO",
    "artist": "White 2115",
@@ -9662,6 +10878,20 @@
    ],
    "type": "single",
    "year": 2026
+  },
+  {
+   "cover": 1076012842,
+   "title": "100 Bands",
+   "artist": "Dina Ayada",
+   "mains": [
+    "Dina Ayada",
+    "bambi"
+   ],
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 1100471502,
@@ -9720,7 +10950,8 @@
     "Bedoes 2115"
    ],
    "artists": [
-    "Bedoes 2115"
+    "Bedoes 2115",
+    "bambi"
    ],
    "type": "single",
    "year": 2026
@@ -9771,20 +11002,6 @@
    "year": 2026
   },
   {
-   "cover": 1162437102,
-   "title": "WSZYSTKO GUCCI",
-   "artist": "White 2115",
-   "mains": [
-    "White 2115",
-    "PMBTZ"
-   ],
-   "artists": [
-    "White 2115"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
    "cover": 399969947,
    "title": "Pokaż (Remix)",
    "artist": "Siles",
@@ -9798,6 +11015,20 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 410932797,
+   "title": "INSTALOVE",
+   "artist": "Wojtek Gola",
+   "mains": [
+    "Wojtek Gola",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 418876347,
@@ -9859,6 +11090,16 @@
    "year": 2021
   },
   {
+   "cover": 487057705,
+   "title": "Hurra!!!",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
    "cover": 487057715,
    "title": "Nie bądź zdziwiony",
    "artist": "Young Igi",
@@ -9877,6 +11118,99 @@
    "year": 2019
   },
   {
+   "cover": 487091115,
+   "title": "Kolekcja setek masek",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487091125,
+   "title": "PSG",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
+   "cover": 487091145,
+   "title": "Chciała być ze mną",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487091165,
+   "title": "Helikopter nad blokiem",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487093755,
+   "title": "Algeciras",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487093765,
+   "title": "Różowy Pył",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487093835,
+   "title": "Kokaina",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487093885,
+   "title": "Rémy Martin",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 487965995,
+   "title": "Nic nie znajdziesz",
+   "artist": "Hany",
+   "mains": [
+    "Hany",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 487988245,
    "title": "Smak życia",
    "artist": "Peja",
@@ -9893,6 +11227,87 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 494341031,
+   "title": "LOW KEY",
+   "artist": "Zui",
+   "mains": [
+    "Zui",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 523610242,
+   "title": "Wesołych Świąt",
+   "artist": "Trueman",
+   "mains": [
+    "Trueman",
+    "Sentino",
+    "K4PEL"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 538043242,
+   "title": "MILLI€",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 558999892,
+   "title": "§ 201",
+   "artist": "Bandit777",
+   "mains": [
+    "Bandit777",
+    "Sentino"
+   ],
+   "feat": [
+    "Flekz"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 571651291,
+   "title": "BADMAN",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 582596012,
+   "title": "Kolejna Nocka",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Olejnik",
+    "ArEs"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 584790022,
@@ -10005,6 +11420,21 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 636099221,
+   "title": "SAUDI",
+   "artist": "Trueman",
+   "mains": [
+    "Trueman",
+    "Sentino",
+    "typo g"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
   },
   {
    "cover": 636426481,
@@ -10156,6 +11586,21 @@
    "year": 2017
   },
   {
+   "cover": 680107481,
+   "title": "TRUDNO TAK",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Trueman",
+    "Alberto"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 690569111,
    "title": "UMOWA",
    "artist": "Young Igi",
@@ -10217,6 +11662,19 @@
    "year": 2017
   },
   {
+   "cover": 807126051,
+   "title": "50K",
+   "artist": "CYF3RR",
+   "mains": [
+    "CYF3RR",
+    "Sentino"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single"
+  },
+  {
    "cover": 813248291,
    "title": "Zonda",
    "artist": "Pezet",
@@ -10226,6 +11684,22 @@
    ],
    "artists": [
     "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 837991122,
+   "title": "furby",
+   "artist": "zdunekk",
+   "mains": [
+    "zdunekk",
+    "Sentino",
+    "Kusha",
+    "Suwal"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2025
@@ -10260,6 +11734,44 @@
    "year": 2026
   },
   {
+   "cover": 1018755581,
+   "title": "Don Alvarez",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "Crackhouse"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1035139952,
+   "title": "KATHARSIS",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1067149521,
+   "title": "MI AMOR",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1075476732,
    "title": "Kawaii",
    "artist": "Żabson",
@@ -10285,6 +11797,26 @@
    "year": 2026
   },
   {
+   "cover": 1115896212,
+   "title": "ZŁOTE KRANY",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1121539442,
+   "title": "VIS A VIS",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 1125349302,
    "title": "blurry",
    "artist": "Żabson",
@@ -10304,6 +11836,20 @@
    "artist": "wane",
    "artists": [
     "wane"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1133735251,
+   "title": "CD",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
    ],
    "type": "single",
    "year": 2026
