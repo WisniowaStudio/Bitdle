@@ -1,5 +1,5 @@
 {
-  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). albums = bierzemy tylko te wydania (id Deezera), gdy na jednym profilu jest kilka osób o tej samej nazwie. banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie, oraz nazwy projektów wytwórni. years = prawdziwy rok płyty, gdy Deezer podaje datę wznowienia. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu oraz wersje koncertowe.",
+  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). albums = bierzemy tylko te wydania (id Deezera), gdy na jednym profilu jest kilka osób o tej samej nazwie. banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie, oraz nazwy projektów wytwórni. years = prawdziwy rok płyty, gdy Deezer podaje datę wznowienia. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu oraz wersje koncertowe, remiksy i niemieckie płyty Sentino (bitdle jest o polskim rapie).",
   "artists": [
     "Otsochodzi",
     "OKI",
@@ -16,7 +16,9 @@
       "ids": [1378361],
       "aliases": ["Wane"],
       "albums": [1143529361, 839371232, 793752771, 1128989121, 1030778982, 963890051, 897683522, 837118092, 811435571, 1006151481, 880020652, 880020682]
-    }
+    },
+    { "name": "Sentino", "ids": [177098] },
+    { "name": "bambi", "ids": [13099141] }
   ],
   "banned": [
     "Taco Hemingway"
@@ -30,7 +32,18 @@
     "Muzyka emocjonalna": 2009,
     "Dziś w moim mieście": 2010,
     "Muzyka współczesna": 2019,
-    "Szkoła 81": 2020
+    "Szkoła 81": 2020,
+    "Zabójstwo Liryczne 1": 2014,
+    "Zabójstwo Liryczne 2": 2015,
+    "Zabójstwo Liryczne 3": 2020,
+    "Zabójstwo Liryczne Epilog": 2021,
+    "Smile": 2021,
+    "King Sento 2": 2025,
+    "La Cultura Vol. 1": 2025,
+    "APOROFOBIA II": 2025
   },
-  "skipAlbums": [747419131, 922887831, 787928741, 85683692]
+  "skipAlbums": [
+    747419131, 922887831, 787928741, 85683692,
+    812765511, 541423232, 541420732, 543923262, 487062705, 812770531, 73746792, 112272262, 471482685, 812765561, 812765621, 812765641, 812770751, 812765571, 812770591, 812770691, 367909487, 962196471, 743858051, 327447037, 215506652, 487093815, 129035432, 335912307, 121290232, 487090905, 487090915
+  ]
 }
