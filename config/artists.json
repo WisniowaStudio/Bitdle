@@ -1,8 +1,8 @@
 {
-  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Wystarczy sama nazwa, ale gdy na Deezerze jest kilku o tej samej nazwie albo jeden ma kilka profili, podaj ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). albums = bierzemy tylko te wydania (id Deezera), gdy na jednym profilu jest kilka osób o tej samej nazwie. banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie, oraz nazwy projektów wytwórni. years = prawdziwy rok płyty, gdy Deezer podaje datę wznowienia. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu oraz wersje koncertowe, remiksy i niemieckie płyty Sentino (bitdle jest o polskim rapie).",
+  "_info": "Wykonawcy z listy bazowej: tylko oni mają karty w wyborze i trafiają do bazy (scripts/build-db.mjs, scripts/build-covers.mjs). Zawsze podawaj ids (id profilu na Deezerze): po samej nazwie wyszukiwarka potrafi podsunąć kogoś innego. Kilka profili tej samej osoby = kilka ids (pierwszy = zdjęcie) i aliases (inne nazwy tej samej osoby). albums = bierzemy tylko te wydania (id Deezera), gdy na jednym profilu jest kilka osób o tej samej nazwie. banned = główny wykonawca wykluczony (featy zostają). hide = nazwy składów, których nie wypisujemy, bo są już ich członkowie, oraz nazwy projektów wytwórni. years = prawdziwy rok płyty, gdy Deezer podaje datę wznowienia. noYear = single (id Deezera) wznowione hurtem z błędną datą: nie pokazujemy roku. skipAlbums = wydania (id Deezera) błędnie przypisane do profilu oraz wersje koncertowe, remiksy i niemieckie płyty Sentino (bitdle jest o polskim rapie).",
   "artists": [
-    "Otsochodzi",
-    "OKI",
+    { "name": "Otsochodzi", "ids": [7858492] },
+    { "name": "OKI", "ids": [12552] },
     { "name": "Mata", "ids": [353802652] },
     { "name": "Bedoes 2115", "ids": [187799287, 10733148], "aliases": ["Bedoes"] },
     { "name": "Malik Montana", "ids": [11270412] },
@@ -18,7 +18,9 @@
       "albums": [1143529361, 839371232, 793752771, 1128989121, 1030778982, 963890051, 897683522, 837118092, 811435571, 1006151481, 880020652, 880020682]
     },
     { "name": "Sentino", "ids": [177098] },
-    { "name": "bambi", "ids": [13099141] }
+    { "name": "bambi", "ids": [13099141] },
+    { "name": "2115", "ids": [168263687] },
+    { "name": "PRO8L3M", "ids": [10071714] }
   ],
   "banned": [
     "Taco Hemingway"
@@ -40,10 +42,16 @@
     "Smile": 2021,
     "King Sento 2": 2025,
     "La Cultura Vol. 1": 2025,
-    "APOROFOBIA II": 2025
+    "APOROFOBIA II": 2025,
+    "C30-C39 EP": 2013,
+    "Ground Zero Mixtape": 2018,
+    "WIDMO": 2019,
+    "Fight Club": 2021
   },
   "skipAlbums": [
     747419131, 922887831, 787928741, 85683692,
-    812765511, 541423232, 541420732, 543923262, 487062705, 812770531, 73746792, 112272262, 471482685, 812765561, 812765621, 812765641, 812770751, 812765571, 812770591, 812770691, 367909487, 962196471, 743858051, 327447037, 215506652, 487093815, 129035432, 335912307, 121290232, 487090905, 487090915, 487088925, 487068915, 128242562, 221699512, 352405607, 178075632, 487090955
-  ]
+    812765511, 541423232, 541420732, 543923262, 487062705, 812770531, 73746792, 112272262, 471482685, 812765561, 812765621, 812765641, 812770751, 812765571, 812770591, 812770691, 367909487, 962196471, 743858051, 327447037, 215506652, 487093815, 129035432, 335912307, 121290232, 487090905, 487090915, 487088925, 487068915, 128242562, 221699512, 352405607, 178075632, 487090955,
+    642456021, 420511387, 420513307, 420564847, 981538191
+  ],
+  "noYear": [420513207, 420513197, 420513177, 420513167, 420513157, 420513147, 420513117, 420511417, 420511407, 420511397, 420511317, 420509947, 420509937, 420511217, 420509917, 420513247, 420513267]
 }

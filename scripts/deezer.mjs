@@ -101,7 +101,9 @@ export function credits(x) {
 }
 /** Rok wydania: z configu, gdy na Deezerze jest data wznowienia. */
 const years = new Map(Object.entries(cfg.years || {}).map(([t, y]) => [norm(t), y]));
+const noYear = new Set(cfg.noYear || []);
 export function yearOf(al) {
+  if (noYear.has(al.id)) return undefined;
   const y = years.get(norm(al.title)) || Number((al.release_date || '').slice(0, 4));
   return y > 1900 ? y : undefined;
 }
@@ -115,5 +117,5 @@ export const albumTitle = (t) =>
   t
     .replace(/\s*[([][^)\]]*(deluxe|bonus|extended|expanded|reedycja|remaster)[^)\]]*[)\]]/gi, '')
     .replace(/\s*:\s*CD\s*\d+$/i, '')
-    .replace(/\s+deluxe$/i, '')
+    .replace(/\s+(deluxe|ltd)$/i, '')
     .trim();

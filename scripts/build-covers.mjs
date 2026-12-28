@@ -44,7 +44,7 @@ for (const id of ids) {
   const title = clean(al.title);
   const key = norm(main) + '|' + titleKey(title);
   const type = al.record_type === 'single' ? 'single' : 'album';
-  const c = { cover: al.id, title, artist: main, ...(mains.length > 1 ? { mains } : {}), ...(al.record_type === 'single' && feat.length ? { feat } : {}), artists, type, year: yearOf(al), fans: al.fans || 0 };
+  const c = { cover: al.id, title, artist: main, ...(mains.length > 1 ? { mains } : {}), ...(al.record_type === 'single' && feat.length ? { feat } : {}), artists, type, year: yearOf(al), fans: al.fans || 0, imgs: [al.md5_image].filter(Boolean) };
   // wspólny album wydany osobno na profilu każdego z autorów (amfisbena) to jedna okładka
   const twin = [...out].find(([k, o]) => k !== key && titleKey(o.title) === titleKey(title) && o.type === type && mains.length > 1 && o.mains && has(o.mains, main) && has(mains, o.artist));
   if (twin) {
@@ -53,12 +53,26 @@ for (const id of ids) {
   }
   const prev = out.get(key);
   // ten sam tytuł: album przed singlem, potem popularniejsze wydanie
-  if (!prev || (type === 'album' && prev.type === 'single') || (type === prev.type && c.fans > prev.fans)) out.set(key, c);
+  const win = !prev || (type === 'album' && prev.type === 'single') || (type === prev.type && c.fans > prev.fans) ? c : prev;
+  if (prev) win.imgs = [...new Set([...win.imgs, ...(win === c ? prev : c).imgs])]; // wersje tej samej płyty mają różne okładki
+  out.set(key, win);
 }
 
-const list = [...out.values()]
+// Ten sam obrazek na albumie i na singlu z niego: zostaje jedno wydanie (album, potem popularniejsze),
+// bo inaczej dobra odpowiedź byłaby uznana za złą.
+const seen = new Map();
+const uniq = [...out.values()]
+  .sort((a, b) => (a.type === 'single') - (b.type === 'single') || b.fans - a.fans)
+  .filter((c) => {
+    const o = seen.get(c.imgs[0]);
+    if (o) console.log(`Ta sama okładka: „${c.title}” → „${o.title}” (${o.artist})`);
+    else for (const m of c.imgs) seen.set(m, c);
+    return !o;
+  });
+
+const list = uniq
   .sort((a, b) => b.fans - a.fans || a.cover - b.cover)
-  .map(({ fans, ...c }) => c); // eslint-disable-line no-unused-vars
+  .map(({ fans, imgs, ...c }) => c); // eslint-disable-line no-unused-vars
 writeFileSync(
   new URL('../data/covers.json', import.meta.url),
   JSON.stringify({ _info: 'Generowane przez scripts/build-covers.mjs. Kolejność = popularność.', covers: list }, null, 1) + '\n',

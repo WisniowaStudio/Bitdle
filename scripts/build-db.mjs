@@ -11,7 +11,7 @@ import { albumTitle, all, banned, baseArtists, cleanTitle, credits, get, has, no
 const SHARE = { easy: 0.12, mid: 0.28 };
 
 /** Wersje, których nie chcemy w grze. */
-const SKIP = /\b(instrumental|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b|skit|[([]live\b/i;
+const SKIP = /\b(instrumentals?|instrumentalna|acapella|a cappella|sped up|slowed|speed up|karaoke)\b|skit|[([]live\b/i;
 
 const tracks = new Map(); // klucz: główny wykonawca|tytuł
 const artists = [];
