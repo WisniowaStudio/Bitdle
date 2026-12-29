@@ -11,7 +11,7 @@ import s from './Modal.module.css';
 export type GridCell = 'ok' | 'wrong' | 'half' | 'skip' | '';
 
 export type ResultView =
-  | { kind: 'daily'; info: RevealInfo; win: boolean; triesText: string; grid: GridCell[]; streak: number; best: number; next?: { label: string; level: string } }
+  | { kind: 'daily'; info: RevealInfo; win: boolean; triesText: string; lostText?: string; grid: GridCell[]; streak: number; best: number; next?: { label: string; level: string } }
   | { kind: 'endless-win'; info: RevealInfo; tries: number; max: number; streak: number; grid: GridCell[] }
   | { kind: 'endless-over'; info: RevealInfo; streak: number; best: number; grid: GridCell[] }
   | { kind: 'wers-round'; info: RevealInfo; win: boolean; tries: number; max: number; grid: GridCell[] }
@@ -27,6 +27,7 @@ interface Props {
 }
 
 function Grid({ cells }: { cells: GridCell[] }) {
+  if (!cells.length) return null;
   return (
     <div className={s.grid} aria-hidden="true">
       {cells.map((c, i) => (
@@ -47,6 +48,7 @@ function Head({ info }: { info: RevealInfo }) {
           {info.feat.length > 0 && ` ft. ${info.feat.join(', ')}`}
           {info.album && ` · ${info.album}`}
         </p>
+        {info.note && <p className={s.k}>{info.note}</p>}
         {info.link && (
           <a className={s.link} href={info.link} target="_blank" rel="noopener noreferrer">
             Posłuchaj na Deezerze
@@ -75,7 +77,7 @@ export default function ResultModal({ view, onClose, onCopy, onNext, onLevel }: 
       head = <Head info={view.info} />;
       body = (
         <>
-          <p className={s.k}>{view.win ? view.triesText : 'Tym razem nie'}</p>
+          <p className={s.k}>{view.win ? view.triesText : view.lostText || 'Tym razem nie'}</p>
           <Grid cells={view.grid} />
           <p className={s.k} style={{ marginTop: 10 }}>
             Passa {view.streak} {plural(view.streak, 'dzień', 'dni', 'dni')} · rekord {view.best}

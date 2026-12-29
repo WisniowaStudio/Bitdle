@@ -69,7 +69,15 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
 - Wybaczane: literówki (odległość Levenshteina: 0 dla ≤4 znaków, 1 dla 5–10, 2 dla >10) i brak polskich znaków.
 - Codziennie 3 wersy po kolei (łatwy → średni → trudny); wynik dnia „X/3 trafione”.
 
-### 3.4 Wspólne
+### 3.4 Który nie pasuje
+- Cztery tytuły: **trzy jednego wykonawcy, czwarty kogoś innego**. Wskazuje się ten czwarty. Wykonawców widać dopiero po odpowiedzi.
+- **Jedna próba, na czas:** łatwy 10 s, średni 7 s, trudny 5 s, Mix 7 s. Koniec czasu = pudło.
+- Tytuły są zakryte do kliknięcia **Start**. W Codziennej odświeżenie strony nie zatrzymuje zegara (`t0` w wyniku dnia).
+- Codzienna: osobna czwórka na każdy poziom (`data/dni-niepasuje.json`). Bez końca: po trafieniu od razu „Następna”, zegar rusza sam.
+- Czwarty numer nie ma nikogo wspólnego z pozostałymi trzema, nawet na feacie. Odpadają tytuły typu „Intro”, takie same tytuły u różnych raperów i tytuły z ksywą (`lib/odd.ts`).
+- Klawisze 1–4 wskazują numer.
+
+### 3.5 Wspólne
 - Na ostatniej próbie „Pomiń” zmienia się w **„Pokaż tytuł” / „Pokaż odpowiedź”** i wymaga potwierdzenia w okienku („To twoja ostatnia próba…” → „Wróć do gry” / „Pokaż tytuł”), żeby nie przegrać przez missclick.
 - Pudło: potrząśnięcie pola wpisywania.
 - Spacja na komputerze = odtwórz fragment (gdy kursor nie jest w polu).
@@ -168,7 +176,7 @@ bitdle · Audio 2026-12-21 · łatwy
 🟥⬛🟩⬜⬜⬜
 bitdle.pl
 ```
-Dokończ wers: „X/3” + trzy linie kratek. Bez końca: „seria N”.
+Dokończ wers: „X/3” + trzy linie kratek. Bez końca: „seria N”. Który nie pasuje: „🟩 1,8 s”.
 Legenda: 🟩 trafione, 🟥 pudło, 🟨 dobry wykonawca, ⬛ pominięte, ⬜ niewykorzystane.
 
 ---
@@ -187,7 +195,7 @@ Legenda: 🟩 trafione, 🟥 pudło, 🟨 dobry wykonawca, ⬛ pominięte, ⬜ n
 - Prototyp ma wyłącznie **zmyślone** utwory demo (dźwięk generowany w przeglądarce) i zmyślone wersy.
 
 ### Zapis w przeglądarce (localStorage, prefiks `bitdle:`)
-- `d:<data>:<tryb>:<poziom>`: wynik dnia (done, win, tries),
+- `d:<data>:<tryb>:<poziom>`: wynik dnia (done, win, tries, w „Który nie pasuje” także t0 = start zegara),
 - `d:<data>:wers`: trzy wersy dnia,
 - `stats:<tryb>`: zagrane, wygrane, seria dni, najlepsza seria,
 - `bestS:<tryb>:<poziom>`: rekord serii w Bez końca,

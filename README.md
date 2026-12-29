@@ -23,6 +23,7 @@ Za darmo, bez konta i bez instalowania, na telefonie i na komputerze.
 |---|---|---|
 | **Audio** | Słuchasz fragmentu od pierwszego bitu: 0,1 → 0,5 → 1 → 2 → 5 → 15 s. Przed 5. strzałem poznajesz wykonawcę, a przed 6. także album. | 6 |
 | **Okładka** | Zgadujesz album albo singiel po rozpikselowanej okładce, która wyostrza się z każdym pudłem. | 6 |
+| **Który nie pasuje** | Cztery tytuły na czas: trzy są jednego wykonawcy, a Ty wskazujesz czwarty. Masz 10 s na łatwym, 7 s na średnim i 5 s na trudnym. | 1 |
 | **Tekst** | Fragment tekstu odsłania się słowo po słowie. | *już wkrótce* |
 | **Dokończ wers** | Dopisujesz brakujące słowa. | *już wkrótce* |
 

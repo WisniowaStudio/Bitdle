@@ -1,5 +1,5 @@
 export type Mode = 'daily' | 'endless';
-export type Kind = 'audio' | 'okladka' | 'tekst' | 'wers';
+export type Kind = 'audio' | 'okladka' | 'niepasuje' | 'tekst' | 'wers';
 export type Level = 'easy' | 'mid' | 'hard';
 export type EndlessLevel = Level | 'mix';
 
@@ -86,6 +86,9 @@ export type TryResult = 'ok' | 'wrong' | 'half' | 'skip';
 export interface Try {
   r: TryResult;
   label?: string;
+  /** Nie pasuje: wskazane pole i czas odpowiedzi w sekundach. */
+  i?: number;
+  s?: number;
 }
 
 export interface DayInfo {

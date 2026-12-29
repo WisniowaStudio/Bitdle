@@ -13,7 +13,7 @@ export function DailyBar({
   marks,
   onPick,
 }: {
-  label: 'Utwór dnia' | 'Okładka dnia' | 'Wersy dnia';
+  label: 'Utwór dnia' | 'Okładka dnia' | 'Czwórka dnia' | 'Wersy dnia';
   dayNo: number;
   pretty: string;
   current: Level;

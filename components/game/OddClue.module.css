@@ -1,0 +1,190 @@
+.top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ask {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--mute);
+}
+
+.ask span {
+  display: block;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.clock {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.clock b {
+  min-width: 2.1em;
+  height: 0.85em;
+  text-align: right;
+  font: 900 60px/0.85 var(--font-disp);
+  font-variation-settings: 'opsz' 72;
+  font-variant-numeric: tabular-nums;
+}
+
+.clock small {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--mute);
+}
+
+/* pasek czasu w kolorze poziomu */
+.bar {
+  height: 8px;
+  margin: 12px 0 14px;
+  background: var(--line);
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--lv);
+  transform-origin: left;
+  transform: scaleX(var(--left, 1));
+}
+
+.wrap {
+  position: relative;
+}
+
+.list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.opt {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 60px;
+  padding: 6px 14px;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  text-align: left;
+  touch-action: manipulation;
+}
+
+button.opt:not(:disabled):hover {
+  background: var(--soft);
+}
+
+button.opt:not(:disabled):active {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+button.opt:disabled {
+  opacity: 1;
+}
+
+.no {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--mute);
+}
+
+.tx {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.tx b {
+  font-size: 25px;
+  line-height: 1;
+}
+
+.by {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.25;
+  animation: pop 0.3s ease-out;
+}
+
+.by small {
+  overflow: hidden;
+  font-size: inherit;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--mute);
+}
+
+.by em {
+  flex: none;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* po rundzie: trójka się odsuwa, obcy świeci kolorem poziomu */
+.same {
+  border-color: var(--line);
+}
+
+.odd {
+  border-color: var(--lv);
+  background: var(--lv);
+  color: var(--on-lv);
+}
+
+.odd .no,
+.odd .by small {
+  color: inherit;
+}
+
+.bad {
+  border-style: dashed;
+  animation: shake 0.35s;
+}
+
+.hidden {
+  border-color: var(--line);
+}
+
+.hidden i {
+  height: 18px;
+  background: var(--soft);
+}
+
+.go {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(220px, 70%);
+  height: 64px;
+  transform: translate(-50%, -50%);
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 19px;
+}
+
+.go:hover {
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}

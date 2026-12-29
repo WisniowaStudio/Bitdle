@@ -1,8 +1,9 @@
-// Kalendarz zagadek dnia: data/dni-audio.json i data/dni-okladka.json.
+// Kalendarz zagadek dnia: data/dni-audio.json, data/dni-okladka.json i data/dni-niepasuje.json.
 // Dni do dziś włącznie zostają nietknięte, od jutra układamy je od nowa z aktualnej bazy.
 // Dzięki temu nowi wykonawcy ani zmiany popularności nie podmieniają zagadki w trakcie dnia.
-// Użycie: node scripts/build-daily.mjs [audio|okladka]   (bez argumentu: oba)
+// Użycie: node scripts/build-daily.mjs [audio|okladka|niepasuje]…   (bez argumentu: wszystkie)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { makeFour, oddPool, seeded } from '../lib/odd.ts';
 import { hash } from '../lib/text.ts';
 
 const DAYS = 120; // na ile dni do przodu
@@ -26,7 +27,18 @@ const sources = {
   },
 };
 
-for (const kind of process.argv[2] ? [process.argv[2]] : Object.keys(sources)) {
+const what = process.argv.length > 2 ? process.argv.slice(2) : [...Object.keys(sources), 'niepasuje'];
+
+function save(file, days) {
+  writeFileSync(
+    new URL('../' + file, import.meta.url),
+    `{\n "_info": "Generowane przez scripts/build-daily.mjs. Zagadki na kolejne dni.",\n "dni": {\n${Object.entries(days)
+      .map(([d, v]) => `  "${d}": ${JSON.stringify(v)}`)
+      .join(',\n')}\n }\n}\n`,
+  );
+}
+
+for (const kind of what.filter((k) => sources[k])) {
   const file = `data/dni-${kind}.json`;
   const old = existsSync(new URL('../' + file, import.meta.url)) ? read(file).dni : {};
   const items = sources[kind]();
@@ -48,11 +60,37 @@ for (const kind of process.argv[2] ? [process.argv[2]] : Object.keys(sources)) {
       used.add(title.toLowerCase());
     }
   }
-  writeFileSync(
-    new URL('../' + file, import.meta.url),
-    `{\n "_info": "Generowane przez scripts/build-daily.mjs. Zagadki na kolejne dni.",\n "dni": {\n${Object.entries(days)
-      .map(([d, v]) => `  "${d}": ${JSON.stringify(v)}`)
-      .join(',\n')}\n }\n}\n`,
-  );
+  save(file, days);
   console.log(`${kind}: ${Object.keys(days).length} dni, dziś (${today}): ${LEVELS.map((l) => days[today][l].artist + ' – ' + days[today][l].title).join(' | ')}`);
+}
+
+// Nie pasuje: cztery tytuły na poziom. Zapisujemy je w całości, więc odświeżenie bazy nie ruszy zagadki.
+if (what.includes('niepasuje')) {
+  const TITLES = 14; // przez tyle dni nie wraca żaden tytuł
+  const MAINS = 4; // przez tyle dni na tym samym poziomie trójkę ma kto inny
+  const file = 'data/dni-niepasuje.json';
+  const old = existsSync(new URL('../' + file, import.meta.url)) ? read(file).dni : {};
+  const { tracks, top, artists } = read('data/tracks.json');
+  const good = oddPool(tracks, artists);
+  const range = { easy: [0, top.easy], mid: [top.easy, top.mid], hard: [top.mid, Infinity] };
+  const days = {};
+  for (const d of Object.keys(old).sort()) if (d <= today && d >= shift(today, -PAST)) days[d] = old[d];
+  for (let i = 0; i < DAYS; i++) {
+    const d = shift(today, i);
+    if (days[d]) continue;
+    const used = new Set();
+    for (let k = 1; k <= TITLES; k++) for (const x of Object.values(days[shift(d, -k)] || {})) for (const t of x.four) used.add(t.title);
+    days[d] = {};
+    for (const l of LEVELS) {
+      const mains = new Set(Object.values(days[d]).map((x) => x.main));
+      for (let k = 1; k <= MAINS; k++) mains.add(days[shift(d, -k)]?.[l]?.main);
+      const pool = good.filter((t) => t.pos >= range[l][0] && t.pos < range[l][1]);
+      const q = makeFour({ pool, avoid: (t) => used.has(t.title), avoidMain: (a) => mains.has(a), rnd: seeded(d + 'niepasuje' + l) });
+      if (!q) throw new Error(`Nie pasuje: brak czwórki na ${d} (${l})`);
+      days[d][l] = { ...q, four: q.four.map(({ id, artist, title }) => ({ id, artist, title })) };
+      for (const t of q.four) used.add(t.title);
+    }
+  }
+  save(file, days);
+  console.log(`niepasuje: ${Object.keys(days).length} dni, dziś (${today}): ${LEVELS.map((l) => `${days[today][l].main} × ${days[today][l].four[days[today][l].odd].artist}`).join(' | ')}`);
 }

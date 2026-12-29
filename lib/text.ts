@@ -64,6 +64,9 @@ export const hash = (s: string): number => {
 /** Napis za trafienie: inny dla każdej próby, od najlepszego do ledwo udanego. */
 const PRAISE = ['Legenda', 'Sztos', 'Klasa', 'Nieźle', 'Ledwo', 'Na styk'] as const;
 
+/** Napis za szybkość: szósta część czasu na każdy napis. */
+export const praiseTime = (sec: number, limit: number): string => PRAISE[Math.min(5, Math.floor((sec / limit) * 6))];
+
 /** Pierwsza próba = pierwszy napis, ostatnia = ostatni; przy innej liczbie prób niż 6 środek się rozkłada. */
 export function praise(n: number, max: number): string {
   if (n <= 1) return PRAISE[0];

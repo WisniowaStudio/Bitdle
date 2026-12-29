@@ -25,6 +25,8 @@ export interface DailyResult {
   done: boolean;
   win: boolean;
   tries: import('./types').Try[];
+  /** Nie pasuje: kiedy ruszył zegar. Odświeżenie strony go nie zatrzymuje. */
+  t0?: number;
 }
 
 export interface WersDayRow {

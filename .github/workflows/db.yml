@@ -37,7 +37,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Baza utworów z Deezera"
           git pull --rebase origin $GITHUB_REF_NAME
           # kalendarz: dziś bez zmian, od jutra zagadki z nowej bazy
-          if [ "$GITHUB_REF_NAME" = main ]; then node scripts/build-daily.mjs audio; git add data/dni-audio.json; git diff --cached --quiet || git commit -m "Kalendarz zagadek"; fi
+          if [ "$GITHUB_REF_NAME" = main ]; then node scripts/build-daily.mjs audio niepasuje; git add data/dni-audio.json data/dni-niepasuje.json; git diff --cached --quiet || git commit -m "Kalendarz zagadek"; fi
           if [ -z "$(git log origin/$GITHUB_REF_NAME..HEAD --oneline)" ]; then echo "Bez zmian"; exit 0; fi
           git push || (git pull --rebase origin $GITHUB_REF_NAME && git push)
           if [ "$GITHUB_REF_NAME" = main ]; then gh workflow run pages.yml --ref main; fi

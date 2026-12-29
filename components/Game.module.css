@@ -89,3 +89,27 @@
   line-height: 1.08;
   color: var(--mute);
 }
+
+/* Nie pasuje, Bez końca: od razu do następnej czwórki */
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 56px;
+  margin-top: -4px;
+  padding: 0 18px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 17px;
+  animation: pop 0.25s ease-out;
+}
+
+.next span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.slot {
+  height: 52px;
+}

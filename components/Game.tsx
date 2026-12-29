@@ -7,9 +7,10 @@ import { deezerTrack, type DeezerTrack } from '@/lib/deezer';
 import { albumImage, allowedBy, artistImage, filterSig, groups } from '@/lib/filter';
 import { LYRICS_ON, lyricRound, seededOrder } from '@/lib/lyrics';
 import { coverAllowed, coverPool, COVERS, coverUrl, dailyCover, GRIDS } from '@/lib/covers';
+import { dailyOdd, ODD_LIMIT, randomOdd, type OddItem } from '@/lib/niepasuje';
 import { poolFor, type DailyPicks } from '@/lib/pick';
 import { getPassa, hitPassa, liveStreak, store, EMPTY_STATS, type DailyResult, type Stats, type WersDayRow } from '@/lib/storage';
-import { closeEnough, hash, norm, num, plural, praise } from '@/lib/text';
+import { closeEnough, hash, norm, num, plural, praise, praiseTime } from '@/lib/text';
 import { busy } from '@/lib/update';
 import type { CoverItem, DayInfo, EndlessLevel, Kind, Level, Mode, TekstEntry, Track, Try, WersEntry } from '@/lib/types';
 import TopBar from './TopBar';
@@ -19,6 +20,7 @@ import { DailyBar, EndlessBar, type LevelMark } from './Levels';
 import PickButton from './PickButton';
 import AudioClue from './game/AudioClue';
 import CoverClue from './game/CoverClue';
+import OddClue from './game/OddClue';
 import TekstClue from './game/TekstClue';
 import WersClue from './game/WersClue';
 import GuessBar, { type Candidate } from './game/GuessBar';
@@ -32,7 +34,7 @@ import ResultModal, { type GridCell, type ResultView } from './modals/ResultModa
 import PickerModal from './modals/PickerModal';
 import s from './Game.module.css';
 
-type Item = (Track | CoverItem | TekstEntry | WersEntry) & { title: string; artist: string; copyright?: string; pixel?: string };
+type Item = (Track | CoverItem | OddItem | TekstEntry | WersEntry) & { title: string; artist: string; copyright?: string; pixel?: string };
 type ModalName = null | 'rules' | 'stats' | 'confirm' | 'result' | 'pick';
 
 interface Round {
@@ -40,6 +42,8 @@ interface Round {
   tries: Try[];
   done: boolean;
   win: boolean;
+  /** Nie pasuje: kiedy ruszył zegar. */
+  t0?: number;
 }
 
 const EMPTY_ROUND: Round = { item: null, tries: [], done: false, win: false };
@@ -80,7 +84,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const allowed = useMemo(() => allowedBy(filt), [sig]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const sourceFor = useCallback(
-    (k: Kind): Item[] => k === 'okladka' ? COVERS.filter(coverAllowed(filt)) : ((k === 'audio' || LYRICS_ON ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
+    (k: Kind): Item[] => k === 'okladka' ? COVERS.filter(coverAllowed(filt)) : ((k === 'audio' || k === 'niepasuje' || LYRICS_ON ? LIB.tracks : k === 'tekst' ? TEKST : WERSY) as Item[]).filter(allowed),
     [allowed], // eslint-disable-line react-hooks/exhaustive-deps
   );
 
@@ -89,11 +93,12 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const bestKey = `bestS:${kind}:${lvl}${sig ? ':' + hash(sig) : ''}`;
 
   const { tries, done, win } = round;
+  const limit = ODD_LIMIT[mode === 'daily' ? dlvl : lvl];
   // tuż po zmianie zakładki w stanie jest jeszcze utwór z poprzedniej – nie rysujemy go w nowej
-  const fits = round.item && (kind === 'okladka' ? 'cover' in round.item && 'artists' in round.item : kind === 'wers' ? 'answer' in round.item : kind === 'tekst' ? 'text' in round.item : 'id' in round.item);
+  const fits = round.item && (kind === 'okladka' ? 'cover' in round.item && 'artists' in round.item : kind === 'niepasuje' ? 'four' in round.item : kind === 'wers' ? 'answer' in round.item : kind === 'tekst' ? 'text' in round.item : 'id' in round.item);
   const item = fits ? round.item : null;
   const words = kind === 'tekst' && item && 'text' in item ? item.text.split(/\s+/) : [];
-  const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : kind === 'okladka' ? GRIDS.length : STEPS.length;
+  const max = kind === 'wers' ? WERS_TRIES : kind === 'tekst' ? Math.min(words.length, TEKST_LIMIT) : kind === 'okladka' ? GRIDS.length : kind === 'niepasuje' ? 1 : STEPS.length;
   const step = done ? STEPS.length - 1 : Math.min(tries.length, STEPS.length - 1);
   const stage = Math.min(res.length, 2);
   const curLevel: EndlessLevel = mode === 'daily' ? (kind === 'wers' ? LEVELS[stage] : dlvl) : lvl;
@@ -105,6 +110,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     (k: Kind, l: Level, wersIdx = 0): Item | null => {
       if (k === 'audio') return LIB.tracks.find((t) => t.id === picks.audio[l]) || null;
       if (k === 'okladka') return dailyCover(today, l);
+      if (k === 'niepasuje') return dailyOdd(today, l);
       if (k === 'tekst') {
         const i = picks.tekst[l];
         return i === null ? null : TEKST[i] || null;
@@ -140,6 +146,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   );
 
   const randomItem = useCallback((): Item | null => {
+    if (kind === 'niepasuje') return randomOdd(filt, lvl, used.current);
     const p: Item[] = kind === 'okladka' ? coverPool(sourceFor(kind) as CoverItem[], lvl) : poolFor(sourceFor(kind), lvl, MIN_POOL);
     if (!p.length) return null;
     let free = p.filter((x) => !used.current.has(x.title));
@@ -152,7 +159,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     return it;
   }, [kind, lvl, sourceFor]);
 
-  const newRound = useCallback(() => {
+  /** go = zegar w „Nie pasuje” rusza od razu (kolejna runda tej samej serii). */
+  const newRound = useCallback((go = false) => {
     clearTimeout(resultTimer.current);
     setFinale(null);
     setModal(null);
@@ -165,7 +173,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       loadLyrics(kind, seededOrder(free.length ? free : p, seed), seed, EMPTY_ROUND);
       return;
     }
-    setRound({ ...EMPTY_ROUND, item: randomItem() });
+    setRound({ ...EMPTY_ROUND, item: randomItem(), t0: go ? Date.now() : undefined });
   }, [randomItem, kind, lvl, sourceFor, loadLyrics]);
 
   const start = useCallback(() => {
@@ -206,7 +214,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     const sv = store.get<DailyResult | null>(dkey(kind, dlvl), null);
     if (LYRICS_ON && kind === 'tekst')
       return dailyLyrics('tekst', dlvl, { tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win });
-    setRound({ item: dailyItem(kind, dlvl), tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win });
+    setRound({ item: dailyItem(kind, dlvl), tries: sv?.tries || [], done: !!sv?.done, win: !!sv?.win, t0: sv?.t0 });
   }, [mode, kind, dlvl, wkey, dailyItem, dailyLyrics, newRound]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // nowa gra po zmianie trybu, rodzaju, poziomu albo wyboru wykonawców
@@ -255,11 +263,11 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   // w Bez końca seria i próby żyją tylko w pamięci: bez odświeżania strony w trakcie
   useEffect(() => {
-    busy.now = mode === 'endless' && !over && (streak > 0 || (tries.length > 0 && !done));
+    busy.now = (mode === 'endless' && !over && (streak > 0 || (tries.length > 0 && !done))) || (!!round.t0 && !done);
     return () => {
       busy.now = false;
     };
-  }, [mode, over, streak, tries.length, done]);
+  }, [mode, over, streak, tries.length, done, round.t0]);
 
   // spacja = odtwórz (poza polem tekstowym)
   const playRef = useRef(onPlay);
@@ -301,11 +309,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   /** Napisy do animacji końca rundy. */
   const finaleFor = (won: boolean, t: Try[], ns: number, record: boolean): FinaleInfo => {
     const endless = mode === 'endless';
+    if (!won && !endless && kind === 'niepasuje' && t[0].r === 'skip') return { win: false, lines: ['Koniec', 'czasu'] };
     if (!won)
       return endless
         ? { win: false, lines: ['Koniec', 'serii'], sub: `seria ${ns}` }
         : { win: false, lines: ['Tym', 'razem', 'nie'] };
     const n = t.length;
+    if (kind === 'niepasuje') {
+      const sec = t[0].s ?? limit;
+      return { win: true, lines: [praiseTime(sec, limit)], sub: `w ${num(sec)} s`, scraps: Math.round(38 - 24 * (sec / limit)) };
+    }
     const lines = [praise(n, max)];
     return {
       win: true,
@@ -343,13 +356,15 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       });
       updateStats(kind, won, true, lost);
     }
+    // Nie pasuje w serii: liczy się tempo, więc bez plakatu i okna, od razu można iść dalej
+    if (kind === 'niepasuje' && mode === 'endless' && won) return;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
       resultTimer.current = setTimeout(() => setModal('result'), 350);
       return;
     }
     // Okładka i Dokończ wers najpierw pokazują odpowiedź na miejscu, dopiero potem plakat
     const f = finaleFor(won, t, nextStreak, won && prevBest > 0 && nextStreak > prevBest);
-    resultTimer.current = setTimeout(() => setFinale(f), kind === 'okladka' ? 850 : kind === 'wers' ? 650 : 120);
+    resultTimer.current = setTimeout(() => setFinale(f), kind === 'okladka' ? 850 : kind === 'niepasuje' ? 1000 : kind === 'wers' ? 650 : 120);
   };
 
   const add = (t: Try) => {
@@ -422,6 +437,20 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     else add({ r: 'skip' });
   };
 
+  /* ---------- Nie pasuje ---------- */
+  const odd = kind === 'niepasuje' ? (item as OddItem | null) : null;
+  const took = tries[0]?.s;
+  const startClock = () => {
+    const t0 = Date.now();
+    setRound((r) => ({ ...r, t0 }));
+    if (mode === 'daily') store.set(dkey(kind, dlvl), { done: false, win: false, tries: [], t0 } satisfies DailyResult);
+  };
+  const pickOdd = (i: number, sec: number) => {
+    if (done || !odd) return;
+    end(i === odd.odd, [{ r: i === odd.odd ? 'ok' : 'wrong', label: odd.four[i].title, i, s: sec }]);
+  };
+  const oddText = !odd || !done ? '' : win ? `${praiseTime(took ?? limit, limit)} · ${num(took ?? limit)} s` : tries[0]?.r === 'skip' ? 'Koniec czasu' : 'Tym razem nie';
+
   /* ---------- wynik ---------- */
   const info: RevealInfo | null = cov
     ? {
@@ -441,6 +470,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
         // utwór z albumu ma okładkę albumu, nawet jeśli wcześniej wyszedł jako singiel
         cover: albumImage(trackFor(item)?.album || '') || dzData?.cover,
         link: dzData?.link || ('link' in item ? item.link : undefined) || trackFor(item)?.link,
+        note: odd ? `Pozostałe trzy: ${odd.main}` : undefined,
       }
     : null;
 
@@ -449,7 +479,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
   const view: ResultView | null = (() => {
     if (!info || !done) return null;
-    const g = gridOf(tries);
+    const g = odd ? [] : gridOf(tries);
     if (mode === 'endless')
       return over
         ? { kind: 'endless-over', info, streak, best: store.get<number>(bestKey, 0), grid: g }
@@ -462,7 +492,8 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       kind: 'daily',
       info,
       win,
-      triesText: `${praise(tries.length, max)}! Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
+      lostText: oddText || undefined,
+      triesText: odd ? `${praiseTime(took ?? limit, limit)}! Trafione w ${num(took ?? limit)} s` : `${praise(tries.length, max)}! Trafione w ${tries.length}. próbie${kind === 'audio' ? ` · ${num(STEPS[tries.length - 1])} s` : ''}`,
       grid: g,
       streak: passa.live,
       best: passa.max,
@@ -473,7 +504,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
   const onNext = () => {
     if (mode === 'endless') {
       if (over) start();
-      else newRound();
+      else newRound(kind === 'niepasuje');
       return;
     }
     if (kind === 'wers' && res.length < 3) {
@@ -492,6 +523,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
     if (mode === 'endless') t = `bitdle · ${k} bez końca (${LEVEL_LOWER[lvl]})\nseria ${streak}`;
     else if (kind === 'wers')
       t = `bitdle · ${k} ${today}\n${res.reduce((a, r) => a + r.pts, 0)}/3\n${res.map((r) => (r.g as GridCell[]).map((x) => EMO[x]).join('')).join('\n')}`;
+    else if (odd) t = `bitdle · ${k}? #${day.no} · ${LEVEL_LOWER[dlvl]}\n${tries[0]?.r === 'skip' ? '⬛ koniec czasu' : `${win ? '🟩' : '🟥'} ${num(took ?? limit)} s`}`;
     else t = `bitdle · ${k} #${day.no} · ${LEVEL_LOWER[dlvl]}\n${gridOf(tries).map((x) => EMO[x]).join('')}`;
     try {
       await navigator.clipboard.writeText(t + '\n' + location.href.split(/[?#]/)[0]);
@@ -620,7 +652,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
       <main className={s.main}>
         {mode === 'daily' && !soon && (
           <DailyBar
-            label={kind === 'wers' ? 'Wersy dnia' : kind === 'okladka' ? 'Okładka dnia' : 'Utwór dnia'}
+            label={kind === 'wers' ? 'Wersy dnia' : kind === 'okladka' ? 'Okładka dnia' : kind === 'niepasuje' ? 'Czwórka dnia' : 'Utwór dnia'}
             dayNo={day.no}
             pretty={day.pretty}
             current={kind === 'wers' ? LEVELS[stage] : dlvl}
@@ -656,6 +688,20 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
                   onError={() => setMsg('Nie udało się wczytać okładki. Sprawdź internet i odśwież stronę.')}
                 />
               )}
+              {odd && (
+                <OddClue
+                  key={odd.four.map((t) => t.title).join('|')}
+                  q={odd}
+                  limit={limit}
+                  t0={round.t0}
+                  done={done}
+                  picked={tries[0]?.i ?? null}
+                  took={took}
+                  onStart={startClock}
+                  onPick={pickOdd}
+                  onTimeout={() => end(false, [{ r: 'skip', s: limit }])}
+                />
+              )}
               {kind === 'tekst' && <TekstClue words={words} max={max} tries={tries.length} done={done} />}
               {kind === 'wers' && (
                 <WersClue line={(item as WersEntry).line} answer={(item as WersEntry).answer} tries={tries.length} done={done} win={win} />
@@ -664,8 +710,16 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
             <Hints rows={hints} />
 
-            {done && info ? (
-              <RevealCard info={info} win={win} tries={tries.length} max={max} onResult={() => setModal('result')} next={revealNext} />
+            {odd && !done ? (
+              // miejsce na „Następna”, żeby strona nie skakała
+              mode === 'endless' && <div className={s.slot} />
+            ) : odd && mode === 'endless' && win ? (
+              <button type="button" className={s.next} onClick={onNext} autoFocus>
+                <span>{oddText}</span>
+                Następna
+              </button>
+            ) : done && info ? (
+              <RevealCard status={oddText || undefined} info={info} win={win} tries={tries.length} max={max} onResult={() => setModal('result')} next={revealNext} />
             ) : (
               <GuessBar
                 key={`${mode}:${kind}:${item.title}`}
@@ -682,7 +736,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
               {msg}
             </p>
 
-            <History tries={tries} max={max} done={done} audio={kind === 'audio'} />
+            {!odd && <History tries={tries} max={max} done={done} audio={kind === 'audio'} />}
           </>
         )}
 
@@ -722,7 +776,7 @@ export default function Game({ day, picks }: { day: DayInfo; picks: DailyPicks }
 
       {modal === 'rules' && <RulesModal onClose={() => setModal(null)} />}
       {modal === 'stats' && (
-        <StatsModal stats={{ audio: statsFor('audio'), okladka: statsFor('okladka'), tekst: statsFor('tekst'), wers: statsFor('wers') }} onClose={() => setModal(null)} />
+        <StatsModal stats={{ audio: statsFor('audio'), okladka: statsFor('okladka'), niepasuje: statsFor('niepasuje'), tekst: statsFor('tekst'), wers: statsFor('wers') }} onClose={() => setModal(null)} />
       )}
       {modal === 'confirm' && (
         <ConfirmModal
