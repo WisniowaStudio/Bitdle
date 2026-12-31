@@ -24,8 +24,6 @@ Za darmo, bez konta i bez instalowania, na telefonie i na komputerze.
 | **Audio** | Słuchasz fragmentu od pierwszego bitu: 0,1 → 0,5 → 1 → 2 → 5 → 15 s. Przed 5. strzałem poznajesz wykonawcę, a przed 6. także album. | 6 |
 | **Okładka** | Zgadujesz album albo singiel po rozpikselowanej okładce, która wyostrza się z każdym pudłem. | 6 |
 | **Który nie pasuje** | Cztery tytuły na czas: trzy są jednego wykonawcy, a Ty wskazujesz czwarty. Masz 10 s na łatwym, 7 s na średnim i 5 s na trudnym. | 1 |
-| **Tekst** | Fragment tekstu odsłania się słowo po słowie. | *już wkrótce* |
-| **Dokończ wers** | Dopisujesz brakujące słowa. | *już wkrótce* |
 
 **Codzienna:** trzy zagadki dziennie (łatwa, średnia i trudna), takie same dla wszystkich. Nowe są o północy. Traf cokolwiek każdego dnia, a Twoja passa będzie rosła.
 
@@ -90,15 +88,6 @@ data/         utwory, okładki i kalendarz zagadek (generowane)
 scripts/      pobieranie danych z Deezera
 spec.md       pełny opis gry i zasad
 ```
-
-<details>
-<summary>Tryby z tekstami</summary>
-
-Tekst i Dokończ wers włączą się, gdy w `data/teksty.json` pojawią się wpisy. Plik można złożyć w [formularzu](https://wisniowastudio.github.io/Bitdle/dodaj/) z krótkich fragmentów wpisanych ręcznie.
-
-Drugi sposób to klucz API [Musixmatch](https://developer.musixmatch.com) zapisany jako sekret repozytorium `MUSIXMATCH_KEY`. Strona jest statyczna, więc taki klucz da się podejrzeć w jej kodzie.
-
-</details>
 
 ## Prawa
 

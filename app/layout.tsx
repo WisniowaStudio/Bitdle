@@ -18,7 +18,7 @@ const instrument = Instrument_Sans({
 export const metadata: Metadata = {
   title: 'bitdle',
   description:
-    'Zgadnij polski rap po pierwszych sekundach, po tekście albo dokończ wers. Codziennie nowy utwór, trzy poziomy i tryb bez końca.',
+    'Zgadnij polski rap po pierwszych sekundach, po okładce albo wskaż numer, który nie pasuje. Codziennie nowy utwór, trzy poziomy i tryb bez końca.',
 };
 
 export const viewport: Viewport = {

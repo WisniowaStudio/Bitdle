@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { KIND_LABEL } from '@/lib/constants';
+import { KIND_LABEL, KINDS } from '@/lib/constants';
 import type { Kind, Mode } from '@/lib/types';
 import s from './Tabs.module.css';
 
@@ -34,7 +34,7 @@ export function KindTabs({ kind, onChange }: { kind: Kind; onChange: (k: Kind) =
   }, [kind]);
   return (
     <div ref={box} className={s.kinds} role="group" aria-label="Rodzaj rozgrywki">
-      {(Object.keys(KIND_LABEL) as Kind[]).map((k) => (
+      {KINDS.map((k) => (
         <button key={k} type="button" aria-pressed={kind === k} onClick={() => onChange(k)}>
           {KIND_LABEL[k]}
         </button>

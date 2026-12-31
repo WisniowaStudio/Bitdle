@@ -40,6 +40,9 @@ export const KIND_LABEL: Record<Kind, string> = {
   wers: 'Dokończ wers',
 };
 
+/** Tryby widoczne w grze. Tekst i Dokończ wers są wyłączone: żeby wróciły, wystarczy dopisać je tutaj. */
+export const KINDS: Kind[] = ['audio', 'okladka', 'niepasuje'];
+
 /** Dzień #1 = 21.12.2026 (Europe/Warsaw). */
 export const DAY0 = '2026-12-21';
 export const TIME_ZONE = 'Europe/Warsaw';

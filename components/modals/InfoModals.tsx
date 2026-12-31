@@ -1,4 +1,4 @@
-import { KIND_LABEL, TEKST_LIMIT } from '@/lib/constants';
+import { KIND_LABEL, KINDS } from '@/lib/constants';
 import type { Kind } from '@/lib/types';
 import Modal from './Modal';
 import s from './Modal.module.css';
@@ -25,14 +25,6 @@ export function RulesModal({ onClose }: { onClose: () => void }) {
           Widzisz cztery tytuły. Trzy to numery jednego wykonawcy, czwarty nagrał kto inny. Wskaż go, zanim skończy się czas:
           <b> 10 s</b> na łatwym, <b>7 s</b> na średnim i <b>5 s</b> na trudnym (w Mixie 7 s). Masz jedną próbę, a zegar rusza
           po kliknięciu Start.
-        </p>
-        <h3>Tekst</h3>
-        <p>Fragment tekstu odsłania się słowo po słowie, maksymalnie {TEKST_LIMIT} słów. Zgadnij tytuł jak najszybciej.</p>
-        <h3>Dokończ wers</h3>
-        <p>
-          Wpisz brakujące słowa. Codziennie trzy wersy: łatwy, średni, trudny. Masz 4 próby. Każda pomyłka albo pominięcie
-          odsłania podpowiedź w luce: najpierw liczbę słów, potem liczbę liter, potem pierwsze litery. Literówki i brak
-          polskich znaków są wybaczane.
         </p>
         <h3>Passa</h3>
         <p>
@@ -67,7 +59,7 @@ export function StatsModal({ stats, onClose }: { stats: Record<Kind, KindStats>;
   return (
     <Modal onClose={onClose} label="Statystyki">
       <h2>Statystyki</h2>
-      {(Object.keys(KIND_LABEL) as Kind[]).map((k) => (
+      {KINDS.map((k) => (
         <section key={k}>
           <h3>{KIND_LABEL[k]}</h3>
           <div className={s.stat}>

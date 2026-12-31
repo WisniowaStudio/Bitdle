@@ -52,13 +52,13 @@ Dwa tryby (przełącznik u góry) × trzy rodzaje rozgrywki (zakładki).
 - Odpowiedź wybierana z listy podpowiedzi (szukanie **tylko po tytule**; wykonawca jest widoczny pod tytułem, ale nie da się po nim szukać). Klawiatura: ↑ ↓ Enter, Esc zamyka listę.
 - Docelowo: start od pierwszego uderzenia bitu (pomijanie ciszy/intro). W prototypie przy własnych mp3 wykrywany jest pierwszy głośny moment.
 
-### 3.2 Tekst
+### 3.2 Tekst (wyłączony 31.12.2026, `KINDS` w `lib/constants.ts`)
 - Fragment tekstu odsłaniany **po jednym słowie**; każde pudło albo pominięcie dokłada następne.
 - **Limit 15 słów** (= 15 prób). Fragmenty muszą mieć ≥ 15 słów.
 - Zgaduje się tytuł (tak jak w Audio).
 - Pod tekstem pasek kresek = postęp słów; „Słowo 3 z 15. Każde pudło dokłada następne.”
 
-### 3.3 Dokończ wers
+### 3.3 Dokończ wers (wyłączony 31.12.2026)
 - Pokazany wers z luką na końcu; wpisuje się brakujące słowa.
 - **4 próby.** Podpowiedzi pojawiają się **w samej luce** (bez listy pod spodem i bez przycisku „Podpowiedź”):
   1. start: jedna linia,
