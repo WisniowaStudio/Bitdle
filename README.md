@@ -35,7 +35,7 @@ Im popularniejszy numer, tym łatwiejszy poziom. Ranking jest wspólny dla wszys
 
 ## Wykonawcy
 
-Otsochodzi · OKI · Mata · Bedoes 2115 · Malik Montana · Sobel · White 2115 · Pezet · Żabson · Young Igi · wane · Sentino · bambi · 2115 · PRO8L3M
+Otsochodzi · OKI · Mata · Bedoes 2115 · Malik Montana · Sobel · White 2115 · Pezet · Żabson · Young Igi · wane · Sentino · bambi · 2115 · PRO8L3M · Hubert.
 
 To ponad 2000 utworów i 800 okładek, a lista rośnie. Brakuje kogoś? [Napisz w Issues](https://github.com/WisniowaStudio/Bitdle/issues).
 
