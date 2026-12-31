@@ -6876,6 +6876,22 @@
    "year": 2026
   },
   {
+   "cover": 1173896892,
+   "title": "8:08",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Malik Montana",
+    "Oskar83"
+   ],
+   "artists": [
+    "Malik Montana",
+    "Sobel"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 251372132,
    "title": "Giń Za Mnie",
    "artist": "Young Igi",
@@ -7400,22 +7416,6 @@
    ],
    "artists": [
     "Pezet"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
-   "cover": 1173896892,
-   "title": "8:08",
-   "artist": "Sobel",
-   "mains": [
-    "Sobel",
-    "Malik Montana",
-    "Oskar83"
-   ],
-   "artists": [
-    "Malik Montana",
-    "Sobel"
    ],
    "type": "single",
    "year": 2026
