@@ -780,6 +780,20 @@
    "year": 2025
   },
   {
+   "cover": 637197861,
+   "title": "Kwiat polskiej mlodzieży",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
    "cover": 637199011,
    "title": "Opowieści z Doliny Smoków",
    "artist": "Bedoes 2115",
@@ -792,6 +806,16 @@
    ],
    "type": "album",
    "year": 2019
+  },
+  {
+   "cover": 801869581,
+   "title": "2039: ZŁOTE PIASKI",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 232592522,
@@ -812,18 +836,14 @@
    "year": 2021
   },
   {
-   "cover": 637197861,
-   "title": "Kwiat polskiej mlodzieży",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
+   "cover": 420511287,
+   "title": "WIDMO",
+   "artist": "PRO8L3M",
    "artists": [
-    "Bedoes 2115"
+    "PRO8L3M"
    ],
    "type": "album",
-   "year": 2018
+   "year": 2019
   },
   {
    "cover": 247628882,
@@ -840,36 +860,6 @@
    "year": 2021
   },
   {
-   "cover": 801869581,
-   "title": "2039: ZŁOTE PIASKI",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "album",
-   "year": 2025
-  },
-  {
-   "cover": 420511287,
-   "title": "WIDMO",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
-   ],
-   "type": "album",
-   "year": 2019
-  },
-  {
-   "cover": 74331892,
-   "title": "Ukryty w mieście krzyk [Projekt Tymczasem]",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "single",
-   "year": 2018
-  },
-  {
    "cover": 299155642,
    "title": "Naaajak",
    "artist": "Malik Montana",
@@ -882,6 +872,16 @@
    ],
    "type": "album",
    "year": 2016
+  },
+  {
+   "cover": 74331892,
+   "title": "Ukryty w mieście krzyk [Projekt Tymczasem]",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "single",
+   "year": 2018
   },
   {
    "cover": 355026547,
@@ -969,16 +969,6 @@
    "year": 2023
   },
   {
-   "cover": 268832182,
-   "title": "3 Telefony",
-   "artist": "Malik Montana",
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2021
-  },
-  {
    "cover": 682559491,
    "title": "Ground Zero Mixtape",
    "artist": "PRO8L3M",
@@ -987,6 +977,16 @@
    ],
    "type": "album",
    "year": 2018
+  },
+  {
+   "cover": 268832182,
+   "title": "3 Telefony",
+   "artist": "Malik Montana",
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 308491247,
@@ -1027,6 +1027,16 @@
    "year": 2021
   },
   {
+   "cover": 637645791,
+   "title": "Lloret de Mar",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 206246232,
    "title": "Alien",
    "artist": "Sobel",
@@ -1049,16 +1059,6 @@
    ],
    "type": "album",
    "year": 2019
-  },
-  {
-   "cover": 637645791,
-   "title": "Lloret de Mar",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "single",
-   "year": 2024
   },
   {
    "cover": 535162852,
@@ -1166,6 +1166,16 @@
    "year": 2017
   },
   {
+   "cover": 670350411,
+   "title": "kolorowe domy",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "album",
+   "year": 2024
+  },
+  {
    "cover": 106130242,
    "title": "Promienie Słońca",
    "artist": "Young Igi",
@@ -1227,16 +1237,6 @@
    "year": 2021
   },
   {
-   "cover": 135715312,
-   "title": "2011",
-   "artist": "Otsochodzi",
-   "artists": [
-    "Otsochodzi"
-   ],
-   "type": "album",
-   "year": 2020
-  },
-  {
    "cover": 808444931,
    "title": "Muzyka współczesna",
    "artist": "Pezet",
@@ -1245,6 +1245,16 @@
    ],
    "type": "album",
    "year": 2019
+  },
+  {
+   "cover": 135715312,
+   "title": "2011",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2020
   },
   {
    "cover": 1078533702,
@@ -1256,6 +1266,16 @@
    ],
    "artists": [
     "Otsochodzi"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
+   "cover": 982185041,
+   "title": "#MATA2040",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
    ],
    "type": "album",
    "year": 2026
@@ -1308,16 +1328,6 @@
    ],
    "type": "album",
    "year": 2024
-  },
-  {
-   "cover": 982185041,
-   "title": "#MATA2040",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "album",
-   "year": 2026
   },
   {
    "cover": 131018482,
@@ -1403,6 +1413,16 @@
    "year": 2021
   },
   {
+   "cover": 479672415,
+   "title": "wizuale",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "album",
+   "year": 2023
+  },
+  {
    "cover": 373956657,
    "title": "47universe",
    "artist": "OKI",
@@ -1439,6 +1459,20 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 966420911,
+   "title": "PRZEJŚCIE [25EP]",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Ajron"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 55568542,
@@ -1494,18 +1528,14 @@
    "year": 2022
   },
   {
-   "cover": 966420911,
-   "title": "PRZEJŚCIE [25EP]",
-   "artist": "Pezet",
-   "mains": [
-    "Pezet",
-    "Ajron"
-   ],
+   "cover": 420628477,
+   "title": "święty spokój",
+   "artist": "Hubert.",
    "artists": [
-    "Pezet"
+    "Hubert."
    ],
    "type": "album",
-   "year": 2026
+   "year": 2022
   },
   {
    "cover": 58394792,
@@ -1621,6 +1651,26 @@
    "year": 2021
   },
   {
+   "cover": 727223311,
+   "title": "HOLLYWOOD SMILE",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 482369025,
+   "title": "Nicea",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 665913371,
    "title": "Wynalazek Filipa Golarza",
    "artist": "Kleks",
@@ -1634,16 +1684,6 @@
    ],
    "type": "single",
    "year": 2024
-  },
-  {
-   "cover": 727223311,
-   "title": "HOLLYWOOD SMILE",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "album",
-   "year": 2025
   },
   {
    "cover": 354438177,
@@ -1661,14 +1701,14 @@
    "year": 2022
   },
   {
-   "cover": 482369025,
-   "title": "Nicea",
-   "artist": "PRO8L3M",
+   "cover": 396046957,
+   "title": "Passion Fruits",
+   "artist": "Żabson",
    "artists": [
-    "PRO8L3M"
+    "Żabson"
    ],
-   "type": "single",
-   "year": 2023
+   "type": "album",
+   "year": 2016
   },
   {
    "cover": 693991451,
@@ -1691,16 +1731,6 @@
    "year": 2018
   },
   {
-   "cover": 396046957,
-   "title": "Passion Fruits",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "album",
-   "year": 2016
-  },
-  {
    "cover": 344707047,
    "title": "Wjazd",
    "artist": "Malik Montana",
@@ -1709,19 +1739,6 @@
    ],
    "type": "single",
    "year": 2022
-  },
-  {
-   "cover": 462066515,
-   "title": "Ostre Pestki",
-   "artist": "Malik Montana",
-   "feat": [
-    "NLE Choppa"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2023
   },
   {
    "cover": 812870281,
@@ -1737,6 +1754,29 @@
    ],
    "type": "album",
    "year": 2025
+  },
+  {
+   "cover": 462066515,
+   "title": "Ostre Pestki",
+   "artist": "Malik Montana",
+   "feat": [
+    "NLE Choppa"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 637197911,
+   "title": "Pretty Boy",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2022
   },
   {
    "cover": 78661882,
@@ -1785,6 +1825,16 @@
    "year": 2022
   },
   {
+   "cover": 637197881,
+   "title": "Rockstar",
+   "artist": "White 2115",
+   "artists": [
+    "White 2115"
+   ],
+   "type": "album",
+   "year": 2018
+  },
+  {
    "cover": 637199041,
    "title": "Rockstar: Do zachodu słońca",
    "artist": "White 2115",
@@ -1808,26 +1858,6 @@
    ],
    "type": "album",
    "year": 2024
-  },
-  {
-   "cover": 637197881,
-   "title": "Rockstar",
-   "artist": "White 2115",
-   "artists": [
-    "White 2115"
-   ],
-   "type": "album",
-   "year": 2018
-  },
-  {
-   "cover": 637197911,
-   "title": "Pretty Boy",
-   "artist": "White 2115",
-   "artists": [
-    "White 2115"
-   ],
-   "type": "album",
-   "year": 2022
   },
   {
    "cover": 686306661,
@@ -1862,6 +1892,20 @@
    "year": 2022
   },
   {
+   "cover": 942895611,
+   "title": "PANGEA",
+   "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Polo G"
+   ],
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 108644502,
    "title": "Droptop",
    "artist": "Young Igi",
@@ -1894,20 +1938,6 @@
    ],
    "type": "album",
    "year": 2004
-  },
-  {
-   "cover": 942895611,
-   "title": "PANGEA",
-   "artist": "Mata",
-   "mains": [
-    "Mata",
-    "Polo G"
-   ],
-   "artists": [
-    "Mata"
-   ],
-   "type": "single",
-   "year": 2026
   },
   {
    "cover": 230218382,
@@ -1955,6 +1985,20 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 767247361,
+   "title": "King Sento 2",
+   "artist": "Sentino",
+   "mains": [
+    "Sentino",
+    "BNP"
+   ],
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
+   "year": 2025
   },
   {
    "cover": 843064912,
@@ -2054,20 +2098,6 @@
    ],
    "type": "single",
    "year": 2023
-  },
-  {
-   "cover": 767247361,
-   "title": "King Sento 2",
-   "artist": "Sentino",
-   "mains": [
-    "Sentino",
-    "BNP"
-   ],
-   "artists": [
-    "Sentino"
-   ],
-   "type": "album",
-   "year": 2025
   },
   {
    "cover": 171917452,
@@ -2249,6 +2279,23 @@
    "year": 2025
   },
   {
+   "cover": 811705841,
+   "title": "Belly Dance International",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Voyage",
+    "Bosh",
+    "Summer Cem",
+    "Geenaro & Ghana Beats"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 835825762,
    "title": "Plan B",
    "artist": "Pezet",
@@ -2267,6 +2314,16 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 951424051,
+   "title": "REKLAMACJA'47",
+   "artist": "OKI",
+   "artists": [
+    "OKI"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 108643182,
@@ -2308,23 +2365,6 @@
    "year": 2025
   },
   {
-   "cover": 811705841,
-   "title": "Belly Dance International",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Voyage",
-    "Bosh",
-    "Summer Cem",
-    "Geenaro & Ghana Beats"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2025
-  },
-  {
    "cover": 864610072,
    "title": "Kamień z serca",
    "artist": "Bedoes 2115",
@@ -2354,14 +2394,19 @@
    "year": 2026
   },
   {
-   "cover": 951424051,
-   "title": "REKLAMACJA'47",
-   "artist": "OKI",
-   "artists": [
-    "OKI"
+   "cover": 138656072,
+   "title": "Powiedz Na Osiedlu",
+   "artist": "Young Igi",
+   "mains": [
+    "Young Igi",
+    "LOAA",
+    "Płomień 81"
    ],
-   "type": "album",
-   "year": 2026
+   "artists": [
+    "Young Igi"
+   ],
+   "type": "single",
+   "year": 2020
   },
   {
    "cover": 369244937,
@@ -2426,19 +2471,14 @@
    "year": 2024
   },
   {
-   "cover": 138656072,
-   "title": "Powiedz Na Osiedlu",
-   "artist": "Young Igi",
-   "mains": [
-    "Young Igi",
-    "LOAA",
-    "Płomień 81"
-   ],
+   "cover": 882953392,
+   "title": "ZA KOGO MNIE MASZ?",
+   "artist": "Sobel",
    "artists": [
-    "Young Igi"
+    "Sobel"
    ],
    "type": "single",
-   "year": 2020
+   "year": 2025
   },
   {
    "cover": 150705922,
@@ -2483,6 +2523,16 @@
    ],
    "type": "album",
    "year": 2025
+  },
+  {
+   "cover": 1065217791,
+   "title": "2040: SŁAWA",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "album",
+   "year": 2026
   },
   {
    "cover": 115460872,
@@ -2543,16 +2593,6 @@
    "year": 2023
   },
   {
-   "cover": 882953392,
-   "title": "ZA KOGO MNIE MASZ?",
-   "artist": "Sobel",
-   "artists": [
-    "Sobel"
-   ],
-   "type": "single",
-   "year": 2025
-  },
-  {
    "cover": 934225221,
    "title": "Zabójstwo Liryczne 5",
    "artist": "Sentino",
@@ -2587,6 +2627,16 @@
    "year": 2025
   },
   {
+   "cover": 1015050021,
+   "title": "sie porobiło…",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
    "cover": 95218972,
    "title": "Light It Up",
    "artist": "2's Day",
@@ -2610,6 +2660,21 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 236856192,
+   "title": "Fresh",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "White 2115",
+    "donGURALesko"
+   ],
+   "artists": [
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 305583097,
@@ -2675,16 +2740,6 @@
    "year": 2025
   },
   {
-   "cover": 1065217791,
-   "title": "2040: SŁAWA",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "album",
-   "year": 2026
-  },
-  {
    "cover": 170422482,
    "title": "Nigdy więcej",
    "artist": "Marina",
@@ -2719,21 +2774,6 @@
    "year": 2021
   },
   {
-   "cover": 236856192,
-   "title": "Fresh",
-   "artist": "Deemz",
-   "mains": [
-    "Deemz",
-    "White 2115",
-    "donGURALesko"
-   ],
-   "artists": [
-    "White 2115"
-   ],
-   "type": "single",
-   "year": 2021
-  },
-  {
    "cover": 303472467,
    "title": "Biznesmeni z podwórka",
    "artist": "Malik Montana",
@@ -2747,6 +2787,16 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 420628437,
+   "title": "pttk",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "album",
+   "year": 2022
   },
   {
    "cover": 439602857,
@@ -2773,6 +2823,22 @@
    "year": 2025
   },
   {
+   "cover": 923139391,
+   "title": "Def Jam World Tour: LOS ANGELES",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Żabson",
+    "Zalia",
+    "Asster"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2026
+  },
+  {
    "cover": 251394752,
    "title": "Deszcz Banknotów",
    "artist": "Young Igi",
@@ -2784,6 +2850,16 @@
     "Young Igi"
    ],
    "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487054725,
+   "title": "King Sento",
+   "artist": "Sentino",
+   "artists": [
+    "Sentino"
+   ],
+   "type": "album",
    "year": 2021
   },
   {
@@ -2816,22 +2892,6 @@
    "year": 2025
   },
   {
-   "cover": 923139391,
-   "title": "Def Jam World Tour: LOS ANGELES",
-   "artist": "Pezet",
-   "mains": [
-    "Pezet",
-    "Żabson",
-    "Zalia",
-    "Asster"
-   ],
-   "artists": [
-    "Pezet"
-   ],
-   "type": "album",
-   "year": 2026
-  },
-  {
    "cover": 114977162,
    "title": "Koła",
    "artist": "OKI",
@@ -2846,14 +2906,24 @@
    "year": 2019
   },
   {
-   "cover": 487054725,
-   "title": "King Sento",
-   "artist": "Sentino",
+   "cover": 807752681,
+   "title": "Muzyka emocjonalna",
+   "artist": "Pezet",
    "artists": [
-    "Sentino"
+    "Pezet"
    ],
    "type": "album",
-   "year": 2021
+   "year": 2009
+  },
+  {
+   "cover": 881219742,
+   "title": "BĘDĘ PREZYDENTEM :)",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 104069282,
@@ -2913,14 +2983,14 @@
    "year": 2023
   },
   {
-   "cover": 807752681,
-   "title": "Muzyka emocjonalna",
-   "artist": "Pezet",
+   "cover": 603352942,
+   "title": "2038: WARSZAWA",
+   "artist": "Mata",
    "artists": [
-    "Pezet"
+    "Mata"
    ],
    "type": "album",
-   "year": 2009
+   "year": 2023
   },
   {
    "cover": 808507131,
@@ -2936,16 +3006,6 @@
    ],
    "type": "album",
    "year": 2020
-  },
-  {
-   "cover": 881219742,
-   "title": "BĘDĘ PREZYDENTEM :)",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "single",
-   "year": 2025
   },
   {
    "cover": 327443367,
@@ -3030,16 +3090,6 @@
    "year": 2015
   },
   {
-   "cover": 603352942,
-   "title": "2038: WARSZAWA",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "album",
-   "year": 2023
-  },
-  {
    "cover": 707978381,
    "title": "KSZTAŁT MIŁOŚCI MIXTAPE",
    "artist": "Young Igi",
@@ -3050,6 +3100,16 @@
    ],
    "artists": [
     "Young Igi"
+   ],
+   "type": "album",
+   "year": 2025
+  },
+  {
+   "cover": 870665742,
+   "title": "HOLLYWOOD SMILE: Xtreme",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
    ],
    "type": "album",
    "year": 2025
@@ -3109,6 +3169,20 @@
    "year": 2023
   },
   {
+   "cover": 637193081,
+   "title": "Aby śmierć miała znaczenie",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Kubi Producent"
+   ],
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "album",
+   "year": 2017
+  },
+  {
    "cover": 691101441,
    "title": "DOMINACJA GENETYCZNA ALVAREZA PAŁUCKIEGO",
    "artist": "Sentino",
@@ -3145,16 +3219,6 @@
     "Pezet"
    ],
    "type": "single",
-   "year": 2025
-  },
-  {
-   "cover": 870665742,
-   "title": "HOLLYWOOD SMILE: Xtreme",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "album",
    "year": 2025
   },
   {
@@ -3310,20 +3374,6 @@
    "year": 2024
   },
   {
-   "cover": 637193081,
-   "title": "Aby śmierć miała znaczenie",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Kubi Producent"
-   ],
-   "artists": [
-    "Bedoes 2115"
-   ],
-   "type": "album",
-   "year": 2017
-  },
-  {
    "cover": 795909871,
    "title": "La Cultura Vol. 1",
    "artist": "Sentino",
@@ -3339,6 +3389,21 @@
    "artist": "Bedoes 2115",
    "artists": [
     "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 812963271,
+   "title": "Ja to wiem",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Russ Millions",
+    "Szamz"
+   ],
+   "artists": [
+    "Malik Montana"
    ],
    "type": "single",
    "year": 2025
@@ -3379,6 +3444,20 @@
    "year": 2021
   },
   {
+   "cover": 412035327,
+   "title": "Na jedna karte",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Quebonafide"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 420509937,
    "title": "Ground Zero",
    "artist": "PRO8L3M",
@@ -3388,19 +3467,14 @@
    "type": "single"
   },
   {
-   "cover": 812963271,
-   "title": "Ja to wiem",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Russ Millions",
-    "Szamz"
-   ],
+   "cover": 649072761,
+   "title": "Miłość",
+   "artist": "Otsochodzi",
    "artists": [
-    "Malik Montana"
+    "Otsochodzi"
    ],
-   "type": "single",
-   "year": 2025
+   "type": "album",
+   "year": 2019
   },
   {
    "cover": 823740871,
@@ -3452,30 +3526,6 @@
    "year": 2016
   },
   {
-   "cover": 412035327,
-   "title": "Na jedna karte",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Quebonafide"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
-   "cover": 649072761,
-   "title": "Miłość",
-   "artist": "Otsochodzi",
-   "artists": [
-    "Otsochodzi"
-   ],
-   "type": "album",
-   "year": 2019
-  },
-  {
    "cover": 708900141,
    "title": "NIENAWIDZĘ BYĆ W KLUBIE",
    "artist": "GOMBAO 33",
@@ -3489,6 +3539,30 @@
    ],
    "type": "single",
    "year": 2025
+  },
+  {
+   "cover": 777714041,
+   "title": "Internaziomal",
+   "artist": "Żabson",
+   "artists": [
+    "Żabson"
+   ],
+   "type": "album",
+   "year": 2019
+  },
+  {
+   "cover": 808551241,
+   "title": "Dziś w moim mieście",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Małolat"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "album",
+   "year": 2010
   },
   {
    "cover": 213852252,
@@ -3591,6 +3665,16 @@
    "year": 2023
   },
   {
+   "cover": 420628407,
+   "title": "dzieci śmieci",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "album",
+   "year": 2021
+  },
+  {
    "cover": 474857485,
    "title": "Jagodzianki",
    "artist": "Mr. Polska",
@@ -3604,6 +3688,16 @@
    ],
    "type": "single",
    "year": 2019
+  },
+  {
+   "cover": 502467681,
+   "title": "Mayday",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 572259571,
@@ -3634,28 +3728,18 @@
    "year": 2024
   },
   {
-   "cover": 777714041,
-   "title": "Internaziomal",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "album",
-   "year": 2019
-  },
-  {
-   "cover": 808551241,
-   "title": "Dziś w moim mieście",
-   "artist": "Pezet",
+   "cover": 756127661,
+   "title": "To tylko wiosna",
+   "artist": "Mata",
    "mains": [
-    "Pezet",
-    "Małolat"
+    "Mata",
+    "Maryla Rodowicz"
    ],
    "artists": [
-    "Pezet"
+    "Mata"
    ],
-   "type": "album",
-   "year": 2010
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 1046644482,
@@ -3723,16 +3807,6 @@
    "year": 2021
   },
   {
-   "cover": 502467681,
-   "title": "Mayday",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
    "cover": 571435981,
    "title": "KAUCJA",
    "artist": "OKI",
@@ -3771,18 +3845,14 @@
    "year": 2024
   },
   {
-   "cover": 756127661,
-   "title": "To tylko wiosna",
-   "artist": "Mata",
-   "mains": [
-    "Mata",
-    "Maryla Rodowicz"
-   ],
+   "cover": 649072591,
+   "title": "Slam",
+   "artist": "Otsochodzi",
    "artists": [
-    "Mata"
+    "Otsochodzi"
    ],
-   "type": "single",
-   "year": 2025
+   "type": "album",
+   "year": 2016
   },
   {
    "cover": 161921652,
@@ -3813,6 +3883,21 @@
    "year": 2023
   },
   {
+   "cover": 609848052,
+   "title": "1 na 100",
+   "artist": "White 2115",
+   "mains": [
+    "White 2115",
+    "Mata"
+   ],
+   "artists": [
+    "Mata",
+    "White 2115"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 615829812,
    "title": "Ona Mówi",
    "artist": "730 Huncho",
@@ -3826,6 +3911,22 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 636453641,
+   "title": "Papuga",
+   "artist": "Mata",
+   "mains": [
+    "Mata",
+    "Quebonafide",
+    "Malik Montana"
+   ],
+   "artists": [
+    "Mata",
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 636453671,
@@ -3843,14 +3944,14 @@
    "year": 2021
   },
   {
-   "cover": 649072591,
-   "title": "Slam",
-   "artist": "Otsochodzi",
+   "cover": 777635481,
+   "title": "To ziomal",
+   "artist": "Żabson",
    "artists": [
-    "Otsochodzi"
+    "Żabson"
    ],
    "type": "album",
-   "year": 2016
+   "year": 2025
   },
   {
    "cover": 812256511,
@@ -3863,6 +3964,21 @@
    ],
    "artists": [
     "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 826406511,
+   "title": "Nie bój się bać",
+   "artist": "PRO8L3M",
+   "mains": [
+    "PRO8L3M",
+    "Anita Lipnicka",
+    "Luxon"
+   ],
+   "artists": [
+    "PRO8L3M"
    ],
    "type": "single",
    "year": 2025
@@ -4078,21 +4194,6 @@
    "year": 2024
   },
   {
-   "cover": 609848052,
-   "title": "1 na 100",
-   "artist": "White 2115",
-   "mains": [
-    "White 2115",
-    "Mata"
-   ],
-   "artists": [
-    "Mata",
-    "White 2115"
-   ],
-   "type": "single",
-   "year": 2024
-  },
-  {
    "cover": 636427551,
    "title": "Patointeligencja",
    "artist": "Mata",
@@ -4103,20 +4204,18 @@
    "year": 2019
   },
   {
-   "cover": 636453641,
-   "title": "Papuga",
-   "artist": "Mata",
+   "cover": 676679031,
+   "title": "Na ostatnią chwilę",
+   "artist": "PRO8L3M",
    "mains": [
-    "Mata",
-    "Quebonafide",
-    "Malik Montana"
+    "PRO8L3M",
+    "Daria Zawiałow"
    ],
    "artists": [
-    "Mata",
-    "Malik Montana"
+    "PRO8L3M"
    ],
    "type": "single",
-   "year": 2021
+   "year": 2024
   },
   {
    "cover": 768203391,
@@ -4130,31 +4229,6 @@
    "artists": [
     "OKI",
     "bambi"
-   ],
-   "type": "single",
-   "year": 2025
-  },
-  {
-   "cover": 777635481,
-   "title": "To ziomal",
-   "artist": "Żabson",
-   "artists": [
-    "Żabson"
-   ],
-   "type": "album",
-   "year": 2025
-  },
-  {
-   "cover": 826406511,
-   "title": "Nie bój się bać",
-   "artist": "PRO8L3M",
-   "mains": [
-    "PRO8L3M",
-    "Anita Lipnicka",
-    "Luxon"
-   ],
-   "artists": [
-    "PRO8L3M"
    ],
    "type": "single",
    "year": 2025
@@ -4188,18 +4262,33 @@
    "year": 2023
   },
   {
-   "cover": 676679031,
-   "title": "Na ostatnią chwilę",
-   "artist": "PRO8L3M",
+   "cover": 647585791,
+   "title": "Sto tysięcy razy",
+   "artist": "White 2115",
    "mains": [
-    "PRO8L3M",
-    "Daria Zawiałow"
+    "White 2115",
+    "Chivas"
    ],
    "artists": [
-    "PRO8L3M"
+    "White 2115"
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 819957561,
+   "title": "POKOLOROWANA",
+   "artist": "Deemz",
+   "mains": [
+    "Deemz",
+    "Szpaku",
+    "Mata"
+   ],
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 860467052,
@@ -4264,20 +4353,6 @@
    ],
    "type": "single",
    "year": 2022
-  },
-  {
-   "cover": 647585791,
-   "title": "Sto tysięcy razy",
-   "artist": "White 2115",
-   "mains": [
-    "White 2115",
-    "Chivas"
-   ],
-   "artists": [
-    "White 2115"
-   ],
-   "type": "single",
-   "year": 2024
   },
   {
    "cover": 918367411,
@@ -4536,6 +4611,21 @@
    "year": 2026
   },
   {
+   "cover": 1150184731,
+   "title": "PESO",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Sokół",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 197583222,
    "title": "Apteka",
    "artist": "Young Igi",
@@ -4622,21 +4712,6 @@
    "year": 2025
   },
   {
-   "cover": 819957561,
-   "title": "POKOLOROWANA",
-   "artist": "Deemz",
-   "mains": [
-    "Deemz",
-    "Szpaku",
-    "Mata"
-   ],
-   "artists": [
-    "Mata"
-   ],
-   "type": "single",
-   "year": 2025
-  },
-  {
    "cover": 869807632,
    "title": "NTM",
    "artist": "Płomień 81",
@@ -4654,21 +4729,6 @@
    ],
    "type": "single",
    "year": 2025
-  },
-  {
-   "cover": 1150184731,
-   "title": "PESO",
-   "artist": "Pezet",
-   "mains": [
-    "Pezet",
-    "Sokół",
-    "Jonatan"
-   ],
-   "artists": [
-    "Pezet"
-   ],
-   "type": "single",
-   "year": 2026
   },
   {
    "cover": 406348187,
@@ -4695,6 +4755,38 @@
    "type": "single"
   },
   {
+   "cover": 474857525,
+   "title": "Robię Yeah",
+   "artist": "K Koke",
+   "mains": [
+    "K Koke",
+    "Malik Montana"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
+   "cover": 475923325,
+   "title": "Banknoty",
+   "artist": "Mr. Polska",
+   "mains": [
+    "Mr. Polska",
+    "Malik Montana",
+    "Bizzey"
+   ],
+   "feat": [
+    "LA$$A"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
    "cover": 487071765,
    "title": "Fenix",
    "artist": "Sentino",
@@ -4714,6 +4806,16 @@
    ],
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 520244882,
+   "title": "eXplosion",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
    ],
    "type": "single",
    "year": 2023
@@ -4937,38 +5039,6 @@
    "year": 2023
   },
   {
-   "cover": 474857525,
-   "title": "Robię Yeah",
-   "artist": "K Koke",
-   "mains": [
-    "K Koke",
-    "Malik Montana"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2019
-  },
-  {
-   "cover": 475923325,
-   "title": "Banknoty",
-   "artist": "Mr. Polska",
-   "mains": [
-    "Mr. Polska",
-    "Malik Montana",
-    "Bizzey"
-   ],
-   "feat": [
-    "LA$$A"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2020
-  },
-  {
    "cover": 507769971,
    "title": "Tokyo (współczesny)",
    "artist": "Pezet",
@@ -4979,16 +5049,6 @@
    ],
    "artists": [
     "Pezet"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
-   "cover": 520244882,
-   "title": "eXplosion",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
    ],
    "type": "single",
    "year": 2023
@@ -5128,6 +5188,16 @@
    "year": 2023
   },
   {
+   "cover": 511879201,
+   "title": "False flag",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
    "cover": 609040962,
    "title": "Dusza",
    "artist": "Malik Montana",
@@ -5150,6 +5220,16 @@
    ],
    "type": "single",
    "year": 2022
+  },
+  {
+   "cover": 636453751,
+   "title": "Szmata",
+   "artist": "Mata",
+   "artists": [
+    "Mata"
+   ],
+   "type": "single",
+   "year": 2021
   },
   {
    "cover": 660291451,
@@ -5406,16 +5486,6 @@
    "year": 2023
   },
   {
-   "cover": 511879201,
-   "title": "False flag",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
    "cover": 562319001,
    "title": "15 MINUT",
    "artist": "Young Igi",
@@ -5484,16 +5554,6 @@
    "year": 2023
   },
   {
-   "cover": 636453751,
-   "title": "Szmata",
-   "artist": "Mata",
-   "artists": [
-    "Mata"
-   ],
-   "type": "single",
-   "year": 2021
-  },
-  {
    "cover": 649064181,
    "title": "HEAVY",
    "artist": "Polak GBP",
@@ -5546,6 +5606,30 @@
    ],
    "type": "album",
    "year": 2018
+  },
+  {
+   "cover": 826856161,
+   "title": "Nitro",
+   "artist": "Pezet",
+   "mains": [
+    "Pezet",
+    "Jonatan"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 837063372,
+   "title": "Kursor",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
+   ],
+   "type": "single",
+   "year": 2025
   },
   {
    "cover": 856155752,
@@ -5629,6 +5713,21 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 397900737,
+   "title": "SIRI",
+   "artist": "OKI",
+   "mains": [
+    "OKI",
+    "Gedz",
+    "Magiera"
+   ],
+   "artists": [
+    "OKI"
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 420509947,
@@ -5746,6 +5845,16 @@
    "year": 2024
   },
   {
+   "cover": 557412432,
+   "title": "balkon",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 564680742,
    "title": "EMBASSY / AMBASADA",
    "artist": "Bedoes 2115",
@@ -5853,28 +5962,18 @@
    "year": 2025
   },
   {
-   "cover": 826856161,
-   "title": "Nitro",
-   "artist": "Pezet",
+   "cover": 893245892,
+   "title": "Bez i sen",
+   "artist": "PSR",
    "mains": [
-    "Pezet",
-    "Jonatan"
+    "PSR",
+    "Opał",
+    "Pezet"
    ],
    "artists": [
     "Pezet"
    ],
-   "type": "single",
-   "year": 2025
-  },
-  {
-   "cover": 837063372,
-   "title": "Kursor",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
-   ],
-   "type": "single",
-   "year": 2025
+   "type": "single"
   },
   {
    "cover": 1024088051,
@@ -5906,12 +6005,41 @@
    "year": 2026
   },
   {
+   "cover": 1142489031,
+   "title": "Boom Boom",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1161629362,
    "title": "Baller",
    "artist": "Malik Montana",
    "mains": [
     "Malik Montana",
     "FRNKIE"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1175037221,
+   "title": "w ogień",
+   "artist": "Lovebombing",
+   "mains": [
+    "Lovebombing",
+    "Malik Montana",
+    "Julia Wieniawa"
    ],
    "artists": [
     "Malik Montana"
@@ -5944,21 +6072,6 @@
    "year": 2021
   },
   {
-   "cover": 397900737,
-   "title": "SIRI",
-   "artist": "OKI",
-   "mains": [
-    "OKI",
-    "Gedz",
-    "Magiera"
-   ],
-   "artists": [
-    "OKI"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
    "cover": 420511407,
    "title": "Koło fortuny",
    "artist": "PRO8L3M",
@@ -5966,6 +6079,30 @@
     "PRO8L3M"
    ],
    "type": "single"
+  },
+  {
+   "cover": 441002847,
+   "title": "St. Tropez",
+   "artist": "Pappaisjappa",
+   "mains": [
+    "Pappaisjappa",
+    "Malik Montana"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 461481125,
+   "title": "cotton candy",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 526634862,
@@ -6167,6 +6304,21 @@
    "year": 2025
   },
   {
+   "cover": 789081011,
+   "title": "WIATR",
+   "artist": "Kacperczyk",
+   "mains": [
+    "Kacperczyk",
+    "Hubert.",
+    "Kayah"
+   ],
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 804903651,
    "title": "100 W SERII",
    "artist": "Young Igi",
@@ -6202,20 +6354,6 @@
    ],
    "artists": [
     "Mata"
-   ],
-   "type": "single"
-  },
-  {
-   "cover": 893245892,
-   "title": "Bez i sen",
-   "artist": "PSR",
-   "mains": [
-    "PSR",
-    "Opał",
-    "Pezet"
-   ],
-   "artists": [
-    "Pezet"
    ],
    "type": "single"
   },
@@ -6264,6 +6402,20 @@
    "year": 2026
   },
   {
+   "cover": 1042074782,
+   "title": "Abi Mosa",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "CUZCO$"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1051689412,
    "title": "ODDO",
    "artist": "Louis Villain",
@@ -6279,17 +6431,28 @@
    "year": 2026
   },
   {
-   "cover": 1142489031,
-   "title": "Boom Boom",
-   "artist": "Malik Montana",
+   "cover": 1136773901,
+   "title": "BlackBerry",
+   "artist": "Hellfield",
    "mains": [
-    "Malik Montana",
-    "CUZCO$"
+    "Hellfield",
+    "Sentino",
+    "CrackHouse"
    ],
    "artists": [
-    "Malik Montana"
+    "Sentino"
    ],
    "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1139317941,
+   "title": "B",
+   "artist": "bambi",
+   "artists": [
+    "bambi"
+   ],
+   "type": "album",
    "year": 2026
   },
   {
@@ -6414,20 +6577,6 @@
    "type": "single"
   },
   {
-   "cover": 441002847,
-   "title": "St. Tropez",
-   "artist": "Pappaisjappa",
-   "mains": [
-    "Pappaisjappa",
-    "Malik Montana"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2023
-  },
-  {
    "cover": 463358585,
    "title": "BLICKY",
    "artist": "Beteo",
@@ -6492,6 +6641,16 @@
    "artist": "Malik Montana",
    "artists": [
     "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2023
+  },
+  {
+   "cover": 521228192,
+   "title": "3 w nocy",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
    ],
    "type": "single",
    "year": 2023
@@ -6652,15 +6811,26 @@
    "year": 2024
   },
   {
-   "cover": 1042074782,
-   "title": "Abi Mosa",
-   "artist": "Malik Montana",
+   "cover": 839773892,
+   "title": "Polsilver",
+   "artist": "PRO8L3M",
+   "artists": [
+    "PRO8L3M"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 1058116712,
+   "title": "Wolne popołudnia w Polsce",
+   "artist": "Szczyl",
    "mains": [
-    "Malik Montana",
-    "CUZCO$"
+    "Szczyl",
+    "Hubert.",
+    "Nolyrics Beats"
    ],
    "artists": [
-    "Malik Montana"
+    "Hubert."
    ],
    "type": "single",
    "year": 2026
@@ -6671,21 +6841,6 @@
    "artist": "Malik Montana",
    "artists": [
     "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
-   "cover": 1136773901,
-   "title": "BlackBerry",
-   "artist": "Hellfield",
-   "mains": [
-    "Hellfield",
-    "Sentino",
-    "CrackHouse"
-   ],
-   "artists": [
-    "Sentino"
    ],
    "type": "single",
    "year": 2026
@@ -6713,21 +6868,6 @@
     "730 Huncho",
     "TyK",
     "CUZCO$"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
-   "cover": 1175037221,
-   "title": "w ogień",
-   "artist": "Lovebombing",
-   "mains": [
-    "Lovebombing",
-    "Malik Montana",
-    "Julia Wieniawa"
    ],
    "artists": [
     "Malik Montana"
@@ -6792,6 +6932,33 @@
    "year": 2023
   },
   {
+   "cover": 411889217,
+   "title": "Nostalgia",
+   "artist": "Kacper HTA",
+   "mains": [
+    "Kacper HTA",
+    "Pezet",
+    "Avi"
+   ],
+   "feat": [
+    "Gibbs"
+   ],
+   "artists": [
+    "Pezet"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 420188437,
+   "title": "kima",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single"
+  },
+  {
    "cover": 420511317,
    "title": "Jak Disney",
    "artist": "PRO8L3M",
@@ -6808,6 +6975,16 @@
     "PRO8L3M"
    ],
    "type": "single"
+  },
+  {
+   "cover": 472074535,
+   "title": "oda do introwertyków *4 rano*",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2023
   },
   {
    "cover": 474976275,
@@ -6967,6 +7144,20 @@
    "year": 2024
   },
   {
+   "cover": 635935001,
+   "title": "1998 (mam to we krwi)",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
+  },
+  {
    "cover": 636426821,
    "title": "Bad Bunny",
    "artist": "SB Maffija",
@@ -7073,6 +7264,16 @@
    "year": 2025
   },
   {
+   "cover": 822918661,
+   "title": "kolorowe bloki outro",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
    "cover": 829346731,
    "title": "NAWETT JAK",
    "artist": "Otsochodzi",
@@ -7090,16 +7291,6 @@
   {
    "cover": 831297321,
    "title": "Memento",
-   "artist": "PRO8L3M",
-   "artists": [
-    "PRO8L3M"
-   ],
-   "type": "single",
-   "year": 2025
-  },
-  {
-   "cover": 839773892,
-   "title": "Polsilver",
    "artist": "PRO8L3M",
    "artists": [
     "PRO8L3M"
@@ -7198,16 +7389,6 @@
    "year": 2026
   },
   {
-   "cover": 1139317941,
-   "title": "B",
-   "artist": "bambi",
-   "artists": [
-    "bambi"
-   ],
-   "type": "album",
-   "year": 2026
-  },
-  {
    "cover": 1171327852,
    "title": "Trzeci dzień",
    "artist": "Pezet",
@@ -7219,6 +7400,22 @@
    ],
    "artists": [
     "Pezet"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1173896892,
+   "title": "8:08",
+   "artist": "Sobel",
+   "mains": [
+    "Sobel",
+    "Malik Montana",
+    "Oskar83"
+   ],
+   "artists": [
+    "Malik Montana",
+    "Sobel"
    ],
    "type": "single",
    "year": 2026
@@ -7289,24 +7486,6 @@
    "year": 2023
   },
   {
-   "cover": 411889217,
-   "title": "Nostalgia",
-   "artist": "Kacper HTA",
-   "mains": [
-    "Kacper HTA",
-    "Pezet",
-    "Avi"
-   ],
-   "feat": [
-    "Gibbs"
-   ],
-   "artists": [
-    "Pezet"
-   ],
-   "type": "single",
-   "year": 2021
-  },
-  {
    "cover": 416938907,
    "title": "Kocham Cię",
    "artist": "Żabson",
@@ -7333,6 +7512,15 @@
    ],
    "type": "single",
    "year": 2023
+  },
+  {
+   "cover": 420063857,
+   "title": "tańce",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single"
   },
   {
    "cover": 431490467,
@@ -7442,7 +7630,7 @@
    "mains": [
     "Sentino",
     "Schwesta Ewa",
-    "Crackhouse"
+    "CrackHouse"
    ],
    "artists": [
     "Sentino"
@@ -7509,20 +7697,6 @@
    "year": 2024
   },
   {
-   "cover": 635935001,
-   "title": "1998 (mam to we krwi)",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek"
-   ],
-   "artists": [
-    "Bedoes 2115"
-   ],
-   "type": "single",
-   "year": 2019
-  },
-  {
    "cover": 635999031,
    "title": "Gustaw",
    "artist": "Bedoes 2115",
@@ -7541,6 +7715,21 @@
    ],
    "type": "single",
    "year": 2021
+  },
+  {
+   "cover": 636453651,
+   "title": "Brzydkie Rzeczy",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek",
+    "DJ Johny"
+   ],
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 638783281,
@@ -7920,6 +8109,25 @@
    "year": 2021
   },
   {
+   "cover": 420188427,
+   "title": "prawy brzeg",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2020
+  },
+  {
+   "cover": 420198957,
+   "title": "’08 ford",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single"
+  },
+  {
    "cover": 420513177,
    "title": "V",
    "artist": "PRO8L3M",
@@ -8006,6 +8214,20 @@
    "year": 2024
   },
   {
+   "cover": 625667301,
+   "title": "KADR",
+   "artist": "BSK",
+   "mains": [
+    "BSK",
+    "Hubert."
+   ],
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
    "cover": 626827191,
    "title": "JOHNNY DANG",
    "artist": "Żabson",
@@ -8014,6 +8236,20 @@
    ],
    "type": "single",
    "year": 2024
+  },
+  {
+   "cover": 635934041,
+   "title": "FPS",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
+   "artists": [
+    "Bedoes 2115"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 635998911,
@@ -8079,19 +8315,14 @@
    "year": 2019
   },
   {
-   "cover": 636453651,
-   "title": "Brzydkie Rzeczy",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek",
-    "DJ Johny"
-   ],
+   "cover": 649076171,
+   "title": "Worldwide",
+   "artist": "Otsochodzi",
    "artists": [
-    "Bedoes 2115"
+    "Otsochodzi"
    ],
    "type": "single",
-   "year": 2019
+   "year": 2018
   },
   {
    "cover": 658635771,
@@ -8106,6 +8337,16 @@
     "bambi"
    ],
    "type": "album",
+   "year": 2024
+  },
+  {
+   "cover": 660843861,
+   "title": "DM",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
    "year": 2024
   },
   {
@@ -8225,6 +8466,20 @@
    ],
    "artists": [
     "Sobel"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "cover": 1059511612,
+   "title": "GIŃ ZA MNIE",
+   "artist": "Otsochodzi",
+   "mains": [
+    "Otsochodzi",
+    "lohleq"
+   ],
+   "artists": [
+    "Otsochodzi"
    ],
    "type": "single",
    "year": 2026
@@ -8473,20 +8728,6 @@
    "year": 2024
   },
   {
-   "cover": 635934041,
-   "title": "FPS",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek"
-   ],
-   "artists": [
-    "Bedoes 2115"
-   ],
-   "type": "single",
-   "year": 2019
-  },
-  {
    "cover": 635996151,
    "title": "Wpłatomat",
    "artist": "Bedoes 2115",
@@ -8651,14 +8892,18 @@
    "year": 2020
   },
   {
-   "cover": 649076171,
-   "title": "Worldwide",
-   "artist": "Otsochodzi",
+   "cover": 636453721,
+   "title": "Nadchodzi lato",
+   "artist": "Bedoes 2115",
+   "mains": [
+    "Bedoes 2115",
+    "Lanek"
+   ],
    "artists": [
-    "Otsochodzi"
+    "Bedoes 2115"
    ],
    "type": "single",
-   "year": 2018
+   "year": 2019
   },
   {
    "cover": 651706431,
@@ -8903,6 +9148,20 @@
    "year": 2026
   },
   {
+   "cover": 941697951,
+   "title": "Ostatni zachód",
+   "artist": "Biały Falochron",
+   "mains": [
+    "Biały Falochron",
+    "Hubert."
+   ],
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 943472421,
    "title": "Wartość Akcji",
    "artist": "Hellfield",
@@ -8956,6 +9215,16 @@
    "year": 2026
   },
   {
+   "cover": 1005474071,
+   "title": "zielona noc",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1007246041,
    "title": "Gołębie",
    "artist": "Faustyna Maciejczuk",
@@ -9002,20 +9271,6 @@
    "year": 2026
   },
   {
-   "cover": 1059511612,
-   "title": "GIŃ ZA MNIE",
-   "artist": "Otsochodzi",
-   "mains": [
-    "Otsochodzi",
-    "lohleq"
-   ],
-   "artists": [
-    "Otsochodzi"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
    "cover": 1061456432,
    "title": "Overboost",
    "artist": "Kaz Bałagane",
@@ -9054,22 +9309,6 @@
    ],
    "artists": [
     "OKI"
-   ],
-   "type": "single",
-   "year": 2026
-  },
-  {
-   "cover": 1173896892,
-   "title": "8:08",
-   "artist": "Sobel",
-   "mains": [
-    "Sobel",
-    "Malik Montana",
-    "Oskar83"
-   ],
-   "artists": [
-    "Malik Montana",
-    "Sobel"
    ],
    "type": "single",
    "year": 2026
@@ -9218,6 +9457,25 @@
    "year": 2023
   },
   {
+   "cover": 420063867,
+   "title": "stasiu groński",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single"
+  },
+  {
+   "cover": 420188397,
+   "title": "sowy",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2022
+  },
+  {
    "cover": 474831665,
    "title": "Siatki Z Zakupami",
    "artist": "Malik Montana",
@@ -9251,6 +9509,21 @@
    ],
    "type": "single",
    "year": 2020
+  },
+  {
+   "cover": 476036285,
+   "title": "PLEIN",
+   "artist": "Malik Montana",
+   "mains": [
+    "Malik Montana",
+    "Dj.Frodo",
+    "Miś Maliś"
+   ],
+   "artists": [
+    "Malik Montana"
+   ],
+   "type": "single",
+   "year": 2019
   },
   {
    "cover": 487539985,
@@ -9394,6 +9667,20 @@
    "artist": "Sentino",
    "artists": [
     "Sentino"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 599487192,
+   "title": "co ja wam zrobiłem?",
+   "artist": "Catchup",
+   "mains": [
+    "Catchup",
+    "Hubert."
+   ],
+   "artists": [
+    "Hubert."
    ],
    "type": "single",
    "year": 2024
@@ -9633,20 +9920,6 @@
    ],
    "type": "single",
    "year": 2021
-  },
-  {
-   "cover": 636453721,
-   "title": "Nadchodzi lato",
-   "artist": "Bedoes 2115",
-   "mains": [
-    "Bedoes 2115",
-    "Lanek"
-   ],
-   "artists": [
-    "Bedoes 2115"
-   ],
-   "type": "single",
-   "year": 2019
   },
   {
    "cover": 648935481,
@@ -9956,6 +10229,16 @@
    "type": "single"
   },
   {
+   "cover": 983761071,
+   "title": "wszystko na bursztynowo",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
    "cover": 1000524401,
    "title": "Etiuda nr2 PEZET",
    "artist": "JIMEK",
@@ -10122,21 +10405,6 @@
    "year": 2018
   },
   {
-   "cover": 476036285,
-   "title": "PLEIN",
-   "artist": "Malik Montana",
-   "mains": [
-    "Malik Montana",
-    "Dj.Frodo",
-    "Miś Maliś"
-   ],
-   "artists": [
-    "Malik Montana"
-   ],
-   "type": "single",
-   "year": 2019
-  },
-  {
    "cover": 487957185,
    "title": "Siempre",
    "artist": "Bambo the Smuggler",
@@ -10146,6 +10414,24 @@
    ],
    "artists": [
     "Sentino"
+   ],
+   "type": "single",
+   "year": 2021
+  },
+  {
+   "cover": 487988245,
+   "title": "Smak życia",
+   "artist": "Peja",
+   "mains": [
+    "Peja",
+    "Magiera",
+    "Pezet"
+   ],
+   "feat": [
+    "Slums Attack"
+   ],
+   "artists": [
+    "Pezet"
    ],
    "type": "single",
    "year": 2021
@@ -10245,6 +10531,16 @@
    ],
    "artists": [
     "Żabson"
+   ],
+   "type": "single",
+   "year": 2024
+  },
+  {
+   "cover": 627139011,
+   "title": "tempelhof",
+   "artist": "Hubert.",
+   "artists": [
+    "Hubert."
    ],
    "type": "single",
    "year": 2024
@@ -10544,6 +10840,16 @@
    "year": 2023
   },
   {
+   "cover": 649070341,
+   "title": "Sumienie",
+   "artist": "Otsochodzi",
+   "artists": [
+    "Otsochodzi"
+   ],
+   "type": "single",
+   "year": 2018
+  },
+  {
    "cover": 664692501,
    "title": "Tiki Taka Euro (Remix)",
    "artist": "Velo",
@@ -10595,6 +10901,20 @@
    "artist": "Żabson",
    "artists": [
     "Żabson"
+   ],
+   "type": "single",
+   "year": 2025
+  },
+  {
+   "cover": 764415801,
+   "title": "w drodze",
+   "artist": "BSK",
+   "mains": [
+    "BSK",
+    "Hubert."
+   ],
+   "artists": [
+    "Hubert."
    ],
    "type": "single",
    "year": 2025
@@ -11249,24 +11569,6 @@
    "type": "single"
   },
   {
-   "cover": 487988245,
-   "title": "Smak życia",
-   "artist": "Peja",
-   "mains": [
-    "Peja",
-    "Magiera",
-    "Pezet"
-   ],
-   "feat": [
-    "Slums Attack"
-   ],
-   "artists": [
-    "Pezet"
-   ],
-   "type": "single",
-   "year": 2021
-  },
-  {
    "cover": 494341031,
    "title": "LOW KEY",
    "artist": "Zui",
@@ -11583,16 +11885,6 @@
    ],
    "type": "single",
    "year": 2016
-  },
-  {
-   "cover": 649070341,
-   "title": "Sumienie",
-   "artist": "Otsochodzi",
-   "artists": [
-    "Otsochodzi"
-   ],
-   "type": "single",
-   "year": 2018
   },
   {
    "cover": 649075971,
